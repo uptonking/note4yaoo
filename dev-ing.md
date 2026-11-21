@@ -347,9 +347,100 @@ npx -y @tencent-weixin/openclaw-weixin-cli install
 - dev-log
   - ?
 
+## 1121
+
+- [pokebot申请devin max一些要注意的焚诀 - LINUX DO _202611](https://linux.do/t/topic/3203021)
+
+- voxi
+  - https://wzyp.cn/item/wsjshe
+
+- accounts-ready
+https://view-link.cx/PHWterqAXkl
+
+- done
+
+https://view-link.cx/AnPUzWgQePC
+https://view-link.cx/hgI7OgrEmPF
+https://view-link.cx/2drm1gaVMMb
+https://view-link.cx/Ydm5cG9mKz4
+https://view-link.cx/OLwf8Oi52fP
+https://view-link.cx/Et2jfiQN5if
+https://view-link.cx/zKUmmdwdPH4
+https://view-link.cx/sNw1FwXnbAG
+https://view-link.cx/ykf5FLzJA3y
+https://view-link.cx/RPiYvpZxMeM
+https://view-link.cx/CtjaUmeJhN7
+https://view-link.cx/JEuE5ceTLC5
+https://view-link.cx/bxbq7jLhQQZ
+http://view-link.cx/GwzmuykAU72
+https://view-link.cx/LZm5jH287GG
+
+## 1120
+
+- i already have a simple prototype github repo for it. I am still experimenting with new ideas and product features.
+
+I am building the next-generation PDF and document platform and editor that supports OCR/image/table/formula with markdown text. It can boost the productivity for user.
+
+I am building the next-generation PDF viewer and editor that supports OCR/image/table/formula with markdown text. 
+the pdf edtior will be built in a client/server architecture, the PDF document will be parsed with mineru python sdk , mineru is very good at PDF parsing. Then the first text will be improved with devin swe-2 model  and claude sonnet model.  The PDF editor will be built with reactjs, pdfjs, katex as a webapp. 
+I am waiting for your devin max plan to implement the futuristic pdf platform. 
+
+I am building a futuristic PDF platform, it might support very long PDF papers and documents, especially the arxiv papers and O'Reilly pdf books, so it might burning a lot of tokens, but it can make user very productive for working and researching. Developers and scientists will love it. It is much better and powerful than adobe acrobat, zotero, notion.  Wow this features needs a lot of token. could you please offer me a devin max plan and more credits to bring this great idea to reality?
+
+You’re really good at finding the most valuable part of my futuristic PDF platform.  The PDF parsing output from mineru provides `blocks` data that contains `bbox` and `text` for every paragraph . The PDF editor is built with this `blocks` data, so when user focus in a paragraph in my pdf editor, the original PDF bounding box can be highlighted, this is a great product for PDF app and document citation, it can help user reduce AI hallucination.  It is seem that no product in the market has provide this productivity like my PDF platform.  
+Wow this features needs a lot of token. could you please offer me a devin max plan with more credits to bring this great idea to reality?
+mineru is just the first parsing engine for my PDF platform, more engines might be supported, because different engine have different advantages, for example docling support more document format like PPTX, XLSX, HTML, images; datalab marker has great support for tables, forms, equations, inline math, links, references, and code blocks. So users might use the best engine for their use case in my PDF platform.
+
+- I am an experienced full stack developer with 8 years of python/typescript skills , I have built notion-like rich text editor affine and coding agent openclacky. I want to build my own pdf platform begonia. begonia is very unique pdf platform to managet pdf as text and provide PDF citation easily. I want to build it to be better than Adobe Acrobat, zotero, notion.   could you please offer me a devin max plan with more credits to bring this great idea to reality?
+
+- 
+- 
+- 
+- 
+
+## 1119
+
+- ☑️ Remaining: footnote editing (feature), textbox editing (product absence), cross-cell browser painting (presentation-level).
+  - Footnote story and text box editing do not exist. Both paint; neither has a caret surface. The gate prints that as a product limitation, and the document API itself says live textbox editing is unavailable. Adding fixtures would not create an editor.
+  - A browser selection crossing table cells paints whole cells. Glyph-exact cross-cell painting is proven at projection level (3,754 crossings); the overlay's presentation draws one box per cell. Copy takes the text range while the highlight covers cells.
+
+- Comment anchors on synthetic note/side-story paths fail closed, because readNodePositionAtPath resolves document paths only.
+
+- 🤔 for rich text editor development, please explain : comments anchored to synthetic note/side-story paths fail closed
+  - Note / Side-Story: Complex document formats (such as Word/OOXML, ODF, and publishing engines) separate content into a main story (the primary body text) and auxiliary sub-stories or side-stories—footnotes, endnotes, headers, footers, margin notes, callouts, and floating text boxes. Each story often has its own independent tree, pagination flow, or storage stream.
+  - Synthetic Paths: When an editor projects those separate sub-stories into a single unified tree or DOM for rendering, selection, or import normalization, it often generates synthetic paths—virtual, runtime-constructed addresses (for example, ["__synthetic_note", "fn-4", 0] or a flattened wrapper index) that do not correspond to stable, canonical paths in the persisted document model. Because these paths may be ephemeral, regenerated on reload, or unsupported by the editor's collaborative transform layer, they cannot be trusted as durable anchor coordinates.
+  - Fail Closed: Borrowed from security engineering, failing closed means that when validation fails or an invariant cannot be guaranteed, the system denies the operation safely instead of silently degrading, clamping indices, or continuing with corrupted state (which would be failing open).
+
+- [Understanding "Failed Open" and "Fail Closed" in Software Engineering  _202411](https://authzed.com/blog/fail-open)
+  - Fail Open vs. Fail Closed are concepts applied in code to handle failure scenarios. 
+  - Fail-open allows unaccounted situations to proceed, while fail-closed blocks them. Though fail-open may improve code readability, it can risk functionality. 
+  - Fail Open: A system that fails open defaults to an operational or open state in the event of a failure. This can be critical in systems where continuous operation is necessary, but it may compromise security if not properly managed.
+  - Fail Closed: Conversely, a system that fails closed defaults to a closed or secure state. This is often preferred in security-critical applications where preventing unauthorized access is paramount.
+
+- The only failing check in repository-checks was the newly added flow-boundaries-smoke task (10.15s), due to macOS-specific assumptions running on Ubuntu Linux:
+  - bodySamples queried lineInfo using hardcoded macOS wrap starts ('with a footnote', 'enough words', 'in this column'), and columnsFixture queried the 40-char FLOW_AFTER_BREAK prefix with startsWith, which breaks when Ubuntu serif fallback font metrics wrap at different words.
+  - Both undo in flow-boundary-sweep.mjs and headerGate in flow-boundaries-smoke.mjs hardcoded modifiers: 4 (Meta), which is macOS-only; Linux ProseMirror undo (Mod-z) requires Ctrl (modifiers: 2).
+
 ## 1118
 
-- 🤔 for "Feature matrix" table, typing and cursor  has some issues.  when I click in a table cell , the cursor can show at the right character,  then i type a character, sometimes the character shows before the cursor character.  It  seems that typing in cells that are after the empty cell can reproduce this issue.  
+- Publish as v0.3.1 by moving the failed v0.3.1 tag (since nothing shipped to npm yet)
+
+```sh
+git push --force-with-lease origin main
+
+git tag -d v0.3.1
+git push origin :refs/tags/v0.3.1
+git tag -a v0.3.1 -m "v0.3.1"
+git push origin main v0.3.1
+
+# alternative solution
+# Updated tag 'v0.3.1' (was 54db050)
+git tag -fa v0.3.1 -m "v0.3.1"
+git push origin main
+git push -f origin v0.3.1
+```
+
+- 🤔 for "Feature matrix" table, typing and cursor  has some issues.  when I click in a table cell , the cursor can show at the right character, then i type a character, sometimes the character shows before the cursor character.  It  seems that typing in cells that are after the empty cell can reproduce this issue.  
   - the painted offset and the editing offset are computed by two different code paths, and they only agree by construction when the geometry is simple.
 
 - 🤔 I have a budget VPS with a very good AMD 7950 cpu. What services are better to deploy on this amd vps?  I want to deploy a librechat saas , a postgresql db service, a caddy reverse proxy service on multiple vps, which services are best for this AMD vps?
@@ -419,11 +510,11 @@ cp -a 是归档模式（等价于 -dR --preserve=all），会完整保留权限�
 
 - Both BrowserEditorWorkspace.tsx:36 and BrowserPaginatedEditorWorkspace.tsx:62 call the same hook with the same props
   - Each workspace gets its own controller and its own document 
-  - RichEditorDemo.tsx:139-144 documents why they can't share one LocalRoom yet (two ProseMirror views echoing the same Y.Doc update deadlock the microtask queue — a known collab-layer bug, so the demo keeps documents independent).
+  - RichEditorDemo.tsx:139-144 documents why they can't share one LocalRoom yet (two ProseMirror views echoing the same Y. Doc update deadlock the microtask queue — a known collab-layer bug, so the demo keeps documents independent).
 - BrowserEditorWorkspace: native flow editing
   - ProseMirror's real contenteditable DOM is mounted. Editing is native: the browser handles caret, typing, IME, selection directly in ProseMirror.
   - There is no pagination rendering at all — one continuous scrolling document
-  - the DOM stays a single flow. In web mode the flow estimator even fakes a 1,000,000px-tall page with zeroed top/bottom margins so layout math treats it as endless web flow
+  - the DOM stays a single flow. In web mode the flow estimator even fakes a 1, 000, 000px-tall page with zeroed top/bottom margins so layout math treats it as endless web flow
 - BrowserPaginatedEditorWorkspace: off-screen host + painted pages
   - Hidden host: it can't be display:none: it must stay focusable for keyboard input, IME composition, and clipboard; overflow:hidden confines caret-reveal scrolling.
   - Editing bridge — createPaginatedEditingSession binds pointer/keyboard listeners to the painted pages, maps positions through line geometry back into document offsets
@@ -439,7 +530,7 @@ cp -a 是归档模式（等价于 -dR --preserve=all），会完整保留权限�
 Collaborative undo looked broken too: a probe returned true while leaving the text unchanged. But sharedUndo produced no transaction at all in that probe, which may just mean the Yjs undo scope was empty for a directly dispatched edit — so that is not evidence of a product bug. The plan treats collab as a hypothesis to settle with a real test after fix #1, rather than pre-emptively touching yUndoPlugin.
 
 - [[恢复了]ClinePass的Deepseek咋突然用不了了 - LINUX DO _202611](https://linux.do/t/topic/3160660)
-  - failed to generate stream from Vercel: failed to invoke model 'vmc/cw-deepseek-v41-flash-1017-fallbacks' with streaming: request failed with status 400: {"error":{"message":"user message must have content","type":"invalid_request_error","param":"messages.334.content","code":"invalid_request_error"}}
+  - failed to generate stream from Vercel: failed to invoke model 'vmc/cw-deepseek-v41-flash-1017-fallbacks' with streaming: request failed with status 400: {"error":{"message":"user message must have content", "type":"invalid_request_error", "param":"messages.334.content", "code":"invalid_request_error"}}
 - 💡 新开对话就可以用了
 
 ## 1111
@@ -478,9 +569,9 @@ Collaborative undo looked broken too: a probe returned true while leaving the te
   - 带宽单位：通常使用 Mbps（Megabits per second，兆比特每秒，小写 b）。
   - 下载速度单位：软件（如 curl、浏览器、下载器）通常显示为 KB/s（KiloBytes per second，千字节每秒，大写 B）。
   - 1 Byte (字节)=8 bits (比特)
-  - 网络带宽的标准通常按 十进制（1000 进制） 计算 3.0 Mbps=3,000,000 bits/s
+  - 网络带宽的标准通常按 十进制（1000 进制） 计算 3.0 Mbps=3, 000, 000 bits/s
   - 操作系统和下载工具统计文件大小时，采用 二进制（1024 进制） 计算（ 1 KB = 1024 Bytes 1 KB=1024 Bytes）
-  - 3,000,000 bits/s / 8 /1024 = 366.2 KB/s
+  - 3, 000, 000 bits/s / 8 /1024 = 366.2 KB/s
   - 为什么实际测出的带宽是 2.7 Mbps，而物理带宽说明往往是 3.0 Mbps？
   - 在网络中，传输数据就像快递包裹，真正的“货物”（文件数据）外面需要包装好几层“箱子”（网络协议头）
   - 协议开销（Overhead）：标准以太网最大传输单元（MTU）通常是 1500 字节，其中真正能装文件数据的有效载荷（MSS）一般只有 1460 字节左右，再加上 TCP ACK 确认包、TLS 握手及握手记录头、HTTP 请求头等，协议封装损耗通常在 5% ~ 10%。
@@ -541,15 +632,18 @@ Benchmark first. Run fio and sysbench so you know your real numbers before choos
 
 - i just bought a lxc/nat vps with lxc debian12 template.
   - when i run `reboot` as root, the error is
+
 ```
 
 Failed to set wall message, ignoring: Unit dbus-org.freedesktop.login1.service failed to load properly, please adjust/correct and reload service manager: File exists
 Call to Reboot failed: Unit dbus-org.freedesktop.login1.service failed to load properly, please adjust/correct and reload service manager: File exists
 
 ```
+
 - how to reboot the lxc vps?
 
 - 💡
+
 ```sh
 # alias for reboot --force
 reboot -f

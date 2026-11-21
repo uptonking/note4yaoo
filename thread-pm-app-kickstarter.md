@@ -359,6 +359,32 @@ modified: 2021-10-29T15:02:28.882Z
   - We have a similar example, with Drizzle. If Drizzle would disappear tomorrow, we'd be in a very, very bad place. We sponsor them, and if you look at their list of sponsors, it's all businesses that likely have a similar calculation.
 
 - I maintain an open source browser extension with thousands of users. Yet, the donations I get from sponsorships, around $100 a year, can't realistically cover my expenses.
+# affiliate
+- ## 
+
+- ## 
+
+- ## 
+
+- ## 
+
+- ## 
+
+- ## 如果你想零成本赚美金，你就每天早上盯 Product Hunt 排行榜前五名，专挑刚上线、有 Affiliate（推广分佣）但完全没有中文教程的海外 AI 小工具。
+- https://x.com/Alinsees/status/2123573538083000323
+  - 去官网底下申请个专属分佣链接（一般给 30%–40% 持续抽成），自己跑通一遍写成「国内怎么注册 + 保姆级避坑实操」，铺到知乎、小红书和公众号。
+  - 国内一堆想用海外新工具又找不到门路的人，顺着你的教程点进去付费，一单你就躺拿几十刀。攒够二十篇长尾词教程，每个月睡醒都有两三万人民币进账。
+- 思路可以，但国内平台现在对这类内容审核挺严，封号和限流也得算进成本，不然零成本只是看着香。
+- 小红书露头秒，而且付费意识好像都比不上国外，不然为啥这么多人做出海。
+- 国内的平台要提前养好号，不然发链接容易出问题，1个好的 offer 流量涨起来，比10+个 offer 赚得还要多。
+
+- 从未设想过的道路，这不就是SEO的优化吗？
+
+- 这个其他的产品是不是也合适呀？
+  - 合适的，方法都是相通的
+
+- 我感觉可能每个月几百都悬了。因为我就在做联盟营销。
+  - 实操的人一开口就知道水分在哪，两三万这账估计是按最理想的转化率算的。
 # ideas
 - ## 
 

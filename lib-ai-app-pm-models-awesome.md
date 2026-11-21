@@ -3402,10 +3402,11 @@ modified: 2026-06-20T15:49:57.019Z
   - 修改2fa可以用 https://2fa.show/ 网站修改，也可以下载Authenticator（身份验证器）进行修改。 后续依次修改 密码 踢设备
 
 - [gmailgood ](https://gmailgood.com/)
-  - 全新gmail || 注册时间：2005-2015年 || 所属地区：随机 2FA
+  - ¥12--全新gmail || 注册时间：2005-2015年 || 所属地区：随机 2FA
   - 全新google cloud Platform || 手工注册 || 300$额度 预付费50$ （48小时包首登）
 
 - [91的小店 ](https://gmail91.shop/)
+  - https://wzyp.cn/shop/ainice
   - gmail-5/6: 美区, 混合地区
 
 - [海外邮箱大全 - Gmail/Yahoo/Outlook邮箱账号与API自动发货 ](https://qan8.com/)
@@ -3442,6 +3443,7 @@ modified: 2026-06-20T15:49:57.019Z
 
 - [mall1024 ](https://mall1024.net/)
   - [Google Gmail邮箱售卖1.5、2、2.5起、outlook 0.7元，质保7天首登 _202510](https://www.nodeseek.com/post-391814-9)
+  - 贵
 
 - [牛店的小店 - 链动小铺 ](https://wzyp.cn/shop/7KJU4N9A)
   - 品类丰富

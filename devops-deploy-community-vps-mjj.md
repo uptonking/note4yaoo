@@ -41,6 +41,7 @@ modified: 2026-06-19T06:15:35.007Z
   - 落地鸡: lightlayer, legendvps, bagevm, panstar, zouter, wawo, vp.s
     - bagevm的de
   - 大盘鸡: 大文件存储, 小文件存储
+  - 抗投诉: buyvm瑞士(原卢森堡), alexhost
 
 - vps-vpn/落地
   - 可考虑 普通线路 + 优质落地 的组合， 就是要折腾下
