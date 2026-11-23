@@ -347,12 +347,42 @@ npx -y @tencent-weixin/openclaw-weixin-cli install
 - dev-log
   - ?
 
+- recheck
+  - estk max+ 1207-1215
+  - boc 2233  1215-1220
+
+## 1122
+
+- [Check & update your Android version - Pixel Phone Help ](https://support.google.com/pixelphone/answer/7680439)
+  - Check your Android device’s version: Tap About phone or About tablet and then Android version.
+  - Check for updates: Tap System and then Software updates
+
+http://view-link.cx/B3dM36bHO5i
+$32
+
+- account-ready
+http://view-devin.cx/uxdxDv3GXvI
+$31
+http://view-link.cx/nbPDNKTUNNB
+$32
+
+- done
+
+http://view-link.cx/meAzGwk5Ps0
+$31
+http://view-link.cx/gAGai9CB4Mi
+$31
+
+For a change of my personal usage and work usage of devin, could you please change my account email from jinyaoo86@outlook to MarcusSmith8014@outlook.com ?
+
 ## 1121
 
 - [pokebot申请devin max一些要注意的焚诀 - LINUX DO _202611](https://linux.do/t/topic/3203021)
 
-- voxi
-  - https://wzyp.cn/item/wsjshe
+- doplus
+  - https://wzyp.cn/shop/doplus
+- leida
+  - https://t.me/leida05_bot
 
 - accounts-ready
 https://view-link.cx/PHWterqAXkl
@@ -374,6 +404,27 @@ https://view-link.cx/JEuE5ceTLC5
 https://view-link.cx/bxbq7jLhQQZ
 http://view-link.cx/GwzmuykAU72
 https://view-link.cx/LZm5jH287GG
+http://view-link.cx/PM3uEZiIEiH
+http://view-devin.cx/tOD79DmpBqe
+http://view-link.cx/ykf5FLzJA3y
+http://view-devin.cx/JacMBQcKsaw
+http://view-link.cx/lkOQN5T4xyu
+
+兑换链接刚做出来，可以兑换到你自己的devin号，
+成品号如果佬要的话， 我可以用 outlook 现场注册 devin， 但是我这几天注册的 devin 账号有点多，被风控的可能性大，用起来不稳，
+更推荐佬用自己的 outlook/qq邮箱/google 注册 devin， 然后我发兑换链接给你兑换 Max， 这样风险低， 用起来更稳，
+注册 devin 很简单，只要2分钟， 打开 https://app.devin.ai, 用 outlook/qq邮箱 /google 注册, 不需要验证手机号/地址这些。
+
+可以用这个美国地址
+街道 1844 SW Morrison Street
+城市 Portland
+州 Oregon
+邮编 97205
+
+质保这方面只能保证你登录是有 max 的， 这是 devin 官方和 poke 的活动， 不清楚后面 devin 会不会改变政策， 这个活动看起来明天就结束了。
+
+我的存货马上就用完， 现在devin max 已经关门， 开不出新号了， 现在市场价已经 400+ ， 市场上号很少了，，，
+我还有一个 outlook 登录好的自用号， 佬如果真的想要， 我可以 300 出给你 😘
 
 ## 1120
 

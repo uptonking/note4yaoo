@@ -38,9 +38,11 @@ modified: 2022-11-07T10:25:12.034Z
     - 🇨🇳 guangzhou fengchi
       - Longxi Bus Baoyangchang
       - No.5 Yuhai Road Longxi Street, Liwan District, Guangzhou, Guangdong Province, China, 510378
+      - 荔湾区海龙街道龙溪风池村727号菜鸟驿站
       - 合力轮胎店 Heli Tire Store
       - 13710198827
-      - 广东省 广州市 荔湾区 40 米 邮政编码: 510378
+      - 广东省 广州市 荔湾区 40 米 
+      - 邮政编码: 510378
     - 佛山市顺德区
       - 528311
       - 广教地铁站C出口美的小区

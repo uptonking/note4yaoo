@@ -659,6 +659,84 @@ https://dlercloud.com/user/shop
 
 - ## 
 
+- ## 
+
+- ## [webshare的代理如何在苹果手机圈叉这个app上使用 - LINUX DO _202505](https://linux.do/t/topic/683970)
+  - 买了 webshare 的代理，用苹果的小火箭导入使用没问题，但要怎么导入圈叉呢，找了个遍没有教程
+
+- 用 socks5
+不过大部分都是弄一个 vps 做链式代理
+
+- 就是链式链接，clash 里的 dialer-proxy
+圈 X 真他妈杀软 , 一年下来不怎么更新，不更新协议，净圈钱.
+
+- ## [webshare可以访问wise, n26吗 _202606](https://www.nodeseek.com/post-784993-1)
+  - 之前用的DataImpulse屏蔽这些金融机构，都访问不了， webshare这家可以访问吗？
+  - 我测了确实可以，不过这家IP好脏啊
+- webshare说是有审计
+但至少我没试出来
+随便打开几个美国银行都能打开
+
+- ## 📌 [【已出】 Webshare伪家宽 套餐$8.58/年 250g/月 当前ip质量还可以 _202609](https://www.nodeseek.com/post-908339-1)
+  - 套餐 $8.58/年（新套餐已经涨价到$12.6/年）
+  - 1 proxy, 250g单向流量/月, 50次刷新/月
+  - 一个ip，每月50次刷新机会
+  - 刷新的时候可以选ip段和asn，找到好的ip段和asn刷出来纯净的ip就比较容易
+
+- [webshare替代品 - LINUX DO _202506](https://linux.do/t/topic/727471)
+
+- ## [[2026]保姆级webshare家庭IP成品节点从选配到clash配置一站式教程 - LINUX DO _202608](https://linux.do/t/topic/2708515)
+  - 在 clash verge 上配置 Webshare 链式代理
+
+- ## [webshare 今天刷干净IP呢 发现降价了？一年的Private档位直接12刀了，老套餐买的贵的直接从新订阅就会退款多付款的到余额了，买的贵的哥们快去从新订阅下退款吧，《已有多人成功可便宜7-8美金》 _202611](https://www.nodeseek.com/post-1040894-1)
+  - webshare 今天刷干净IP呢 发现降价了？
+  - 原来的价格10个更换IP的Private档位是$16.7美元一年, 现在的50个更换ip是$13.86一年比原来的10个还便宜
+  - 现在最低配的Private10个更换IP一年12刀
+  - 之前都没12刀了 现在又有了之前Private最低价的就是16.7刀 现在是12.x刀 价格变动有点奇怪 羡慕8刀的我也想要8刀的
+  - Private档位降价了，如图演示一样50个ip的比以前10个ip的还便宜，但是Dedicated这个档位根据评论区来看 价格没变动，很奇怪不知道为什么
+  - 贵价买的订阅哥们，可以直接去更换下套餐就降价了, 多付的钱会直接退到账户余额
+
+- 他家的ip好像禁了电商平台的，你试试 dashboard.stripe.com 能不能访问
+  - 屏蔽了银行支付的有两个一个是gpt的 还有一个忘了 查一下就知道了 这方面是不行了 难受不过支付的也比较少我 影响不大
+
+- 我们的代理服务器限制了对 Stripe 作为目标的访问，包括结账页面以及仪表盘中的账户验证页面。
+此措施是应 Stripe 要求实施的；完成 KYC 认证不会解除对该目标的限制。
+
+这个Stripe是肯定屏蔽了问过 然后别的的话
+是的——出于安全考虑，我们的代理网络已屏蔽 Stripe 和 Link。针对这些域名的请求无法通过代理，您需要直接连接互联网才能访问它们。
+其他网站也可能受到限制，尤其是在轮换型住宅代理上。常见的受限类别包括：
+银行和金融机构
+政府网站
+流媒体平台
+票务服务
+邮件服务
+部分娱乐平台
+要查看您的账户中实际被屏蔽的域名：
+前往仪表盘：https://dashboard.webshare.io/
+打开“统计”→“错误”
+点击 forbidden_host 错误，即可查看您尝试访问但被屏蔽的域名。
+
+- 下载带宽在多少
+
+- ## 🐛 [黑五来了有啥家宽值得买的？不想用垃圾webshare了 ban了stripe _202611](https://www.nodeseek.com/post-1067782-1)
+  - 搞gpt绑卡都加载不了 气死了 一查才知道webshare ban了支付网站！！！之前都没有的！！
+  - 想看看有什么划算一点的能买？proxy-seller? rolaip?
+
+- 动态我有哦 但是我想静态的 挂AI啥的
+  - 那就买 Socks 5
+
+- ## [有没有人也用webshare的 _202611](https://www.nodeseek.com/post-1071539-1)
+  - 有没有人也用webshare的，我纠结IProyal跟webshare
+
+- webshare我有在用，2-10档的，所有ip我都测过了基本就是伪家宽，欺诈分低的没几个，c端画像普遍50+代理，双isp也就那样，我现在已经吃灰了，刷了几个好ip，留着当一个动态流量ip玩了
+
+- ## [求类似webshare 的商家 _202611](https://www.nodeseek.com/post-1065228-1)
+  - 类似的商家 可以买家宽/伪家的 ip 可以免费换的 求推荐 想链式当落地
+
+- 1024proxy、birghtdata、iproyal、onesproxy
+
+- 之前还嫌弃webshare伪家宽ip质量不行，结果现在8刀一年简直香迷糊了
+
 - ## [鸡腿求webshare平替 _202511](https://www.nodeseek.com/post-514696-1)
 需要webshare s5代理 平替商家
 要求是: 全球随机地区 长效 固定/轮换ip 不限流量 不限连接数

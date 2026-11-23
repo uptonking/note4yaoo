@@ -81,6 +81,206 @@ modified: 2026-10-27T15:02:37.816Z
 
 - ## 
 
+- ## 
+
+- ## 
+
+- ## [常见境外手机号的简单整理 - LINUX DO _202611](https://linux.do/t/topic/3216176)
+- 简单讲讲境外手机号有什么用，其实站内分享境外手机号的帖子是有不少的，但是很少佬讲哪些场合是比较需要的，仅供参考，免得各位搞了以后发现没什么用：
+
+注册 TG，WhatsApp
+其实 + 86 是可以注册这两玩意儿的，但是一来接码并不稳定，二来，我相信你也不愿意用 + 86 干这种事情吧？
+
+注册外区 PayPal
+PayPal 每个区都是独立并且严格限制当地居民使用的，因此，你注册哪个区的 PayPal，就会要哪个区的手机号，你注册美区就要 + 1，注册英区就要 + 44
+
+Github 申诉
+我折腾这个勾 8 玩意儿的初衷就是，我的 Github 账号被 Flagged 了，至今没有复活，而申诉需要接码，+86 不行就算了，+852 居然也不行
+
+AI 接码
+这个各位佬应该很熟悉了，最典型的就是 CodeX 的验证，853 和 852 都用不了
+
+注册 Google 账号
+如果你喜欢古法手搓少量 Google，并且不希望账号去世，显然还是要准备几个手机号绑定的
+
+注册 WeChat
+当使用非 + 86 手机注册或者绑定微信的时候，微信会自动转变为 WeChat，可以体验一些神奇的功能，例如 WeChat Call；另外，WeChat 在新注册未实名未绑卡的情况下，支持微信支付调用 Apple Pay 付款。
+
+- 手机号之间其实亦有区别。
+
+一般来说，实体号远优于虚拟号 / VoIP，很多网站（例如 PayPal）会殴打虚拟号。
+
+因为你压根就不会真的去这些国家，因此，漫游的稳定性尤其重要，在这方面，大运营商优于小运营商，实体运营商优于虚拟运营商。
+
+> 原则上，大部分卡片都要求在当地激活以后才允许漫游
+
+国家方面，英 / 美 / 德等欧美大国属于一等公民，基本上不担心被卡的问题，除非是 PayPal 这样面向当地的商家。
+
+爱沙尼亚，菲律宾、泰国这些属于二等公民，大部分时候没啥问题。
+
+剩下一些神奇国家，没有特别需求的话其实没必要搞。最推荐的做法是三持，香港 + 大陆 + 一张 Tier1 国家的卡。大部分情况下，香港的卡就很 OK，不仅资费低，续费也方便，漫游更是毫无问题。
+
+- Prerequisite
+一只原生 esim 的手机 (opt)
+玩这个务必准备一台，比写卡好用很多。
+iPhone 的话可以考虑无锁 SE3, 大约 650 元
+Android 的话随便找
+iPhone 拉 Wifi Calling 要更麻烦
+
+一张可写的卡 (opt)
+不做太多推荐，有很便宜的，最便宜十几块钱，但是你要是觉得卡对你很重要，我建议是买贵的。
+
+中国护照 (opt)
+求求各位去办一个吧，真的很有用的，求求你了
+
+MasterCard/Visa
+去办一张，求求你了。
+
+- 英国 VOXI
+本期明星产品
+
+亲爹：Vodafone
+
+你看它爹是谁你就知道为啥首推它了，接码又快又稳，超过 1 秒算炸单
+
+保号规则
+180 天内余额变动一次即可延长有效期
+
+最近部分佬疑似出现了 Pay As you Go 要求上套餐，否则关户的情况，但是我这里还没有遇到。
+
+教程极速版
+首先从野生渠道获取一只 VOXI 首月优惠码，我是花费 7CNY 获取的。
+
+VOXI 官网注册，选择 10GBP/month 的套餐，不要开翻译，提前获取一只野生英国地址。
+
+给不了解的佬科普一下，英国的地址和邮编是高度绑定的，你输入邮编就能蹦出来地址，所以别瞎编啊。
+
+然后再补充一点，英国是少数不推行 PrePaid 实名制的国家之一，你什么证件都不需要提交。
+
+该填的填，注意生日不要乱填，我不建议乱填除了地址以外的任何信息，后续 esim 的 pdf 是通过生日加密给你的，你要是乱填就拿不到了。
+
+该填的填完以后，就是支付 0 元环节。直接用国内的万事达就可以正常支付，实测招行万事达很流畅支付 0 元。
+
+可以绑定 PayPal，但是我不知道这里的 PayPal 能否用国区的，不过之后绑定是可以用国区 PayPal 的。
+
+在支付 0 元以后，你成功下卡了，这个时候可以并行做两件事。
+
+第一，去邮箱激活 esim，刚开始没有信号，是正常的，深呼吸，非常合理。
+
+第二，去 VOXI 官网自助取消套餐，也就是改成所谓的 Pay As you Go。取消完以后就不会扣钱了，如果你确实非常担心，可以联系人工客服解绑支付方式，我解绑了，但是我认为其实没有必要。
+
+到这个时候基本上就没啥问题了，还记得刚刚我说的没信号吗？改一下 APN，信号就会出来了。
+至此就可以正常用了，花费 0 元。
+
+充值，Wifi Call，保号
+首先，一开始可以不充钱，理论上你可以 0 元先用半年。
+经过我的实测，iPhone 之所以拉不动，原因非常简单 ——Apple 校验位置不在英国，漫游的时候不允许 Wi-Fi Calling。
+
+因此，iPhone 需要改定位，由于最新版苹果已经吊销了证书，并且强制不信任自签，MITM 已经失效，你得搭配尾插。在我的测试里面，只需要改定位，不需要搭配相应网络，就能成功拉起。
+
+拉起 Wifi Calling 能够保证你发出短信，但是我现在不拉也是可以发短信的，漫游发的话会贵一点，8 便士 1 条，总体上其实还好。拉了 Wifi Calling 的话，短信电话都是本地资费。
+
+保号的话，即便是不能发短信，你也可以选择充值保号。充值不要去官方充，官方充不了，去 Vodafone 的神奇小网站充，非常简陋的那个，一次最小 5GBP, 只支持 Visa/MasterCard，国内卡可以直接用。
+
+Android 的 Wifi Calling，各位佬自显神通吧。
+
+- 爱沙尼亚乌龟卡
+我最早用的卡，Github 接码没啥问题，但是乌龟后期是需要抽奖的，反正我开的稍微早一点的卡是没有收不到码的情况。
+
+教程极速版
+直接去乌龟家买，买到以后就可以直接用了（首次购买貌似要等 1-2 天才能收到码），支付也很方便，不要求 V/M，乌龟也是不用实名的，费用的话印象中很便宜，就 3EUR 还是 4EUR 吧。
+
+然后担心接码接不到怎么办？关键看一个点，WhatsApp，只要能注册 WhatsApp，后续大部分码都可以从 WhatsApp 走，因此先试试 WhatsApp。
+
+不支持 Wifi Calling 哦，正常的收收短信就好，只要在用的话，保号不要钱。
+
+- 美国 Saily
+抽奖王，一念神魔。
+
+我之前是付费的 1.99USD / 月的版本，号码我抽到的是相当好用的，能过 PayPal，从未有收不到的情况。但是这玩意儿太看脸，你不能保证你抽到的号码是好号码，好在据说现在可以重抽。
+
+这玩意儿你抽到好用的就非常好用，但是，我要说但是，它的支付方式是改不了的，也就是但凡你的那张银行卡寄了，你的电话卡就寄了！
+而且这个本质上是租用卡，和买卡是不一样的，你是没有所有权的。
+
+加上挺贵（2 刀 1 月），我直接放生了 —— 其实是因为美区 PayPal 被封了，没招了。
+
+- 菲律宾 DITO
+Maya 的小玩具，注册 Maya 必备。很便宜，就 89 比索，大概 10 块钱，保号的话是能看到有效期的，非常方便，可以通过充值 5 比索的方式保号，Maya 可以直接充值，达到东南互保的目的。
+买卡的时候可以走微信支付。
+
+教程极速版
+你需要伪装成菲律宾的长居外国人，因此护照是必须的。
+
+冷知识：菲律宾强制 SIM 卡实名制。
+
+装完外国人 KYC 以后，卡就可以用了，这卡是支持 Wifi Calling 的，但是，它不支持 iPhone 的 Wifi Calling！你用 iPhone 的话，大概率显示的是 Vo NL，也就是 Vodafone 荷兰！反正是拉不起来的，iPhone 我建议没必要试了，Android 可以试试。
+
+雷点
+为啥我把这个玩意儿放这么后呢，是因为这个玩意儿我实测基本上收不到 Maya 和 DITO 自己以外的任何验证码，怀疑是被国内运营商屏蔽了，但是有人实测拉起来 VoWifi 以后就能收到一堆垃圾短信。
+
+我的建议是，可以试试，反正不贵，但是你拉不起来 Wifi Calling 的话，多半只能当 Maya 工具人。
+但是就冲着 Maya，你也应该开一张，这是我认为相当好搞的一张正经国外银行卡了。
+
+- 香港 Club Sim
+同样是老生常谈的一张卡了，这张卡我推荐所有人都留一张。
+首先，你在香港 711 买到的是实体卡，是可以直接插进你手机的，压根不需要准备 esim。
+其次，这个玩意儿漫游收短信稳如老狗，不存在收不到的，和 VOXI 一样，慢一秒算炸单。
+最后就是，保号一年只要 15HKD，而且你真超了几天，其实也不会管你。
+都去香港了，顺便把中银、ZA、汇丰 / 恒生给办了吧，求求你了。
+汇丰和恒生二选一，不要都办！中银看脸，ZA 是保底的。
+
+- 德国 O2
+开户麻烦，需要护照，不过保号不贵
+
+- 新西兰 OneNZ
+有点贵，不太愿意买，要一百多
+
+- 泰国 AIS
+门槛不高，但是 Wifi Calling 被冲烂了，现在境外不能 Wifi Calling，感兴趣的可以试试
+
+- 美国红包卡
+红包卡，一年 30 刀，买的时候要注意操作，不然容易被肘击，要当游客。
+美国卡需要设置 911 地址才能 Wifi Calling!
+
+- 美国 Tello
+贵的 1p，一个月 5 刀，富哥专属
+
+美国卡需要设置 911 地址才能 Wifi Calling!
+
+理论上都需要在美激活，自己找邪修办法吧
+
+- The End
+差不多就这么多了，我认为对于大多数人来讲，VOXI+Club Sim 就够用了，号码不在于多在于精。
+美卡的话其实真的没啥用，不然我也不至于放生
+你薅再多的卡，最后也只能同时用 2 张不是？
+
+- 👥 
+
+- 为啥说美区卡没啥用
+  - 刚需 + 1 手机号的场合很少，基本上就是 PayPal 美区和一些美区银行
+  - 而美国的银行开户基本上刚需转运地址 + ITIN，也就是光手机号解决不了问题
+
+- 给佬更新下 saily 卡使用，其实付款周期和银行卡都可以改，方法是取消当前套餐，等套餐到期后，会有继续订阅当前号码的选项，就可以改付款周期和银行卡了
+
+- 如果准备耍的话不要用杂牌的小白卡，之前好像是 watchdata，经常识别不出来以及对于某些卡（saily）会通讯失败自己抹 STK，没那种管理用的读卡器玩起来很吃屎。
+
+- 专门买 esim 手机是不是太奢侈了，se3 能用来订阅常见软件的低价区吗，能的话对安卓党来说还算不亏
+  - 不奢侈的，你可以这样想，比如说你花 600 块钱买了一个 iPhone se 3，看起来是花了 600，但是那个手机以后是可以卖的，假设卖的时候可以卖 400，你实际上成本只有 200 而已
+  - 而且有了一部 iPhone 以后，你可以体验 apple pay，然后也可以进入苹果生态，总体来说真的很值的
+  - 低价区的话，随便哪台 iPhone 都可以，注册一个低价区账号然后走礼品卡呗
+
+- 作个补充，佬友认可的话可以加进去：新西兰的 OneNZ，因为我自己是有新西兰绿卡，所以是办了一张，解码和漫游应该是没啥问题的，保号没有说的那么贵，一年要充一次（最低应该是 10NZD，大概是 40RMB）。只是这个要本地激活，便利店 / 商场就能买到实体卡，如果要去旅游的话可以顺便搞一张，不要 kyc，5min 就办好了，但是不去本地的话估计不太能搞。
+
+- 还有菲律宾 global one，smart。我买的 global one 还好，就是有时候国内会屏蔽菲律宾号。
+那个 voxi 拉 wificalling 不需要挂节点，国内 ip 就能拉，别挂节点，秒拉
+
+- 恒生是 hsbc 子公司，汇丰集团有个特点就是风险共享，如果恒生关户，hsbc 也会关，反过来 hsbc 关了，恒生也会关。开的越多，被关概率越高。
+
+- 白板护照可以不，还没出过国
+  - 可以的，护照的作用是实名，不看你签证的
+
+- esim 最大的痛点是一旦卡 / 手机坏了，得找运营商重新绑卡。 VOXI 支持线上客服受理吗？
+
 - ## 💡 [出售1年以上的 google voice 自带老邮箱，稳定，出售邮箱接码登录TG号（telegram)，代充值TG会员，星星和购买礼物， _202611](https://www.nodeseek.com/post-1030133-1)
 保号方法
 
@@ -232,12 +432,25 @@ tello不错，不需要全局代理。还能每月滚存未用通话时间
 
 - ## 
 
+- ## 
+
+- ## 
+
+- ## [iPhone 有锁机能用 eSIM 吗？ - V2EX _202310](https://www.v2ex.com/t/982366)
+  - 最近想入一台有锁的 SE3 ，想问问能不能用 eSIM ？ 或者运气好的情况下解锁了之后能不能用 eSIM ？
+- 没有实体和 esim 的限制，有锁的必须要至少有一张 sim 卡来解锁，不管他是不是实体的
+
+- 有锁机的意思就是只能用这个运营商，管你是 sim 还是 esim 。
+
 - ## [iPhone se3 最多可以写多少个esim？ 有大佬实测过没 _202510](https://www.nodeseek.com/post-477619-1)
 - SE3的容量是1m的，能存多少个，取决于esim的文件大小
 例如，mtn一个10kb，那你存几十个都没问题
 如果是澳门ctm 80kb，存10个就差不多了
 
 - 最后发现还是estk 之类的好用，因为换手机方便
+
+- ## [iPhone SE3和iphone 13mini _202609](https://www.nodeseek.com/post-953339-1)
+- 13好，se3全屏手势有问题，部分无法操作，一定要按home键才能返回主界面, 或者使用辅助小白点，反正就是要第三方。
 
 - ## [16E 和 SE3哪个适合作为 eSIM 手机？就是基本也就用一下 eSIM。 _202607](https://www.nodeseek.com/post-813079-2)
 - se3+外版+无锁+<=iOS18=目前原生备用esim最佳选择
@@ -336,6 +549,19 @@ Multiple Enabled Profiles，双卡双待（指双esim卡）
 
 - 因为港版从 11 还是 12 代开始 sku 就变了，之前是亚太版通用区域 ZP/A ，现在只有新加坡还在用这个 model 。港版用了新的 ZA/A
 
+- ## Does iPhone 13 mini support dual-eSIM activation at the same time? 
+- Yes, the iPhone 13 mini supports two eSIMs active at the same time. The whole iPhone 13 lineup (mini, 13, 13 Pro, 13 Pro Max) works the same way, so the mini isn't an exception.
+- Two active lines: You can run two eSIMs at once, or one physical nano-SIM plus one eSIM.
+- It holds eight or more eSIMs, so you can swap lines without deleting old ones.
+- Both active numbers can make and take calls, FaceTime, iMessage, and SMS.
+- Mobile data: Only one line uses cellular data at a time. Turning on Allow Cellular Data Switching lets data shift during calls.
+- Carrier lock: To run two different carriers together, the phone must be carrier-unlocked.
+
+- Mainland China (A2629): This model has no eSIM and only holds one physical nano-SIM.
+- Hong Kong and Macao: Unlike bigger iPhone 13 models sold there, it has Dual eSIM plus one nano-SIM.
+- US (A2481) and other regions: These models support Dual eSIM and still keep a physical nano-SIM slot.
+  - Carrier lock: a locked phone may only accept eSIMs from the locking carrier, so other eSIMs may not activate.
+
 - ## [13mini 是物理上的双卡双待吗 ？ - V2EX _202109](https://www.v2ex.com/t/803561)
 - 两张 eSIM 双卡双待或者一张实体卡和一张 eSIM 双卡双待
 
@@ -352,7 +578,7 @@ Multiple Enabled Profiles，双卡双待（指双esim卡）
 
 - 苹果的双卡体验做的太差了
 
-- ## [iPhone 最多能安装多少张 eSIM？（截止2025.10最新机型对照表） _202601](https://www.nodeseek.com/post-572623-1)
+- ## 📌 [iPhone 最多能安装多少张 eSIM？（截止2025.10最新机型对照表） _202601](https://www.nodeseek.com/post-572623-1)
 不同型号的 iPhone，能安装的 eSIM 数量也不一样
 
 iPhone XS、XS Max、XR 到 iPhone 13
@@ -1087,7 +1313,7 @@ WhatsApp 无法收到短信验证码，但是可以收到语音验证码
 
 - ## 
 
-- ## [VOXI 英国 eSIM｜首月 0 元｜国内漫游免费收短信｜已激活成品号 / 代下单 / 6RMB优惠码 _202611](https://www.nodeseek.com/post-1053717-1)
+- ## 🛍️ leida [VOXI 英国 eSIM｜首月 0 元｜国内漫游免费收短信｜已激活成品号 / 代下单 / 6RMB优惠码 _202611](https://www.nodeseek.com/post-1053717-1)
 
 🎟️ 首月 0 镑优惠码	7 元(ns用户6元)	仅提供优惠码，需自行选择10镑套餐完成下单
 📱 带 4 成品号	25 元	电话号码中含数字 4，通过 NodeSeek 官方邮箱转移
@@ -2313,7 +2539,7 @@ Kolet（法航荷航合作）
 套餐价格 → 覆盖国家 → 有效期 → 高速流量 → 限速规则 → 漫游运营商 → 落地 IP → 是否支持 5G → 是否支持通话/短信。
 
 - 上台 ctm，38 澳币，三地 500 分钟双向，5gb 流量，是不是天花板了，按月支付，每月 38 澳门币，hotlink 也有一张，觉得意义不大
-# discuss-sms-esim-card/estk
+# discuss-esim-card/estk 🔧
 - ## 
 
 - ## 
@@ -2325,6 +2551,21 @@ Kolet（法航荷航合作）
 - ## 
 
 - ## 
+
+- ## 💡 [ESTKme Dot 使用指南：从入门到使用，一篇看懂 - eSIM 奶昔论坛 _202611](https://forum.naixi.net/forum.php?mod=viewthread&tid=16081)
+  - ESTKme Dot 附送type C和USB转接口，支持电脑和手机写卡，本教程以电脑使用为例
+  - 收到货后，我们把卡ESTK插到ESTKme Dot，再把ESTKme Dot插入电脑，电脑打开：https://store.estk.me/downloads，根据你的系统下载ESTKme的eSIM管理软件
+  - 支持手动输入和上传照片进行添加eSIM
+- 手机端操作也一样吗
+  - 一樣，不過手機端可以用相機掃二維碼
+
+- ## [estk的red和dot读卡器到底有啥区别啊 _202609](https://www.nodeseek.com/post-927926-1)
+  - 在estk官网发现有两个读卡器，那个red似乎很久都没有新上架了，反而上架了dot，不知道有什么区别
+- dot没有蓝牙功能，dot改成了自弹式卡槽，新增了放卡针位置，厚度比red厚很多
+
+- [estk red读卡器和dot读卡器有什么区别呀 - eSIM 奶昔论坛 _202609](https://forum.naixi.net/thread-15259-1-1.html)
+  - red读卡器的蓝牙功能可以在iPhone上使用吗？
+- 我red插上蘋果結果還是用usb的功能
 
 - ## [eSIM卡托！国内也能用海外eSIM - YouTube _202511](https://www.youtube.com/watch?v=8DS84vibM_E)
   - iphone + android
@@ -3662,7 +3903,9 @@ ultramobile t-mobile 3刀
 - 美国 Saily: 保号省心
   - 开通手机号码功能时需要进行身份验证
   - 这个 kyc 用中国身份证或护照可以吗
+
     - 可以， 身份证也可以
+
   - 保持号码订阅即可: $0.99 / 月
 
 - 香港 CSL: 但香港使用必须实名
