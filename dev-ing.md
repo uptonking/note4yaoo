@@ -351,16 +351,51 @@ npx -y @tencent-weixin/openclaw-weixin-cli install
   - estk max+ 1207-1215
   - boc 2233  1215-1220
 
+## 1124
+
+- In Chrome browser, how to clear the cookies/local-storage/data without opening the website in a tab and delete using chrome devtools? 
+  - Go to chrome://settings/content/all in the address bar. This is Settings → Privacy and security → Site settings → View permissions and data stored across sites.
+    - Type the domain in the search box.
+    - Click the trash icon next to the site, or expand the row and click Delete data.
+  - or Press Ctrl+Shift+Del (Cmd+Shift+Delete on Mac), or go to chrome://settings/clearBrowserData.
+
+### 售前
+
+- 还有的， 可以发送outlook邮箱账密， 然后登录 devin 就是 max
+- 21号兑换的，正常会在12月21号到期， devin是美国时间， 所以应该会在北京时间12月22号到期
+
+- 你已经拍下了， 你付款吧， 我马上就可以把账号可以啊 ， 很快的
+
+- 
+- 
+
+## 付款后成交前
+
+- 你现在方便打开 devin 吗， 我让你先登录看下 Max
+
+- 你登录 devin, 点击 设置/settings > organization  > plans ， 能不能看到现在是 Max ?
+
+- 我要把 devin 的 这个outlook 邮箱给你，现在把outlook的辅助邮箱改成你的， 你先给我一个你的邮箱吧
+
+- 选最下面， use  email  code
+
+- 
+- 
+
+## 售后及咨询
+
+- 
+- 
+
 ## 1122
 
 - [Check & update your Android version - Pixel Phone Help ](https://support.google.com/pixelphone/answer/7680439)
   - Check your Android device’s version: Tap About phone or About tablet and then Android version.
   - Check for updates: Tap System and then Software updates
 
+- account-ready
 http://view-link.cx/B3dM36bHO5i
 $32
-
-- account-ready
 http://view-devin.cx/uxdxDv3GXvI
 $31
 http://view-link.cx/nbPDNKTUNNB

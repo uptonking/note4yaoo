@@ -1941,6 +1941,8 @@ EOF
 - 
 
 - please check whether the 4 ports are open and tcp/udp are working well on each vps.
+# naming
+- i want to add a prefix or suffix to word "agent" to express a feature of AI agent. I might use it as the logo or brand name for my agent/llm product. Please design some good names for me
 # more
 - When a task requires deleting, moving, or renaming more than one file, stop and present a clear list of affected files. Do not execute the command until the user provides approval or confirmation. 
 

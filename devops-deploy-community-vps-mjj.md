@@ -2251,16 +2251,17 @@ v6论坛搜索一下，手把手下asn v4 ipxo可以租 或者去看有些出租
 
 - ## 
 
-- ## [【Yabs】RackNerd 1.5 GB Ryzen 7950X 性能小钢炮 $9/年 _202611](https://www.nodeseek.com/post-1060067-1)
-- [【YABS】RN 闪购 1.5G AMD _202511](https://www.nodeseek.com/post-523615-1)
+- ## 
 
-- [【已出】RackNerd洛杉矶DC03锐龙7950X3D年付9刀 _202611](https://www.nodeseek.com/post-1064439-1)
+- ## 🆚 [欧洲小鸡对决 Bero 12o 1C2G20G vs Hostsailor $6 1C1G30G _202610](https://www.nodeseek.com/post-985838-1)
+- Bero还是顶啊，不管是U、内存、还是硬盘。 尤其是硬盘，正常U屌的，硬盘一般会有些拉，但我真没想到Bero给的硬盘也不错。
+  - 12o的硬盘太小了点，不知道用来干啥。
 
-- [【已出】出RackNerd 1.5 GB Ryzen 7950X VPS (Black Friday 2023)性能小钢炮 _202610](https://www.nodeseek.com/post-966723-1)
-  - RN: 圣何塞机房、年付：19刀 、 1.5 GB Ryzen 7950X VPS（2023年黑色星期五）
-  - 1C/1.5G/30G/4.88T/1Gbps
+- 可以挂下单核的计算任务？或者需要单核劲霸的项目？ 
 
-- [【测试留档】RackNerd - 1.5 GB Ryzen 7950X VPS (BF2023)，19美元年付 _202605](https://www.nodeseek.com/post-724119-1)
+- 
+
+- ## [【已出】BeroHost-12o 性能小钢炮｜传家宝｜ AMD 9575F 1C2G ｜20G nvme｜无限流量 5Gbps口子｜UDP看Emby速度飞起 _202610](https://www.nodeseek.com/post-1010343-1)
 
 - ## [【NQ】Bero 12o 1c2G 小鸡，单核直逼 1800 分！ _202604](https://www.nodeseek.com/post-670279-1)
   - 终于知道论坛里大家为什么更多地讨论netcup 1o而不是bero 12o了，看线路好像是绕英，直连延迟比netcup高一大截，属于是三网每一个能双用的，回头搭个节点试试，不行套CF照样是条好汉。
@@ -2271,6 +2272,43 @@ v6论坛搜索一下，手把手下asn v4 ipxo可以租 或者去看有些出租
 - 稳定1700-1800最后，就是这个水平了开始2000+是因为没开卖，新母鸡跑分当然高
 
 - [测评 bero再超兽要到1500的单核了 _202610](https://www.nodeseek.com/post-964717-1)
+
+- ## [[NodeQuality留档]BeroHost EPYC 9275F 1c2g 14个月 12o _202510](https://www.nodeseek.com/post-468182-1)
+两款都是12o
+EPYC 9275F
+CPU: 1
+RAM: 2 GB
+NVME: 20 GB
+IPv4: 1
+IPv6:1 /64
+Traffic : not sure
+无AFF直达：https://bero-host.de/server/prepaid-kvm-rootserver-mieten
+
+Ryzen 9950x
+CPU: 1
+RAM: 1 GB
+NVME: 10 GB
+IPv4: 1
+IPv6:1 /64
+Traffic : not sure
+无AFF直达：https://bero-host.de/server/prepaid-ryzen-vserver-mieten
+
+- ## [【测评】BeroHost 9950X 1C2G 20G 18 EUR / 年 性能小鸡 _202512](https://www.nodeseek.com/post-543430-1)
+  - BeroHost 一天一优惠的活动机 (12.14)
+  - AMD Ryzen 9950X 1C 2G 内存 20G 存储
+  - 流量 Fair Use, 当 10T/月 就好
+  - 亮点是 9950X 单核高性能，这家之前还做过 9950X 1C1G 12 EUR / 年的活动
+
+- ## [【Yabs】RackNerd 1.5 GB Ryzen 7950X 性能小钢炮 $9/年 _202611](https://www.nodeseek.com/post-1060067-1)
+- [【YABS】RN 闪购 1.5G AMD _202511](https://www.nodeseek.com/post-523615-1)
+
+- [【已出】RackNerd洛杉矶DC03锐龙7950X3D年付9刀 _202611](https://www.nodeseek.com/post-1064439-1)
+
+- [【已出】出RackNerd 1.5 GB Ryzen 7950X VPS (Black Friday 2023)性能小钢炮 _202610](https://www.nodeseek.com/post-966723-1)
+  - RN: 圣何塞机房、年付：19刀 、 1.5 GB Ryzen 7950X VPS（2023年黑色星期五）
+  - 1C/1.5G/30G/4.88T/1Gbps
+
+- [【测试留档】RackNerd - 1.5 GB Ryzen 7950X VPS (BF2023)，19美元年付 _202605](https://www.nodeseek.com/post-724119-1)
 
 - ## [【NQ存档】 FireVPS LXC 1C (5950X) + 1G + 15G + 1T $6.99 USD / Annually _202611](https://www.nodeseek.com/post-1041757-1)
 
@@ -2339,16 +2377,6 @@ D-4	2	8 GB	80 GB	10 Gbps	✅	✅ /64	€18	购买 D-4
 - ## [（nq留档）solid CA 4c2g50g 续费15.75$/年，kuroit SG 2c2g25g 续费15$/年 _202609](https://www.nodeseek.com/post-905396-1)
 - 
 - 
-
-- ## 🆚 [欧洲小鸡对决 Bero 12o 1C2G20G vs Hostsailor $6 1C1G30G _202610](https://www.nodeseek.com/post-985838-1)
-- Bero还是顶啊，不管是U、内存、还是硬盘。 尤其是硬盘，正常U屌的，硬盘一般会有些拉，但我真没想到Bero给的硬盘也不错。
-  - 12o的硬盘太小了点，不知道用来干啥。
-
-- 可以挂下单核的计算任务？或者需要单核劲霸的项目？ 
-
-- 
-
-- ## [【已出】BeroHost-12o 性能小钢炮｜传家宝｜ AMD 9575F 1C2G ｜20G nvme｜无限流量 5Gbps口子｜UDP看Emby速度飞起 _202610](https://www.nodeseek.com/post-1010343-1)
 
 - ## [【溢价300收】RackNerd 2025第三波闪购13.88$/year 2c2g 7950x _202611](https://www.nodeseek.com/post-1025442-1)
 - RN唯一值得溢价的一款，我400多收的
