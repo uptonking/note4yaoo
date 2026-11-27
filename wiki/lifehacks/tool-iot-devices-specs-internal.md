@@ -29,6 +29,52 @@ modified: 2024-09-25T15:17:42.743Z
 - 屏幕 尺寸、分辨率、刷新率
 - 电池 容量、快充协议
 
+## iphone 13 mini
+
+- [iPhone 13 mini - Technical Specifications - Apple Support _202109](https://support.apple.com/en-us/111873)
+
+iOS 15, upgradable to iOS 27.2
+
+- Dimensions	131.5 x 64.2 x 7.7 mm (5.18 x 2.53 x 0.30 in)
+Width: 2.53 inches (64.2 mm)
+Height: 5.18 inches (131.5 mm)
+Depth: 0.30 inch (7.65 mm)
+- Weight: 4.97 ounces (141 grams)
+
+- 5.4‑inch (diagonal) all‑screen OLED display
+  - 5.4 inches, 71.9 cm2 (~85.1% screen-to-body ratio)
+- Super Retina XDR display
+- 2340‑by‑1080-pixel resolution at 476 ppi
+- 2, 000, 000:1 contrast ratio (typical)
+- 800 nits max brightness (typical); 1200 nits max brightness (HDR)
+
+- A15 Bionic chip
+6‑core CPU with 2 performance and 4 efficiency cores
+4‑core GPU
+16‑core Neural Engine
+
+Apple GPU (4-core graphics)
+
+- 128GB 4GB RAM
+
+- Dual 12MP camera system: Main and Ultra Wide cameras
+- selfie: Single 12 MP
+
+- Enabled by TrueDepth camera for facial recognition
+
+- Dual SIM (nano‑SIM and eSIM)
+  - Dual eSIM support
+
+- battery
+  - Li-Ion 2438 mAh (9.34 Wh)
+  - Wired, PD2.0, 50% in 30 min
+  - 15W wireless (MagSafe)
+
+- Rated IP68 (maximum depth of 6 meters up to 30 minutes) under IEC standard 60529
+
+- 
+- 
+
 ## AGM X6
 
 - xp

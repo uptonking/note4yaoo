@@ -281,6 +281,16 @@ Maya 的小玩具，注册 Maya 必备。很便宜，就 89 比索，大概 10 �
 
 - esim 最大的痛点是一旦卡 / 手机坏了，得找运营商重新绑卡。 VOXI 支持线上客服受理吗？
 
+- ## 💡 [想测试voxi电话功能，给哪个英国号打电话最好？ - eSIM 奶昔论坛 _202608](https://forum.naixi.net/thread-14421-1-1.html)
+  - 已开启WiFicalling，收发短信都正常，去super.com可以收短信收来电。现在不知道给哪个英国号打电话
+- 打123 报时台听时间咯
+
+- 随便一个有IVR的电话就行吧，DVLA（英国车辆管理局）客服电话：0300 790 6802
+
+- 0800开头的汇丰、苹果都行
+
+- wificalling打191客服电话就好了
+
 - ## 💡 [出售1年以上的 google voice 自带老邮箱，稳定，出售邮箱接码登录TG号（telegram)，代充值TG会员，星星和购买礼物， _202611](https://www.nodeseek.com/post-1030133-1)
 保号方法
 
@@ -436,7 +446,27 @@ tello不错，不需要全局代理。还能每月滚存未用通话时间
 
 - ## 
 
-- ## 
+- ## 🐛 [Google Pixel 更新后或将不再支持中国运营商 - V2EX _202509](https://www.v2ex.com/t/1162485)
+  - GrapheneOS 昨天安全补丁更新后有使用中国广电的用户反馈 PixelIMS 崩溃, 无法正常启用 VoLTE. 事后发现是某个补丁封上了覆写运营商 VoLTE 支持情况的方法.
+  - 安全补丁细节由于 Google 新开源政策的关系还未公开, 是 GrapheneOS 通过合作渠道提前拿到且推送的. 在年底前 Google 推送给全体 Pixel 用户后, 极有可能 PixelIMS 这条路就走不通了.
+  - GrapheneOS 开发者称已经准备在系统层面增加开关来让用户强开 VoLTE/VoNR. 但对于 Pixel 原厂系统用户来说, 这个限制本来就是 Google 有意加的(类似运营商白名单), 必不可能给你放开. 
+  - 现在电信和广电都刚需 VoLTE, 之后怎么办只有天知道.
+
+- 现在三个运营商 4G 、5G 语音通话必须要 VoLTE
+
+- 三家都不支持吗？还是只是电信不能用
+  - 跟几家没关系，本质是默认不开 VoLTE ，要手动强开。电信 CDMA 退得比较彻底，没 VoLTE 基本电话功能废了，联通还能 CSFB 到 WCDMA ，移动还能 CSFB 到 GSM 。
+- 现在移动也有些地方开始清退 GSM 了（有小道消息是偏远地区默许你继续运行），估计 CSFB 应用范围也会越来越窄
+
+- root 用户: 直接上模块改基带
+
+- 但是现在 pixel 原生支持打开 volte 了，并不需要 pixel IMS 了
+  - 确实 现在不需要 Pixel IMS 就可以直接打开 volte 了
+- 更新 2025 9 月更新后，在网络和互联网-sim 卡，点进去就能看到 VoLTE
+- 升级到 a16 最新版，到设置里找到你对应的卡开启 volte 就好了哦
+- 升级了，是 16 QPR2 Beta 2 （ build 号 BP41.250822.010 ），你说的另一个更新是 Google Play 系统更新？这个版本自带的 Google Play 系统更新是 10 月 1 日，目前检查不到更新。不过 Beta 版只是有部分正式版没有的功能，并不一定所有组件都比正式版新。
+
+- 所以以前只是电信卡需要用到 Shizuku 和 Pixel IMS 去支持打电话功能，系统更新到 2025.10 之后全网都需要了，Pixel 在大陆的使用门槛越来越高了
 
 - ## [有关eSIM技术及实体卡的技术概要 - eSIM 奶昔论坛 _202510](https://forum.naixi.net/thread-5941-1-1.html)
 - Apple 发布了国行 iPad（第 10 代）无线局域网 + 蜂窝网络机型（A3162）和 iPhone Air （A3518），支持 eSIM，但是反向锁区，只能在境内激活中国大陆运营商（如中国联通）的 eSIM Profile，在境外需要开启定位才能激活境外运营商的 eSIM Profile。借此机会也了解到一个新东西：eSIM 转物理 USIM。
@@ -695,6 +725,72 @@ iPhone 14（美版）及之后机型
 - ## 
 
 - ## 
+
+- ## 
+
+- ## 💡
+
+```sh
+xcrun devicectl list devices
+
+xcrun devicectl device simulate location coordinate \
+  --device "67C4CDD0-3896-558E-83D1-722ECB38FCE0" \
+  --latitude=51.53726568041558 \
+  --longitude=-0.10341898921224638
+
+xcrun devicectl device simulate location coordinate \
+  --device "6A4A8566-3970-546F-974C-D8B93A0201FF" \
+  --latitude=51.53726568041558 \
+  --longitude=-0.10341898921224638
+```
+
+- ## https://github.com/D1ngtalk/iap2loc
+  - 跨平台 iOS 定位客户端，通过 iAP2 协议向 iOS 设备下发定位（NMEA），并提供一个本地 Web 控制台用于选点和调参。
+- 🐛  实测mac和iphone的蓝牙配对失败，无法连接
+
+- 
+
+- ## [Pixel 9a有成功开启WiFi Calling的吗？ - 日常 奶昔论坛 _202605](https://forum.naixi.net/thread-11606-1-1.html)
+手机是Google Pixel 9a，sim卡是giffgaff的实体卡，开启WiFi Calling一直失败。
+测试过了使用全局英国代理，然后打开飞行模式或者选择信号差的被禁用的网络，可是WiFi Calling一起没成功。
+请问有大佬成功的吗？能分享下具体的操作经验吗？
+
+- 英国的卡Pixel手机在海外基本启动不了WiFi Calling，限制很死，其他国家不限制网络的可以，Tello这种。
+
+- 感觉pixel的WIFIcalling非常难搞! 几乎都打不开
+
+- 
+
+- ## [我终于知道了为什么WiFi calling这么难拉起 - eSIM 奶昔论坛 _202607](https://forum.naixi.net/thread-13902-1-1.html)
+经过我尝试了两天，我知道了WiFi Calling 为什么这么难拉。
+
+先直接说结论，WiFi Calling拉不起来最大的障碍就是机场的节点不支持 500 和 4500 的 UDP端口。 并不是什么IP不纯净，跟IP没有关系，就是UDP这两端口不支持。
+准确的说是连接 pub.3gppnetwork.org 测试发现  500 和 4500 的 UDP端口 不通。
+
+很多机场节点订阅显示支持UDP，但实际上根本就不支持500和4500端口，甚至UDP本身只是开关上支持，一连就是失败。我特地让Codex帮我写了一个Python脚本测试，发现基本都不行，加上前两天买的红杏云也不行了，机场支持UDP 特别是 500 和 4500很少，我觉得比较可行的方式只能自己去搭建VPS吧。
+
+- 
+- 
+
+- ## [Pixel 最新系统 如何拉起WiFi Calling 免root - eSIM 奶昔论坛 _202607](https://forum.naixi.net/thread-13819-1-1.html)
+Pixel 最新系统会检测定位，只要检测定位不到就可以拉起。
+
+步骤：（先开启飞行模式、关定位）
+01.        设置里面找到应用，查看全部应用。
+02.        右上角开启显示系统应用。
+03.        搜索ImsService，点进这个软件。
+04.        清楚ImsService的软件数据
+05.        关闭ImsService的定位权限。
+
+重启系统，Enjoy~
+
+需确保网络支持对应运营商的WiFi Calling，可以分流。
+如果发现拉一次就失效了就直接去清理这个软件数据+关闭该软件定位权限，不用重启，然后切换飞行模式状态即可。
+
+- 如果不是有正版无锁机很容易成功。我的pixel4xl是工程机，没成功。
+
+- 大神你好，按照您的办法重新拉起了 wifi calling 但是 还是打不通 888，请问是还有哪里不到位吗
+  - 多挂一段时间试一试，或者重启再试一试
 
 - ## [iOS Location Spoofer Plus 免费CF托管一站式虚拟定位系统完整教程 - 运营商 奶昔论坛 _202608](https://forum.naixi.net/thread-14453-1-1.html)
   - https://github.com/mekos2772/ios-location-spoofer
@@ -1391,6 +1487,64 @@ WhatsApp 无法收到短信验证码，但是可以收到语音验证码
 
 - ## 
 
+- ## 
+
+- ## 
+
+- ## 
+
+- ## [英国NAT有推荐不？ _202611](https://www.nodeseek.com/post-789423-1)
+用来激活GiffGaff WiFi-Calling
+
+懒猫云 注册不了
+shlii 英国节点有点问题
+独角鲸 不能同时持TCP与UDP
+
+- ## [怎样搞个英国的ip，拉个Wi-Ficalling，总不能去买个uk的jj吧 _202610](https://www.nodeseek.com/post-1016056-1)
+- 拉什么号码？像voxi不需要uk节点，国内wifi直连就可以了
+现在配合simhub的app，app内拉，很简单了
+
+- 买个英国nat机也就几块钱吧
+- 独角鲸开一个几毛钱
+
+- 不用买英区的机子，直接用giffgaff卡开热点用流量就行了。
+
+- nat 和 其他号码保号那点流量就够拉的了，要是极致省钱那我只能不说什么了
+
+- 
+
+- ## [英国便宜的nat，支持udp的有么？ _202608](https://www.nodeseek.com/post-854175-1)
+  - 激活cte需要
+
+- 我也是大大怪激活的
+  - 大大怪的自营英国NAT？
+- 对
+
+- ## [最近搞了两个voxi，关于wificall我想说一下自己摸索出来的这个全网最简单教程 _202610](https://www.nodeseek.com/post-966787-1)
+0一定不可以开VPN！！！要用大陆的本地网络
+1打开飞行模式
+2打开WiFi（如果你wifi开着可以跳过这一步，但是wifi不能有代理，要用中国的ip！！！）
+3关闭esim卡，打开esim（切卡必须要用euicc或者nekokolpa这些软件. 没有其它卡可以切换就直接开关一遍也ok）
+4去设置-移动网络-开启WiFi通话，关闭然后打开（一般vowifi图标没有出来电话就开关一遍咯）
+5一般秒出vowifi
+PS：记得不要开代理，用本地的网络，然后关闭飞行模式，下次要拉wificall，就重复这个123456步骤。PS：关于这个关闭esim和打开esim的切换必须是用euicc这种软件的开关闭，单纯的飞行模式是不可以哒，我也不晓得啥原理。还有每次掉wificall都必须重复上面的123456操作。
+
+- ## [英国VOXI eSIM 免费领取教程，需要教育邮箱才能领取 _202508](https://www.nodeseek.com/post-420447-1)
+VOXI是Vodafone旗下的子公司，VOXI eSIM，0开卡费，无需KYC
+
+领取前准备：
+1.eSIM手机或9eSIM等实体eSIM卡
+2.edu教育邮箱
+01.     一张Visa/MasterCard信用卡（验证使用，不扣费，虚拟卡：Bybit，Safepal测试添加成功）
+
+保号：
+开卡后，不充值，理论可保号210天
+充值保号每180天内使用WIFI Calling发一条短信0.08英镑，即可保号（注：目前还在测试中，未知是否能保号成功）
+
+- .edu/.edu.cn基本都能过，edu.kg，edu.er，这些就不行
+  - 我有edu.tw的。竟然也不行。真是奇怪的
+- ad.ac.uk这个可以，应该是限制了白名单了现在
+
 - ## 🛍️ leida [VOXI 英国 eSIM｜首月 0 元｜国内漫游免费收短信｜已激活成品号 / 代下单 / 6RMB优惠码 _202611](https://www.nodeseek.com/post-1053717-1)
 
 🎟️ 首月 0 镑优惠码	7 元(ns用户6元)	仅提供优惠码，需自行选择10镑套餐完成下单
@@ -1558,7 +1712,7 @@ https://vestapay.vodafone.co.uk/VodafoneUKMobileWebUI/UI?ACTION=AT
 如果你没有联网，直接删除，删除通知没有发到voxi，
 那就完了，只能找找客服，补卡，更换lpa
 
-- ## 💡 [【实测】VOXI 收发短信全状态实测：四种场景一次讲清 _202610](https://www.nodeseek.com/post-982749-1)
+- ## 💡📌 [【实测】VOXI 收发短信全状态实测：四种场景一次讲清 _202610](https://www.nodeseek.com/post-982749-1)
 - 场景一：首月套餐有效期内 + WiFi Calling 已拉起
 收短信 ✅
 发短信 ✅ （+44 英国本地免费，非 +44 按正常资费收）【感谢 @starsakura 指正】
@@ -1849,7 +2003,7 @@ VOXI 的最低充值金额 £5 GBP，号码失效的前 90 天会收到短信通
 领取前准备：
 1.eSIM 手机或 9eSIM 等实体 eSIM 卡
 2.edu 教育邮箱（可以淘宝购买一个，注：edu.kg 无法通过验证的）
-01.                           一张 Visa/MasterCard 信用卡（验证使用，不扣费，虚拟卡：Bybit，Safepal 测试添加成功）
+01.                               一张 Visa/MasterCard 信用卡（验证使用，不扣费，虚拟卡：Bybit，Safepal 测试添加成功）
 
 保号：
 开卡后，不充值，理论可保号 210 天
@@ -1888,7 +2042,7 @@ VOXI 的最低充值金额 £5 GBP，号码失效的前 90 天会收到短信通
 - 暂停后就需要立即充值吗，还是过几个月再充值5英镑，然后余额变动保号。
   - 180天内充值
 
-- [佬们，问一下英国voxi的卡可以搞保号不 _202603](https://www.nodeseek.com/post-658413-1)
+- ## [佬们，问一下英国voxi的卡可以搞保号不 _202603](https://www.nodeseek.com/post-658413-1)
 - 首月结束前登录官网去设置里暂停套餐就行了 然后充5镑 以后就是每180天内发个短信就行了
 
 - 保号逻辑
@@ -1964,6 +2118,44 @@ VOXI 的最低充值金额 £5 GBP，号码失效的前 90 天会收到短信通
 
 - 在Wi-Fi Calling状态下发短信，会被认定为在英国境内使用吗 xhj001 ？还是会被识别在大陆使用
   - 算境内使用 在套餐内 发送 +44 不会消耗余额
+
+- [关于VOXI电话卡的疑问，求大佬解答 _202610](https://www.nodeseek.com/post-985729-1)
+- 余额变动不是也能保，拉不起就每隔80充个5镑
+  - 如果是这样也可以，但是性价比有点低了
+
+- voxi的首月套餐是UK本地的，wificall是走UK本地，
+有套餐，你拉WiFi call，发+44的UK本地短信或者打+44的本地电话，基本就是免费的了，非+44是要收费的
+没套餐了，就会正常收费
+但是漫游不是走本地的啊，要漫游资费的
+漫游，收短信是免费的
+但是，激活好的的UK手机号，漫游状态发PAC到65075，是免费的（可以无余额用来测试收发短信）
+
+- voxi很好拉WFC, 这玩意又不要求必须英国ip
+不过ios有电子围栏, ios27得要尾插, 26可以WLOC, 16.4到18直接小火箭全局, 16.4以下那就只能软路由了
+安卓一般都没有电子围栏, 但是这玩意需要软路由
+
+- 有iphone的话用iphone拉（要注意iOS版本），只要节点支持500和4500两个UDP端口就可以，如果用链式的话要保证整条链都支持UDP。
+要没有的话就数据拉或者用大疆模块（EC20模块、高通410、SIM读卡器）配合支持500、4500两个UDP端口的节点再加上软件拉（我用Hideck）
+
+- 安卓的话就有点麻烦，安卓的运营商配置啊、代理软件的UDP支持啊都挺乱的，所以还是上模块+软件？或者用流量保？
+或者整一个二手苹果呗
+
+- 安卓很简单啊，近5年的安卓基本都支持，除了鸿蒙
+
+- [【明盘出】🇬🇧 VOXI英国eSIM成品号｜首月免单｜已拉WiFi Calling｜可转小白卡｜£5保号｜现货秒发 _202610](https://www.nodeseek.com/post-971529-2)
+- 免单下卡后 有 180天有效期
+90天内充值5英镑 延续180天
+以后 漫游下 半年发一次短信 即可保号
+一条短信 0.08英镑
+理论上 5英镑可保号 30年以上
+
+- 出成品号的话银行卡怎么解绑的啊
+  - 直接 用个废号 定掉 或者 停掉计划即可
+- 原来如此，感谢大佬。废号通过不了银行卡验证那步啊，我用bybit要在APP里面验证
+- 用paypal 也订定掉
+只要停掉计划 一点问题没有
+
+- 已经有 英国手机号 直接注册英区paypal 绑定一个空卡即可
 
 - ## [VOXI eSIM UK 英国相关教程汇总｜注册、开通、携号转网、无信号、充值、WiFi Calling、接码、保号等  _202609](https://www.nodeseek.com/post-934890-1)
 - [Giffgaff封号急救！无损携号转网VOXI保姆级教程  - YouTube _202608](https://www.youtube.com/watch?v=V9fD-CzXNsU)

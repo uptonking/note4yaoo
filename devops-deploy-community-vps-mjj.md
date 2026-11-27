@@ -41,7 +41,8 @@ modified: 2026-06-19T06:15:35.007Z
   - 落地鸡: lightlayer, legendvps, bagevm, panstar, zouter, wawo, vp.s
     - bagevm的de
   - 大盘鸡: 大文件存储, 小文件存储
-  - 抗投诉: buyvm瑞士(原卢森堡), alexhost
+  - 抗投诉(仅部分地区): buyvm瑞士(原卢森堡), alexhost(摩尔多瓦)
+    - 多媒体/pt, 邮件, git
 
 - vps-vpn/落地
   - 可考虑 普通线路 + 优质落地 的组合， 就是要折腾下
@@ -3851,6 +3852,229 @@ SG3区-SG7区全部清退
 - ## 🚀 [【懒猫云】新起的Nat小鸡商家，主营小鸡，不定时发免费鸡 _20251007](https://www.nodeseek.com/post-470939-1)
   - 专注搞偏冷门地区的一个Lxc商家，虽然目前上架的服务器不多，但主打一个性价比，售后服务都在线，大量便宜Lxc小鸡，群组也会不定时发放免费鸡（支持上交自己空闲的服务器切小鸡回本）。
 
+# discuss-vendor-dmca/buyvm/alex/ava
+- resources
+  - [avahosting的用户空间 ](https://www.nodeseek.com/space/32945#/discussions)
+  - [Alexhost的用户空间 ](https://www.nodeseek.com/space/32706#/discussions)
+
+- ## 
+
+- ## 
+
+- ## 
+
+- ## 
+
+- ## 
+
+- ## [求大佬们推荐个抗投诉的机子 _202609](https://www.nodeseek.com/post-953983-1)
+- 好好奇服务器抗dmca，但是域名注册商不会收到abuse吗
+
+- [抗dmca vps推荐 _202606](https://www.nodeseek.com/post-758375-1)
+- https://ihostart.com/，但性欲不佳警告，但灵车警告，在用
+- https://kyun.sh/，这商家罗马尼亚地点的鸡抗DMCA，因为是ihostart下游，但富贵鸡，用过，荷兰地点新出的不知道抗不抗DMCA，美国地点是crunchbits下游绝对不抗
+- 或者你可以用ihostart的上游数据中心 https://www.voxility.com/ ，但只卖杜甫/母鸡，但不确定抗不抗DMCA，我猜应该是抗的，毕竟是ihostart上游，记得地点别选美国的，盲猜选罗马尼亚的布加勒斯特可能能抗DMCA，其他地点不知道了，没用过
+
+- ## 🛒 [Ava.hosting – 你的钱包还没准备好！8 折优惠 + 抽奖 + 1024 台 Nano VPS 大补货！ _202611](https://www.nodeseek.com/post-1064355-1)
+  - 新增并补充了 1024 台 Nano VPS 的库存
+
+- ## [Alexhost、Avahosting和Avenacloud这三家啥关系？ _202507](https://www.nodeseek.com/post-409163-1)
+  - 谁是谁的马甲？？？
+
+- avahost和alex是一家的，因为有一次在nodeseek发推广切错号了
+
+- ava.hosting 的客服邮件里写的都是 alexhost，另外那家不知道。
+
+- ## [avahost的那个11o抗版权的机器怎么样？ _202605](https://www.nodeseek.com/post-720838-1)
+  - 才用一晚上，没啥问题，但是这机器主要用途是抗投诉，如果你只是拿来科学建议别买，机子口子不大，性能也孱弱
+- 以前用过一段时间。
+没掉过线，就是性能很烂，口子也很小。
+
+- 他家的cpu性能很差GB5 200分
+
+- 适合反代版权网站抗投诉，主要挡在前面，其他没啥用，带宽小，ip脏，摩尔多瓦很多服务用不了
+
+- ## [一台能赚钱的小鸡avahosting 11€/年 抗DMCA机器 _202611](https://www.nodeseek.com/post-790818-1)
+不知不觉买了又卖了好多小鸡了，目前为止手上还有十几台机器，基本都在吃灰
+之前ava活动时鸡瘾犯了，买了一台这个小鸡，不得不说这机器性能是真差，跑完NQ后就挂着探针吃灰
+后来想着他抗DMCA，给他挂了traffmonetizer
+没想到给我了个惊喜，一个半月，跑了3刀
+第一次碰到这种能赚钱的小鸡，发帖纪念一下
+
+- 一个半月3刀？
+我之前十台独立ip小鸡，差不多一年也才10刀
+
+- ## [【慢讯】AVAHOST注册 . RU域名 1欧 _202505](https://www.nodeseek.com/post-339323-1)
+  - 听说ru域名会突击审查，非ru居民慎重。
+
+- 到时候申请证书都不给你就老实了
+1o也是钱
+
+- ## 💡 [【不收了】avahosting 11€/年摩尔多瓦 抗投诉 _202608](https://www.nodeseek.com/post-878580-1)
+- 据说CF只是会转发DMCA给主机商和域名商，不会处理轻的。那套个CDN，然后设置源站就行了
+
+- 注册一个.ru，主机和域名都要抗投诉
+
+- ## [AVAHosting VPS nano 抗DMCA 无限流量 可以关注抢购一下 _202611](https://www.nodeseek.com/post-1064489-1)
+  - 罗马尼亚 新ip
+  - 无限流量，不吃DMCA，挂个pt刷一刷很巴适 尤其是filelist，总部就在罗马尼亚
+  - 这个是吃不了码的（即使显示已经抵扣），我问了，就是11€/y
+
+- Ava 在国外论坛风评不太好。抗 DMCA 的商家比它好的多的是，带宽慢，稳定性也一般。才 100M 的口子，拿来做站根本扛不住，不值。
+而且封号特别快，真不值当，比它好的选择太多了。再说摩尔多瓦马上要入欧了，退出独联体加入欧盟之后，你觉得无视版权还能稳多久？
+
+- 20G硬盘怎么刷pt？
+  - vt配置好规则 或者热门包分片 简单的
+
+- 另外别被"无限流量"唬住了，100M 的口子满速跑一个月也就 32T 左右
+我一天就能跑这么多
+
+- ## [收AVAhosting摩尔瓦多IP的11欧 _202611](https://www.nodeseek.com/post-1064699-1)
+  - 现在新买都是罗马里亚，想要摩尔瓦多抗
+
+- 罗马尼亚不也抗DMCA
+  - 我已经有3台罗马里亚的机啦，纯属想要台摩尔
+
+- 啥用途啊这种鸡
+  - 前置
+
+- ## [Avahosting11欧这款稳定性怎么样？ _202611](https://www.nodeseek.com/post-1064888-1)
+  - 放的真多，感觉没多少人买
+- 口子是小了点，挂着bt用了1年多配合上Google drive 下片
+
+- ## [avahosting有人买过这个家吗？怎么样，想整个低价备用机，这家能行不，11欧一年1个IPv4，16个IPv6 ，100Mbps 端口速度，无限带宽 _202611](https://www.nodeseek.com/post-1072878-1)
+  - 就是弄个低价备用机 以防失恋没太高要求这家挺便宜的
+
+- 他家好像是个老商家了，在论坛这边也有账户和商家认证，机器用着没啥问题，在线率挺好的。如果是拿来当梯子就没必要买
+
+- 用了一段时间 似乎没啥问题，总体比较稳定。 就是这机器如果要拿来访问油管，貌似有点问题，我这里无法放视频，至于为啥不清楚，可能和IP归属地有关
+  - 问了问ai 核心原因在于 Ava. Hosting 的 IP 段因长期被大量用作爬虫与抗投诉业务，导致整个 ASN（自治系统）被 YouTube（Google）列入了高风险风控名单。
+  - 接入 Cloudflare WARP：在 VPS 上安装免费版 WARP（以代理模式或仅分流 Google/YouTube 流量运行），将访问 YouTube 的出口 IP 替换为 Cloudflare 的干净 IP，通常能立刻解决无法播放的问题。
+
+- 摩尔多瓦的IP限制很多，而且距离遥远，它的机器适合反代涉及版权内容的网站，不适合代理用。
+
+- ## [AvaHost|摩尔多瓦vps测评|不限流量@100Mbps起|年付€11 _202404](https://www.nodeseek.com/post-99676-1)
+AvaHost，摩尔多瓦商家，成立于2001年，提供摩尔多瓦vps和独服。最近有年付11欧元vps活动，我们来看下他家的摩尔多瓦vps。支持PayPal付款。
+
+线路概况
+上游为ALEXHOST SRL。回程：电信走德国retn，联通走德国cogent，移动德国cogent→香港CMI。去程：电信走163→telia，联通走4837→法国orange，移动走香港CMI→美国cogent。
+
+小结
+不限流量很赞，适合落地，建站和本地业务。小白这个100Mbps带宽的小鸡貌似限速有点问题，能跑到G口，但是估计后期会修复，需要G口的可以直接购买月付5欧那款
+
+- ## [AVAHosting 🏷️ VPS Nano DMCA 摩尔多瓦 初体 🐔 _202611](https://www.nodeseek.com/post-1065784-1)
+  - 包含详细测试
+
+- ## [已出已出 60出一个AVAhosting抗投诉 _202611](https://www.nodeseek.com/post-1047247-1)
+  - 11欧一年，只挂了针登录都才一次，ns邮箱转移出
+
+- ## [抗投诉的只有摩尔多瓦吗？ _202609](https://www.nodeseek.com/post-912353-1)
+- 主要地区: 瑞士，荷兰，罗马尼亚，卢森堡，俄罗斯
+
+- ## [是不是所有荷兰机都抗投诉？ _202611](https://www.nodeseek.com/post-1032361-1)
+- 荷兰的不清楚。瑞士有buyvm, 摩尔多瓦有alexhost和ava.hosting.
+PS: buyvm目前有且仅有瑞士机房抗dmca投诉，其它区域不抗。alexhost也类似，只有摩尔多瓦抗投诉。
+
+- 并不是，需要看商家的tos里对dmca投诉的处理方式。
+- 主要还是看商家TOS
+- 不是，其实大多数荷兰机器都不抗DMCA
+
+- 不是，一般dmca的ip脏的不行 
+
+- ## 🛒 [[换机] 出"buyvm CH RYZEN KVM 512MB"年付30刀, 收"hostdzire SG Cloud VPS #1 ( Annually-Special )"年付38刀或45刀 _202611](https://www.nodeseek.com/post-1080587-1)
+
+- ## [buyvm的瑞士机房就是他们说的抗投诉的卢森堡是吧？ _202601](https://www.nodeseek.com/post-566840-1)
+这个？
+
+https://my.frantech.ca/cart.php?gid=39
+
+直接用这个反代大厂机器，不就可以稳定抗投诉了？
+
+- 是的，唯一一家公然宣布自己抗投诉的
+- BuyVM卢森堡迁移到瑞士了，DMCA政策不变，依然抗投诉。
+
+- 卢森堡机房迁移了，迁到瑞士了，现在瑞士是抗投诉的
+之前说是迁移到荷兰后来改成迁移到瑞士了
+
+- ## [收buyvm瑞士老款3.5/月，或者20/年 _202608](https://www.nodeseek.com/post-892693-1)
+- 老款也涨了啊。20一年的现在30一年。。。
+
+- [[已出]Netcup老1欧（1o），Buyvm瑞士老20刀/年 _202608](https://www.nodeseek.com/post-860849-1)
+  - Buyvm现在是20刀，从下次续费起将为30刀，仍属低价套餐。 余值+60，合计125元，改邮箱 （1+0.5+10，10G口无限流量）
+
+- [[已出]Buyvm 瑞士（原卢森堡20刀/年） _202607](https://www.nodeseek.com/post-844525-1)
+- 1+512+10 10G口不限流量
+
+- ## [【完结】BUYVM - 卢森堡 / 瑞士 │ 10G网络 / 20刀/年 _202511](https://www.nodeseek.com/post-513853-1)
+  - AMD 7950x, 1 Cores 512 MB , 10 GB
+
+- ## [【已出】出Buyvm瑞士年付20刀 _202512](https://www.nodeseek.com/post-526740-1)
+以前的卢森堡迁移到瑞士
+升级7950x3d 512M内存 10G固态硬盘 升级10G出口 无限流量
+到期时间2026-12-01
+180出 push双方都要发工单 可以帮写英语小作文 已出
+
+馒头毕业了故出
+
+分享率：16.20
+上傳量：33.92 TB
+下載量：2.09 TB
+
+没加硬盘 我的刷流方法：
+本地nas 用Buyvm代理bt 但是不代理tracker 相当于白盒 本地cernet2免流
+
+- 33t都能算毕业了吗
+  - 永不删号就行 后面家宽刷点得了 没有那么大需求
+
+- 这个能自己去挂载硬盘吗
+  - 可以
+
+- 这样算违规，查到会ban的，小站可能没人管，大站会查的，不要学 总之不要学
+- mt站规写的不能代理tracker 代理了才违规
+- 实际负责下载的是buyvm盒子，但是用cernetIP汇报，这不是掩盖真实IP汇报么 楼主的情况还挺复杂，只能算代理下载吧
+
+- 这是刷pt的鸡 不能落地 无限流量有一个算一个ip都脏
+
+- ## [buyvm瑞士上游是哪家？ _202602](https://www.nodeseek.com/post-623601-1)
+售罄好久了，自从被收购，购买链接都被跳转到了母公司了？
+
+想直接购母鸡。
+
+以前一直用的blueangelhost这家的。但这家机器万年都是老古董不升级不更新。
+现在手头有点dmca的东西，需要隔离风险。没办法，又得搞了。
+
+- BuyVM瑞士的上游是HE/Cogent双线，托管于ISO 27001标准的母公司Cloudzy自有机房或设施
+
+购买链接如下（带aff）：
+https://my.frantech.ca/aff.php?aff=6622&pid=1423
+
+一般每天中午12点/下午一点放货
+
+- 荷兰dmca也比较松吧，Leaseweb的分销hostdzire也可以
+  - 不是所有的荷兰机子都抗DMCA
+
+- ## [盘点些抗投诉服务器 _202311](https://www.nodeseek.com/post-37497-1)
+PrivateLayer：瑞士服务器商，视听反盗版联盟AAPA荣誉认证
+vsys.host：乌克兰服务器商，视听反盗版联盟AAPA荣誉认证，乌克兰机房抗投诉（似乎托管了zlib）
+alexhost：摩尔多瓦服务器商，曾经有11.8年付的小鸡，自家机房抗投诉
+Novogara：曾经托管sci-hub
+webcare360.com：乌克兰、罗马尼亚机房支持完全抗DMCA
+bpw.sc：完全抗投诉，可随意滥用
+koddos.net：抗投诉，可滥用
+BuyVM：抗DMCA，需要遵守欧洲法律，便宜
+
+- 就想问问有没有能抗未成年的
+  - 你可以找找哪些国家不违法 ，配套服务器+域名来一套应该可行
+
+- 放自家硬盘里，家宽应该也是抗投诉的。
+难不成不删除给你断网 寄律师函
+- 中国家宽也抗投诉
+
+- 一般是做侵权类 影视类 卖假货 啥的灰产黑产居多吧
+
+- 罗马尼亚就算了，抗投诉不抗跑路
+
+- 杜甫可以看看WorldStream
 # discuss-vendor-lightlayer
 - ## 
 

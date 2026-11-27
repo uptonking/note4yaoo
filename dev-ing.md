@@ -351,6 +351,32 @@ npx -y @tencent-weixin/openclaw-weixin-cli install
   - estk max+ 1207-1215
   - boc 2233  1215-1220
 
+## 1126
+
+- black-friday-wishlist
+  - avahosting
+  - later
+    - .ru domain
+
+## 1125
+
+- 🤔 google play 商店的哪些 app 是国内app的阉割版或缺失功能版?
+- 微信比国内应用商店版少要一些权限，隐私规则也更严，但更新频率普遍落后于国内商店。核心的聊天、支付、朋友圈和小程序目前基本可用（8.0 版本后小程序会在首次使用时按需动态下载组件，不再像早期那样残缺）
+- 哔哩哔哩: 底栏直接砍掉了会员购和投稿按钮，不支持上传视频投稿（仅能发图文动态）和开直播
+- 像美团、12306、高德地图以及部分国内银行、运营商 App，虽然部分核心功能在 Play 版上可用，但往往存在版本号滞后于国内商店、部分依赖国内插件/小程序的新功能缺失或在类原生系统下风控/人脸核验报错等问题。
+
+- 名义上的“国际版”，实为完全独立/数据不互通版
+  - WPS国际版与国内版是两条完全独立的产品线，账号和数据完全不互通。国际版不支持国内微信/QQ 登录，国内存的云文档在国际版里看不到，同时也缺少国内版庞大的稻壳儿中文模板资源库。
+  - 国内长视频平台海外版：WeTV（腾讯视频）、iQIYI（爱奇艺）、YOUKU（优酷）、MangoTV（芒果TV）， 账号体系和 VIP 会员与国内完全不互通（国内充值的 VIP 无法使用，需要重新付费）；受版权地域限制，大量国内热门剧综、电影在海外版中搜不到或无法播放。
+  - TikTok vs 抖音、CapCut vs 剪映、Lark vs 飞书、Temu vs 拼多多：它们在 Play 商店里都是完全独立的海外业务，并非国内版的精简版（注：拼多多国内本体早已被 Google Play 下架）。
+
+- 哪些国内大厂 App 根本没上架（或已下架）
+  - 网易云音乐：因版权地域限制及早年违反 Play 后台更新政策被下架，目前未在 Google Play 提供国内官方版。
+  - 拼多多、抖音：官方国内版均不在 Google Play 商店中。
+
+- 
+- 
+
 ## 1124
 
 - In Chrome browser, how to clear the cookies/local-storage/data without opening the website in a tab and delete using chrome devtools? 

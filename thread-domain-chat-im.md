@@ -661,7 +661,8 @@ The PSU Farmers Market takes place every Saturday morning near Portland State Un
 
 - ## 
 
-- ## 
+- ## This Apple Account was created for a different country/region. Go back and select that country/region, or choose a new Apple Account
+- 👷yaoo: 实测需要从 settings > apple account > media & purchases 登录 , 不能直接从 apple store 的app处登录
 
 - ## [欧洲appleid注册问题 - LINUX DO _202601](https://linux.do/t/topic/1494273)
 我想下载欧盟的 bybit app.
@@ -695,7 +696,13 @@ The PSU Farmers Market takes place every Saturday morning near Portland State Un
   - 后来尝试注册国区账号，也出现同样的问题。这个手机号之前用于注册过另一个 Apple ID。
   - 打了客服电话 貌似邮箱风控了
 
+- 是你的手机号注册太多账号了，换个手机号就行
+  - 👷yao: 实测是24h内一个手机号注册多个apple账号会提示 our account cannot be created at this time.
+  - 换个手机号就行了， 可以用国内手机号注册日区/美区账号
+
 - 直连现注册国区，再改外区，或者换手机号试试
+
+- 86可以注册美区，我的就是，但是不知道现在的规则，建议问ai
 
 - [If you can’t create an Apple Account or see “your account cannot be created at this time” - Apple Support ](https://support.apple.com/en-us/120636)
   - If you’re trying to create an Apple Account and see a message that says the email address or phone number is unavailable or can’t be used, then an Apple Account already exists that uses it. Try a different email address or phone number, or reset your password for that account.

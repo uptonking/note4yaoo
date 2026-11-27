@@ -3553,6 +3553,9 @@ modified: 2026-06-20T15:49:57.019Z
   - 24/7 持续运行，无自动休眠机制（No Idle Sleep），无需像其他免费平台那样定期去后台手动签到续期。
   - 每个服务支持 2 份备份，保留 14 天。
 # vpn/networking
+- [7x24.alwaysdata · SubPool ](https://7x24.alwaysdata.net/account)
+  - 似乎只支持http, 不支持udp
+
 - [helloProxy ](https://proxy.nihaox.cc.cd/user/dashboard)
   - [【HelloProxy】Hello旗下全新公益机场 - LINUX DO _202608](https://linux.do/t/topic/2709964)
   - [【HelloProxyPrologue】比肩付费的公益机场 - LINUX DO _202609](https://linux.do/t/topic/2856499)

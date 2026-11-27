@@ -14,6 +14,8 @@ modified: 2023-07-23T07:05:19.441Z
 
 - cons
   - ulimit难修改
+  - mac的蓝牙配对很难用，连不上iphone
+  - 修改定位/模拟定位困难
 
 - mac-shop
   - [MacRumors Buyer's Guide: Know When to Buy iPhone, Mac, iPad](https://buyersguide.macrumors.com/)
