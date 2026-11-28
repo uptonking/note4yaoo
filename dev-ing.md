@@ -351,12 +351,13 @@ npx -y @tencent-weixin/openclaw-weixin-cli install
   - estk max+ 1207-1215
   - boc 2233  1215-1220
 
-## 1126
-
 - black-friday-wishlist
   - avahosting
+    - 在 2026 年 12 月 1 日之前, 1024 台 Nano VPS
   - later
     - .ru domain
+
+## 1126
 
 ## 1125
 

@@ -22,6 +22,12 @@ modified: 2026-10-31T22:17:42.881Z
 
 - usdt
   - c2c的转账币安更容易找到低费率的转账人
+
+- passport/visa
+  - bank: ifast
+  - sim: 沃达丰
+  - 
+
 # discuss-tips
 
 ## 

@@ -1545,7 +1545,10 @@ VOXI是Vodafone旗下的子公司，VOXI eSIM，0开卡费，无需KYC
   - 我有edu.tw的。竟然也不行。真是奇怪的
 - ad.ac.uk这个可以，应该是限制了白名单了现在
 
-- ## 🛍️ leida [VOXI 英国 eSIM｜首月 0 元｜国内漫游免费收短信｜已激活成品号 / 代下单 / 6RMB优惠码 _202611](https://www.nodeseek.com/post-1053717-1)
+- ## 🛒 [✨ VOXI 英国 eSIM｜首月 0 元｜国内漫游免费收短信｜已激活成品号 / 代下单 / 6RMB优惠码 _202611](https://www.nodeseek.com/post-1080638-1)
+- 
+
+- leida [VOXI 英国 eSIM｜首月 0 元｜国内漫游免费收短信｜已激活成品号 / 代下单 / 6RMB优惠码 _202611](https://www.nodeseek.com/post-1053717-1)
 
 🎟️ 首月 0 镑优惠码	7 元(ns用户6元)	仅提供优惠码，需自行选择10镑套餐完成下单
 📱 带 4 成品号	25 元	电话号码中含数字 4，通过 NodeSeek 官方邮箱转移
@@ -2003,7 +2006,7 @@ VOXI 的最低充值金额 £5 GBP，号码失效的前 90 天会收到短信通
 领取前准备：
 1.eSIM 手机或 9eSIM 等实体 eSIM 卡
 2.edu 教育邮箱（可以淘宝购买一个，注：edu.kg 无法通过验证的）
-01.                               一张 Visa/MasterCard 信用卡（验证使用，不扣费，虚拟卡：Bybit，Safepal 测试添加成功）
+01.                                一张 Visa/MasterCard 信用卡（验证使用，不扣费，虚拟卡：Bybit，Safepal 测试添加成功）
 
 保号：
 开卡后，不充值，理论可保号 210 天
