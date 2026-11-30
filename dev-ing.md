@@ -351,13 +351,26 @@ npx -y @tencent-weixin/openclaw-weixin-cli install
   - estk max+ 1207-1215
   - boc 2233  1215-1220
 
+## 1129
+
+- 🤔 introduce https://mail.cock.li email and its project status
+  - Cock.li is a free email provider that has been running since 2013. 
+  - It is hosted in Germany, has a privacy-focused ethos and lax moderation, and has been run by a single operator, Vincent Canfield. 
+  - It allows registration and use over Tor, VPNs and proxies. It is known for its novelty domains and had about 1.4 million users as of its last published figures. The 2024 notice says it is run by a small team of 3-5 unpaid volunteers.
+- https://mail.cock.li is both the mail server endpoint (IMAP/POP/SMTP) and the webmail portal for Cock.li, a long-running, volunteer-operated anonymous email and XMPP provider with over 1 million registered accounts.
+  - At that URL, Cock.li hosts Cock-mail—a custom, fully client-side webmail application built from scratch in 2026 to replace Roundcube after a major 2025 security breach.
+- mail.cock.li is a fully client-side webmail client that talks to the IMAP server directly over WebSockets, with no server-side middleman. For safety, it converts HTML emails to plain text only. The whole client is a single 44 KB HTML file.
+  - Cock-mail is alpha. Version 0.0.1 launched on 20 January 2026 as a bare-bones release.
+  - The project page confirms there is still no SMTP or filter support. That means you can read mail but can't send from it. To send, you still need a desktop or mobile client over IMAP/SMTP. 
+  - In June 2025 the service dropped Roundcube. Shortly after, a hacker offered stolen Roundcube database tables for sale, covering about 1,023,800 users who had used webmail since 2016, plus about 93,000 contact entries. The admins say passwords, email contents and IP addresses weren't in the leak.
+
+## 1126
+
 - black-friday-wishlist
   - avahosting
     - 在 2026 年 12 月 1 日之前, 1024 台 Nano VPS
   - later
     - .ru domain
-
-## 1126
 
 ## 1125
 
