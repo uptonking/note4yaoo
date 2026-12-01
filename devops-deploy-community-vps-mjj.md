@@ -2257,6 +2257,19 @@ v6论坛搜索一下，手把手下asn v4 ipxo可以租 或者去看有些出租
 
 - ## 
 
+- ## 
+
+- ## [不想买dartnode还有什么美国小钢炮推荐一下 _202611](https://www.nodeseek.com/post-1094638-1)
+- readydedis/firevps/Prepaid-Host/ph24/Naranja 都是我这周买的
+
+- ## [【仅代表自己的工程】bero系列各价位机器的替代品 _202611](https://www.nodeseek.com/post-1093600-1)
+十周年49o+89o = dartnode 35刀4c8g（这个主要跑渲染+agent，对大内存不是刚需，实测比两台加起来都快）
+老12o = firevps 13.89刀，性能更强的小钢炮，面板探针等小活
+
+因为bero老板的不回工单修机器，导致我使用成本大幅下降，但相应被跑路（dart）的风险大幅增加
+
+- 刚看了下bero快一周前的工单都还没回
+
 - ## [Bero重装后居然换CPU了... _202610](https://www.nodeseek.com/post-1019097-1)
 今天打算正式启用打项目，重装了一下发现CPU居然变了
 从原本的AMD EPYC 9275F 升级至 AMD EPYC 9575F
@@ -2523,7 +2536,10 @@ AMD EPYC 7742 64-Core Processor @ 2250.000 MHz ，单核得分1568，GB6得分10
 
 - ## 
 
-- ## 
+- ## [一缩再缩，好像没啥能再抛的机器了 _202512](https://www.nodeseek.com/post-547528-1)
+  - 便宜鸡
+- 
+- 
 
 - ## [出一台 BreezeHost 的去年黑五 50 刀 AMD 盲盒 _202611](https://www.nodeseek.com/post-1044677-1)
 出一台 BreezeHost 的去年黑五 50 刀 AMD 盲盒，机器在洛杉矶，1Gbps，具体配置为
@@ -2531,6 +2547,53 @@ AMD EPYC 7742 64-Core Processor @ 2250.000 MHz ，单核得分1568，GB6得分10
 256G DDR4 内存，4X2T SSD，带硬件阵列卡，当前做的是 RAID 10
 机器带 IPMI ，续费 50 刀，5000+剩余价值出
 
+# discuss-vps-regions/ww
+- resources
+
+- cons
+
+- ## 
+
+- ## 
+
+- ## 
+
+- ## 
+
+- ## 
+
+- ## [大佬们有没有英国小小鸡推荐 _202611](https://www.nodeseek.com/post-1033234-1)
+  - 独角鲸，买了个0.2刀的，ipv6已经拉起来了
+
+- 我独角鲸上买的英国nat, 只用来wificalling, ，每个月0.3刀，我觉得挺好
+
+- isvoro 有个uk 双isp的伪家宽，我用过可以拉起的
+
+- ## [￥100出massivegrid 3年付$23.98小鸡 原邮 _202611](https://www.nodeseek.com/post-1047087-1)
+  - [【已出】100出个massivegrid，伦敦，2028.10.27到期 _202508](https://www.nodeseek.com/post-412165-1)
+Special 2024 LET Offer H/A Cloud VPS in London
+1C1G, 32G硬盘，20T流量
+2028.10.27到期
+续费23.98 USD
+三年付，又送了一年
+
+- ## [为啥欧洲小鸡的流量特别多 _202611](https://www.nodeseek.com/post-1070837-1)
+- 宇宙中心DE-CIX
+1. DE-CIX 是全球流量吞吐量最大的互联网交换中心之一（加上阿姆斯特丹的 AMS-IX 和伦敦的 LINX，构成了欧洲三大核心交换枢纽）。主机商只要在 DE-CIX 租用一个物理端口（如 100G 端口），就能与接入该交换机的上千家运营商、Cloudflare、各大 CDN 及云厂商直接免费交换流量。只要流量不走昂贵的跨洲国际出口，边际成本几乎为零。
+2. 与亚太地区（香港、新加坡、日本）严重依赖高价海底光缆、且被少数 Tier-1 运营商垄断不同，欧洲大陆跨境陆地光缆网络高度密集、带宽资源过剩。即便是不走 IXP 的付费国际带宽（如 Cogent、Hurricane Electric、Arelion），欧洲的每 Mbps 批发价也仅为亚太地区的几十分之一。
+3. Hetzner、OVH、Netcup、Contabo 等欧洲本土大厂长期采取“高配低价 + 大流量包”策略（例如 Hetzner 标配 20TB 流量，OVH 标配不限流量）。在这种市场环境下，下游专门做廉价小鸡的商家如果不给大流量，根本无法在价格战中生存。
+4. 绝大部分在欧洲本地的 IXP 内部就直接完成了闭环传输，极少产生高额的跨大洲结算费用，因此商家敢于放心超售大流量配额。
+
+- 亚太带宽贵
+欧洲普遍便宜
+
+- ## [有没有便宜性价比高的欧洲鸡 _202607](https://www.nodeseek.com/post-838674-1)
+- delux以前有9o一年的
+
+- massivegrid 以前有24刀3年英区，偶尔停机
+最近 GPT Team 时候用，感觉直连都还行，但懒得挂探针，不知道最近怎么样了
+
+- 那必然是netcup
 # discuss-vendors
 - vendors
   - 常见上游: netlab, kurun, kirino
@@ -2547,15 +2610,111 @@ AMD EPYC 7742 64-Core Processor @ 2250.000 MHz ，单核得分1568，GB6得分10
 
 - ## 
 
-- ## 
+- ## [eugamehost 6英镑（约8美元）/年 英国 1C1G10G 带V4 _202510](https://www.nodeseek.com/post-490176-1)
+- 邮件写明了默认防火墙全开，要自己去加规则
 
-- ## 
+- ## [【情报】EUGAMEHOST 6英镑年付小鸡 带IPv4 G口 1TB流量 支持PayPal _202510](https://www.nodeseek.com/post-490218-1)
+  - 注册请不要选英国地址，货币保持英镑结算
 
-- ## 
+- 我买了正常啊，就是要自己设置防火墙，包括22，添加那个Filter, 才能连SSH，唯一缺点就是存储IO非常慢，解锁不错，但延迟一般，毕竟不是优化线路
 
-- ## 
+- 连个测评都没有就想吃aff？ 闹麻了
 
-- ## 
+- 这家我有一个免费服务器，年初用到现在，没掉过几次线，非常稳定。当然也只是放着没有使用。
+
+- ## [eugamehost的6英镑年付小鸡测评 _202510](https://www.nodeseek.com/post-490311-1)
+  - 流媒体解锁测试，GB很不错，但是不支持Gemini, 还有6英镑1年的，别选英国地区
+
+- 不是说网络不通吗？
+  - 要设置防火墙
+
+- ## [脸黑，Eugamehost买了个广播。。 _202608](https://www.nodeseek.com/post-869182-1)
+  - 还说能找客服换不，不能我就退了
+  - IP还被滥用过
+
+- 我有一台乌克兰的，还好，比原生那个被tag的还少
+
+- 我给换了 原生IP到手
+
+- 我看能不能要到195.72.x.x 和他提了这个段了
+
+- 原生是原生 但是咋挺红的
+  - 能拉wificalling就行了，红不红不重要
+
+- 我是原生ip太红了 被我换成广播了 估计很难换回来了
+
+- 
+
+- ## [难绷，massivegrid也要涨价了 _202610](https://www.nodeseek.com/post-1011215-1)
+  - Migration date: 1 December 2026. Our team will upgrade your services on this date. No action is required on your part.
+  - Pricing: Your recurring price will be adjusted to the new plan’s rate from your next renewal, in line with your current billing cycle. You can review the updated pricing in the Secure Customer Portal after the upgrade.
+- 伦敦一直不稳，涨价就退了
+  - nyc似乎还行，一直吃灰也没咋用过
+
+- ## [MassiveGRID，4年付/23.98美元，10美元/年，平均最低0.49 美元/月，英国原生IP，可选：伦敦/纽约/法兰克福 _202509](https://www.nodeseek.com/post-451511-1)
+1C 1G , 32 GB SSD、20 TB流量 3年付 23.98刀
+
+1C 2G , 32 GB SSD、20 TB流量 3年付 28.28刀
+
+2C 4G , 128 GB SSD、20 TB流量 3年付 70.64刀
+
+4C 8G , 256 GB SSD、20 TB流量 3年付 141.28刀
+
+8C 16G , 512 GB SSD、20 TB流量 3年付 282.56刀
+
+可以自己加配置，可以换IP，平均最低0.49 美元/月，可以选择伦敦，法兰克福，纽约。
+伦敦是原生IP，选择3年付额外送一年=4年，发工单给客服加一年，可以发工单换地区
+
+终身价格：折扣价将永远有效。
+永久升级节省：以当今无与伦比的价格升级未来的任何资源。
+
+2003 年 7 月创立了托管服务提供商。MassiveGRID 是他们的全球品牌，成立于 2014 年 4 月
+
+测试IP
+纽约: 185.122.165.54
+伦敦: 185.85.242.22
+法兰克福: 185.168.193.103
+
+- 刚去论坛搜了这家的黑历史，只能说除了便宜之外全是黑点
+
+- 
+
+- ## [eugamehost 6英镑（约8美元）/年 英国 1C1G10G 带V4 _202510](https://www.nodeseek.com/post-490176-1)
+- 7.2英镑啊
+  - 换个国家看看，注册别选英国
+
+- 邮件写明了默认防火墙全开，要自己去加规则
+
+- ## introduce massivegrid vps and its company
+- MassiveGRID traces its hosting operations back to 2003 and operates legally as MassiveGRID Ltd, a UK private limited company incorporated in London in May 2016 (Company No. 10200892).
+  - MassiveGRID is an international cloud infrastructure and managed hosting provider. It was founded in 2003 by Vasileios "Vasilis" Stoidis, who is still closely involved as founder and CTO. 
+  - The current UK operating company, MASSIVEGRID LTD, was incorporated in May 2016. It has a fairly compact specialist team, with locations in London, New York and the Athens area.
+  - It positions itself differently from budget hosts. Its focus is high-availability cloud infrastructure, built on KVM virtualization, Proxmox high-availability clusters, redundant networking and Ceph-based all-NVMe storage. Besides VPS, its lineup includes managed cloud servers, dedicated servers, GPU servers, Forex VPS, and cPanel, WordPress, WooCommerce and Nextcloud hosting. It is also a certified cPanel partner.
+  - Data centers are in New York, London, Frankfurt and Singapore. DDoS protection is included, and plans are scalable.
+  - Terms include instant activation, a 15-day money-back period, no long-term contracts and free migration support.
+
+- MassiveGRID differentiates its VPS lineup by running virtual machines on multi-node Proxmox HA clusters backed by triple-replicated Ceph NVMe storage. If a physical host fails, the cluster restarts the VM on a healthy node without losing disk data.
+  - Each VPS runs on a Proxmox HA cluster with redundant shared storage, so a single physical server failure shouldn't take your VM down. The cluster has 3+ physical nodes and 3x data replication.
+
+- 
+- 
+
+- ## introduce EUGameHost vps and its company
+- EUGameHost (legally EUGameHost LTD, UK Company No. 14794898) is an independent British hosting provider founded in 2017 and headquartered in Catfield, Norwich, Norfolk. Originally focused on DDoS-protected game servers (Rust, ARK, Minecraft, FiveM), the company has expanded into general-purpose VPS, high-frequency Virtual Dedicated Servers (VDS), bare-metal dedicated servers, and colocation.
+  - EUGameHost says it has been running game servers since 2017, using hardware it owns and operates itself, and offers game, VPS, virtual dedicated and dedicated hosting. Its Steam group lists a founding date of September 9, 2017.
+  - Eugamehost Ltd is an active company incorporated on 12 April 2023, with its registered office in Great Yarmouth, Norfolk. It also has its own network presence, with an autonomous system (AS 203758) registered to EUGAMEHOST LTD in the UK.
+  - In 2025 it moved into data centres: NorwichDC is a small regional data centre owned and operated by EUGameHost, offering colocation.
+
+- Owned UK Facility & Expansion: Unlike pure resellers, EUGameHost owns its server hardware and operates its primary data centre facility in Norwich, UK. It also offers low-latency London-routed UK deployments and a US West Coast location in Los Angeles, California.
+
+- Network & ASN: EUGameHost operates under AS203758 (EUGAMEHOST LTD), peering with upstream transit providers such as GSL Networks (AS137409) and ClearStack (AS199792)
+
+- A core selling point is always-on, included anycast DDoS protection (advertised up to 30 Tbps) with application-layer filtering and query caching designed to scrub volumetric floods and game-server query attacks without null-routing customer IPs.
+
+- 
+- 
+- 
+- 
 
 - ## [hostodo 这家的vps质量怎么样? _202607](https://www.nodeseek.com/post-820067-1)
   - 今天发现了这家有个2核2g的vps 不知道他家质量怎么样，有用过的友吗？
@@ -3332,6 +3491,13 @@ dedirock配置1c2.5g 15gb 6.45$/year
 - ## 
 
 - ## 
+
+- ## 
+
+- ## 
+
+- ## [🎉【双十一抽奖(已开)】+【折扣码】独角鲸｜全球落地 NAT-VPS 🎉 _202611](https://www.nodeseek.com/post-1044911-1)
+  - djj有个全球落地的，是论坛老哥弄得，全球各地ip都有，一个月0.4美元左右， 有美国和香港两个入口
 
 - ## [Nat 小鸡 你们推荐哪家的 进来讨论一下 _202608](https://www.nodeseek.com/post-852683-1)
 - 都是超售，能开多少台拼的是老板的道德底线

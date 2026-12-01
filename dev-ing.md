@@ -351,6 +351,15 @@ npx -y @tencent-weixin/openclaw-weixin-cli install
   - estk max+ 1207-1215
   - boc 2233  1215-1220
 
+## 1130
+
+- `halt` without -p may stop the OS but leave the machine powered on on some systems, so prefer `poweroff` or `shutdown now`.
+
+- 大佬， 你的 EUGameHost UK 6英镑/年 还在吗， 可不可以出给我， 想 90 收台原生 ip 😘
+
+- [100出eugamehost Hunter Micro UK 6英镑原生ip _202608](https://www.nodeseek.com/post-892632-1)
+  - 👷yaoo 被骗钱
+
 ## 1129
 
 - 🤔 introduce https://mail.cock.li email and its project status
