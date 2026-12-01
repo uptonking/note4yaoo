@@ -726,9 +726,12 @@ iPhone 14（美版）及之后机型
 
 - ## 
 
-- ## 
+- ## [【解决方法】VOXI Wi-Fi Calling 操作记录 - LINUX DO _202611](https://linux.do/t/topic/3275504)
+  - 使用 Windows 电脑上的 iap2loc，通过蓝牙 iAP2 向 iPhone 提供外部定位，尝试在英国境外注册 VOXI 原生 Wi-Fi Calling（VoWiFi）。
+  - 本次环境：Windows 电脑、iPhone、VOXI eSIM。
 
-- ## 💡
+- ## 💡 https://github.com/FOJGF/ios-simulated-location
+  - 使用 Xcode 的 devicectl 和开发者模式在 iPhone 真机上模拟定位。iOS 27 已验证，无需越狱。
 
 ```sh
 xcrun devicectl list devices
@@ -744,10 +747,23 @@ xcrun devicectl device simulate location coordinate \
   --longitude=-0.10341898921224638
 ```
 
-- ## https://github.com/D1ngtalk/iap2loc
+- ## 💡👷 https://github.com/D1ngtalk/iap2loc  /wifi-calling
   - 跨平台 iOS 定位客户端，通过 iAP2 协议向 iOS 设备下发定位（NMEA），并提供一个本地 Web 控制台用于选点和调参。
-- 🐛  实测mac和iphone的蓝牙配对失败，无法连接
+- 🐛  20261127: 实测mac和iphone的蓝牙配对失败，无法连接
+- 👷yaoo: 过了几天再次尝试(20261202), 不需要手动连接和配对蓝牙, iap2loc能自动连接
+  - 不需要让mac和iphone登录同一个apple账号。
+  - 不需要让iphone使用英国节点的网络， 实测大陆网络(普通wifi)和美区节点都可以成功拉起wifi-calling.
+- 👀 要下载使用 iap2loc-macos-arm64-bundled.dmg, 而不是 文档中写的 iap2loc-macos-arm64 02.24.27.dmg
+  - bundled: MFi identity is embedded; binds to the Mac on first run 
+  - You installed the plain DMG, which ships no MFi identity at all — so the protocol runs fine up to authentication, then the phone stops: RequestAuthenticationCertificate gets answered with nothing, and the console shows 未认证.
 
+- 在设备上切换定位源：
+关闭 Wi-Fi、数据流量和定位服务，等待十秒后重新打开定位服务——此时不要打开 Wi-Fi。
+打开「地图」，确认定位源已经切换到 iAP2（蓝点应落在设定的坐标上，而不是设备实际所在位置）。
+打开 Wi-Fi，但不要打开数据流量，等定位稳定后再打开数据流量。
+重复以上步骤多次定位仍无法生效：在某些情况下，受到其他定位来源缓存的影响，地图可能会显示一个大致范围圈，并提示 "无法确定你的位置"。此时请 关闭Wi-Fi、数据流量和定位服务 并 重启设备 ，重启并连接蓝牙设置坐标后再从步骤 2 开始。
+
+- 
 - 
 
 - ## [Pixel 9a有成功开启WiFi Calling的吗？ - 日常 奶昔论坛 _202605](https://forum.naixi.net/thread-11606-1-1.html)
@@ -776,11 +792,11 @@ xcrun devicectl device simulate location coordinate \
 Pixel 最新系统会检测定位，只要检测定位不到就可以拉起。
 
 步骤：（先开启飞行模式、关定位）
-01.        设置里面找到应用，查看全部应用。
-02.        右上角开启显示系统应用。
-03.        搜索ImsService，点进这个软件。
-04.        清楚ImsService的软件数据
-05.        关闭ImsService的定位权限。
+01.              设置里面找到应用，查看全部应用。
+02.              右上角开启显示系统应用。
+03.              搜索ImsService，点进这个软件。
+04.              清楚ImsService的软件数据
+05.              关闭ImsService的定位权限。
 
 重启系统，Enjoy~
 
@@ -1629,6 +1645,66 @@ VOXI是Vodafone旗下的子公司，VOXI eSIM，0开卡费，无需KYC
   - 我有edu.tw的。竟然也不行。真是奇怪的
 - ad.ac.uk这个可以，应该是限制了白名单了现在
 
+- ## 🛒 ccy136 [VOXI 英国 eSIM 代订阅服务（明盘 / 现场一手注册） _202612](https://www.nodeseek.com/post-1097456-1)
+  - 交付标准：你的邮箱收到 VOXI 官方发送的含 eSIM 邮件，即视为注册成功
+  - https://t.me/c9999_bot
+- 到手后建议操作顺序
+收到官方 eSIM 邮件 → 安装/写入 eSIM → 搜网出信号（无信号见下方 APN 方案）→ 确认手机号 → 登录官网暂停套餐 → 按需充值余额 → 设置保号提醒
+
+- 官方充值入口（Vodafone / VOXI）：https://vestapay.vodafone.co.uk/VodafoneUKMobileWebUI/UI?ACTION=AT
+支持带外币功能的 Visa / Master 实体卡或虚拟卡，最低充值 £5。
+手机号格式：去掉 +44，在前面加 0（例如 07xxxxxxxxx）。
+邮编可填写任意真实英国邮编（例如 W5 2LD ）。
+
+- 保号规则：在 Pay As You Go 状态下，每 180 天 内产生一次有效余额变动（如发送一条收费短信、拨打一次收费电话或充值）即可延长 180 天有效期（号码失效前约 90 天一般也会收到短信提醒）。
+  - 实操建议：不要卡着 180 天极限，建议设置日历提醒 每 5 个月主动发一条短信。国内漫游发短信约 £0.08/条，Wi-Fi Calling 下资费更低（约 £0.01/条，以官网最新资费为准），充一次 £5 可保号很长时间。
+  - 防偷跑提醒：日常长期在国内仅作接码/保号使用时，建议关闭该卡的移动数据漫游，避免后台产生流量扣费。
+
+- 国内长时间无信号 / APN 解决方案
+  - 方法 1（临时应急）：到室外信号较好的空旷处搜网，一般等待 3~5 分钟 即可出信号（但回到室内后可能再次丢失信号）。
+  - 方法 2（推荐，一劳永逸）：手动配置社区实测有效的同网（Vodafone / Talkmobile PAYG）APN 参数，配置后保存并开关一次飞行模式即可：
+
+- Android 手动填写清单
+字段	填写内容
+名称	Talkmobile PAYG
+APN	payg.talkmobile.co.uk
+用户名	wap
+密码	wap
+MMSC	http://mms.talkmobile.co.uk/servlets/mms
+MMS 代理（MMS Proxy）	212.183.137.12
+MMS 端口（MMS Port）	8799
+MCC	234
+MNC	15
+APN 类型	default, supl, mms
+
+- iPhone（iOS）手动填写清单
+路径：设置 → 蜂窝网络 → 选择 VOXI 号码 → 蜂窝数据网络
+
+蜂窝数据：
+APN：payg.talkmobile.co.uk
+用户名：wap
+密码：wap
+LTE 设置（选填）：
+APN：payg.talkmobile.co.uk
+用户名：wap
+密码：wap
+可视化语音信箱：全部留空，什么都不要填
+彩信：
+APN：payg.talkmobile.co.uk
+用户名：wap
+密码：wap
+MMSC：http://mms.talkmobile.co.uk/servlets/mms
+彩信代理：212.183.137.12:8799（注意中间是英文冒号 :）
+最大的彩信大小：保持默认（如 307200）
+MMS UA Prof URL：留空
+个人热点：
+APN：payg.talkmobile.co.uk
+用户名：wap
+密码：wap
+
+- 购买前请确认设备条件
+请确保手机无运营商网络锁，并确认自身具备原生 eSIM 或实体写卡（小白卡/读卡器）条件。
+
 - ## 🛒 传家宝机主 [长期出voxi eSIM UK 优惠码、成品号（含已拉好Wificalling），内附voxi 全系列教程 _202611](https://www.nodeseek.com/post-1071798-1)
 
 - ## 🛒 leida [✨ VOXI 英国 eSIM｜首月 0 元｜国内漫游免费收短信｜已激活成品号 / 代下单 / 6RMB优惠码 _202611](https://www.nodeseek.com/post-1080638-1)
@@ -2092,7 +2168,7 @@ VOXI 的最低充值金额 £5 GBP，号码失效的前 90 天会收到短信通
 领取前准备：
 1.eSIM 手机或 9eSIM 等实体 eSIM 卡
 2.edu 教育邮箱（可以淘宝购买一个，注：edu.kg 无法通过验证的）
-01.                                一张 Visa/MasterCard 信用卡（验证使用，不扣费，虚拟卡：Bybit，Safepal 测试添加成功）
+01.                                      一张 Visa/MasterCard 信用卡（验证使用，不扣费，虚拟卡：Bybit，Safepal 测试添加成功）
 
 保号：
 开卡后，不充值，理论可保号 210 天

@@ -351,6 +351,79 @@ npx -y @tencent-weixin/openclaw-weixin-cli install
   - estk max+ 1207-1215
   - boc 2233  1215-1220
 
+## 1201
+
+- in safari browser,  the chat is at https://www.nodeseek.com/notification#/message?mode=talk&to=72421, i can see the time is `12/1/2026, 6:34:15 AM`, which is not the time on this mac. how to make safari show the right time?
+  - GeoSpoof v2.0.12 is installed and active as a Safari web extension, It hooks Date.prototype.getTimezoneOffset() and Temporal.Now.timeZoneId(), which is why every native-looking call still lies. 
+  - Chrome only has Location Guard, which spoofs geolocation but not timezone — hence Chrome shows the correct time.
+  - NodeSeek formats those chat timestamps client-side from the message epoch (same message renders differently in two browsers, which proves it), so it faithfully prints whatever timezone the browser claims. Nothing is wrong with your account B or the forum.
+  - Because region_scopeMode = "all", this affects every website in Safari, not just NodeSeek — any forum, dashboard, or log viewer will be 16 hours off. That's a useful sanity check: if other sites also look wrong in Safari, it confirms GeoSpoof rather than the site.
+- To exclude a website in the GeoSpoof browser extension, use its built-in allow/denylist (per-site filter) feature, which was introduced in version 1.21.5.
+  - Look for the Site Filters, Allow/Denylist, or Exclude Site section in the extension popup or settings panel.
+
+- 🤔 Is it possible to remove table header for Markdown table
+  - Not in standard Markdown. Both GFM and CommonMark-with-tables require a header row, so a table without one isn't valid syntax. There are a few workarounds, though.
+  - Leave the header cells empty (most common): Most renderers (GitHub, Typora, Obsidian, VS Code) show a blank or nearly invisible header row. Some show a thin empty bar, which you can hide with CSS if you control the styling, such as thead { display: none; }.
+  - Use an HTML table
+
+- AMD EPYC-Rome Processor is a virtual CPU label QEMU/KVM uses on Linux servers. It represents AMD's 2nd Gen EPYC 7002 ("Rome") server chips launched in 2019. Cloud hosts use this label so virtual machines can live-migrate across mixed hardware.
+  - Hidden physical SKU: The host masks the real chip model. Your VM could run on a real EPYC 7002 or a newer EPYC generation.
+  - 7nm Zen 2 cores: It pairs 7nm compute chiplets with a central 14nm I/O die.
+
+挂一个骗子 胡学涛, 让自己长点记性
+
+交易/转账已经过去 24 小时， 我还没收到鸡， 大概就是被骗了。
+
+### 骗子信息
+
+身份证姓名	胡学涛
+支付宝认证信息	手机号 131 **** 56 ; 浙江杭州
+nodeseek ID	huxuetao ; 数字id 37289
+nodeseek 主页	https://www.nodeseek.com/space/37289#/comments
+Telegram 数字ID	7461859953
+TG 当时显示名	cjlu2
+TG 打开对话	https://web.telegram.org/k/#7461859953
+被骗金额	口令红包 90
+
+### 诈骗手法 - 典型的「收款后立即消失」
+
+全程用的是nodeseek内的私信功能。
+
+2026年11月30日晚， 我找到了一个比较旧的 26年8月25日 的帖子， [100出eugamehost Hunter Micro UK 6英镑原生ip ](https://www.nodeseek.com/post-892632-1) ，
+我看小鸡没出， 就联系帖主。
+
+![MXcW9jHZPGCF8rWriCum5EObkFvAYty8](https://cdn.nodeimage.com/i/MXcW9jHZPGCF8rWriCum5EObkFvAYty8.webp)
+
+30日晚18:58收完口令红包后， @huxuetao 声称已转让邮箱给我，然后就消失了，截图内容之后， 再也没回复我了。 但我在 seek.li 并没有收到邮箱转让信息。
+
+> 出鸡方 @huxuetao 在截图中声称邮箱转让了， 可是我的seek.li邮箱今天一直没有转让记录, 希望管理员可以在后台检查下出鸡方的 seek.li 邮箱在 11月30日 19:04 左右有没有发起邮箱转让。
+
+👷 我的诉求是, 希望封禁骗子的账号，并且点开他的主页， 显示 `骗子` 标签。
+
+### 经验教训
+
+- 一定要理性收鸡。 当天发了2个帖子都没收到鸡， 有点上头，就到处翻旧的相关帖子去私信， 看到有回复的就想尽快付款买鸡， 没有提高警惕。 
+- 转账/付款前要多确认细节。以后转账前可以确认小鸡截图，约定交易完成条件， 尽量使用论坛邮箱， 这样可以留下痕迹和证据。
+
+### 事故相关信息/截图
+
+昨天我发的“疑似被骗”求助帖 [【疑似】在收鸡时疑似被骗, 联系不上人了, 需要管理员帮忙核实 ](https://www.nodeseek.com/post-1095336-1) 。
+
+支付宝口令已领取:
+
+![erA3NcatcpcpHYhPOef10ZvdpWRrfhPk](https://cdn.nodeimage.com/i/erA3NcatcpcpHYhPOef10ZvdpWRrfhPk.webp)
+
+支付宝认证信息:
+
+![cIhKOkFovPqwf4gmaYMQyPo6mteZCQ4t](https://cdn.nodeimage.com/i/cIhKOkFovPqwf4gmaYMQyPo6mteZCQ4t.webp)
+
+![wq7Kj4nhnAZ2EHGPXynRyXUGCfXd7P8T](https://cdn.nodeimage.com/i/wq7Kj4nhnAZ2EHGPXynRyXUGCfXd7P8T.webp)
+
+------
+
+参考资料:
+[挂个骗子 被骗450买个记性 ](https://www.nodeseek.com/post-901689-1)
+
 ## 1130
 
 - `halt` without -p may stop the OS but leave the machine powered on on some systems, so prefer `poweroff` or `shutdown now`.

@@ -2241,9 +2241,11 @@ v6论坛搜索一下，手把手下asn v4 ipxo可以租 或者去看有些出租
 - tips
   - bero 12o: 溢价150+
   - firevps: 帖子少
+  - Hostsailor
+  - naranja
+  - servitro
   - ~~solidvps~~ : 活动特价鸡, 续费会涨价, 每年5%
   - 2c2g: racknerd, cloudcone, ccs, LocVPS-HK(线路+性能, 难push, 验手机)
-  - 1g: Hostsailor
 
 - ## 
 
@@ -2608,7 +2610,23 @@ Special 2024 LET Offer H/A Cloud VPS in London
 
 - ## 
 
-- ## 
+- ## [EuGameHost LA 的 6英镑 一年的小鸡 半年了 一直有货｜无AFF _202612](https://www.nodeseek.com/post-1097836-1)
+缺点：跟CCS坐一桌，且严格限制IO，几乎是TF卡，rDNS需付费。
+优点：便宜，支持25出站
+
+- 购买的时候记得换地区，英区有税
+  - 是的，要填写美免税区，或者直接中国大陆地址
+
+- 拿来当落地，偶尔一用。
+
+- [EuGameHost $8/年 美国原生IP 1C1G10GB 1Gbps@1TB 独立IPv4 AS203758 _202612](https://www.nodeseek.com/post-1098185-1)
+CPU：1 核
+内存：1GB
+硬盘：10GB *（限IO，工单解除）
+带宽：1Gbps，1TB / 月流量
+IP：美国独立 IPv4
+
+- 潭里不少折价出的帖子，LA NQ也很多
 
 - ## [eugamehost 6英镑（约8美元）/年 英国 1C1G10G 带V4 _202510](https://www.nodeseek.com/post-490176-1)
 - 邮件写明了默认防火墙全开，要自己去加规则
@@ -6625,7 +6643,20 @@ MJJ群体 > 企业
 
 - ## 
 
-- ## 
+- ## [挂个骗子 被骗450买个记性 _202608](https://www.nodeseek.com/post-901689-1)
+骗子 TG 数字 ID：6132282586
+当时显示名：Uouo（约 9 天前刚改过昵称和头像）
+支付宝领取人：流川枫（广东惠州，137 **** 69，已认证）
+金额：口令红包 300 + 150 = 450 元（2026-08-29 23:14 发出）
+
+Telegram 数字 ID	6132282586
+打开对话	https://web.telegram.org/a/#6132282586
+当时显示名	Uouo（手机号隐藏，号段显示 Italy，注册 2023 年 6 月）
+Legend 账户	djdmrkk ss（邀请进空号，无服务）
+支付宝	流川枫 / 广东惠州 / 137 **** 69
+付款	口令红包 ×2，300 + 150，合计 450
+
+手法（典型「改邮过户」空账号）
 
 - ## [【曝光】 买鸡遇到盗号骗子，最后发现账号竟和某商家有关 _202611](https://www.nodeseek.com/post-1048831-1)
   - 收了这里的一号四鸡 
