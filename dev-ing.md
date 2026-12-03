@@ -351,6 +351,29 @@ npx -y @tencent-weixin/openclaw-weixin-cli install
   - estk max+ 1207-1215
   - boc 2233  1215-1220
 
+## 1202
+
+i am a full stack developer that focuses on office and documents platform. I have developed some toy projects for some time. i want some budget vps for deployment and testing. Google search results show a lot of discussion about cheap vps from this forum. It seems that i can find a lot of useful info for vps  in this forum. so i  want to join this forum and learn more about vps and devops. 
+
+i have looked for budget several times, and mostly discovered lowendspirit from google search results. 
+my previous work focuses on development, so i did not join.
+for now i want to test my projects and want some budget vps, so i really want to join and learn more.
+
+yes, i am a developer and engineer.
+
+i does not understand this question very well. 
+but haggis is a mythical creature, not found in reality. it is very small.
+medium-sized untamed ornithoid needs a lot of energy.
+so if i have to answer, the caloric density of a lesser spotted haggis is almost 0-0.1 kcal/g .
+
+yes, i can wait . i really want to join.
+
+yes, i want to join discussion about hot vps.
+
+i use aws, gcp mostly, but they are expensive.
+i also tried racknerd.
+i am looking for more budget vps.
+
 ## 1201
 
 - in safari browser,  the chat is at https://www.nodeseek.com/notification#/message?mode=talk&to=72421, i can see the time is `12/1/2026, 6:34:15 AM`, which is not the time on this mac. how to make safari show the right time?
