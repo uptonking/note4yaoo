@@ -164,6 +164,42 @@ curl -s "https://crt.sh/?q=%.example.com&output=json" | jq .
 - ## 
 
 - ## 
+
+- ## 
+
+- ## [cloudns最近新出的新域名不能CF了 - LINUX DO _202509](https://linux.do/t/topic/933095)
+  - abrdns.com 和 cloud-ip.cc 都不行了，被撸怕了，真是遗憾
+
+- ClouDNS 好像没有办法注册 mail 前缀？比如 mail.abrdns.com
+
+- ## [abrdns.com 免费二级域名 别踩坑 - LINUX DO _202511](https://linux.do/t/topic/1177353)
+  - 每个月 500K 解析，超了直接就给你关停了。而且 TTL 无法修改，只能用它默认的 1H
+
+- 可以托管 cf 吗
+  - 不可以。所以无解
+- 好消息 cf 已经支持托管， 坏消息 cf 的 ns 他不认可
+
+- ## cloudns 凉了吧，提示这个：
+
+Creation of free domains is limited for you due to high abuse rate from your current IP network.
+You can use our free dns service with your own domain name.
+
+- 那是因为你的 IP 不干净导致。可以使用干净的非中国大陆的住宅 IP 试试。
+
+- ClouDNS explicitly states that free DNS zones must only use ClouDNS's authoritative nameservers—pointing NS records to external third-party DNS providers (like Cloudflare) is strictly prohibited on free zones and can result in termination.
+- abrdns.com is aimed at DDNS (dynamic DNS) use, not branding. It's still their domain, not yours, so terms can change.
+
+- ## [【干货】分享 6 个稳定免费二级域名平台（支持托管 Cloudflare / 避坑指南 _202608](https://www.nodeseek.com/post-852512-1)
+
+- ## [【整理】目前可托管到cf的免费长期域名 _202604](https://www.nodeseek.com/post-700053-1)
+  - eu.org 三十年历史的欧洲公益项目，非常稳定省心，隐私性好，永久免费，直接托管了就不用管了。现在二极子域名基本已经不再审核，可以收别人的；偶尔有三级子域名申请下来的案例，如cn.eu.org，可以试试。
+  - my.dnshe.com 有众多后缀可以选择，WHOIS 隐私可开。de5.net, cc.cd, us.ci, ccwu.cc可以托管到cf，早期注册的是永久的。为避免滥用，目前注册域名改为邀请制，邀请码来源：GitHub验证/tg验证/好友赠送。现在有活动，找人助力可以把非永久的子域名变成永久的。 更新：功能中心-域名永久升级“付费直升”功能正式上线，即日起可通过“付费直升”功能一键将免费域名到期时间升级为永不过期，付费直升”功能产生的全部收益，将专项投入DNSHE域名及服务器集群的硬件迭代。
+  - digitalplat.org 需要GitHub验证，有众多后缀可以选择，qzz.io和dpdns.org免费注册，us.kg和xx.kg需要付费。一年一续，到期前 120 天内可免费续费。WHOIS 隐私可开，但是可以查到邮箱。aff邀请注册地址走这个链接你我可注册域名数量都+1。
+  - pp.ua 乌克兰的公益，每三个月可注册新的免费域名，一年一续。要绑卡，验证手机号或tg，不支持WHOIS 隐私保护，可以查到注册者手机和邮箱等信息。
+
+- ggff.net首年免费，后面要钱；hidns邀请制，邀请码很难
+
+- qzz.io已变成付费域名，已有用户不影响
 # discuss-domain-paid
 - ## 
 

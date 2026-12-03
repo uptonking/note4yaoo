@@ -130,7 +130,7 @@ findtime = 300
 # 封禁多少秒，-1是永久封禁（不建议永久封禁）
 bantime = 600
 
-# 👀 对于 debian 要修改backend, 然后注释掉上方距离几行默认的backend配置
+# 👀 对于 debian 12 要修改backend, 然后注释掉上方距离几行默认的backend配置
 backend = systemd
 
 # 禁用方式
@@ -147,13 +147,13 @@ sudo fail2ban-client status
 sudo fail2ban-client status sshd
 
 # 设置系统时间
-sudo timedatectl set-timezone Asia/Shanghai
+# sudo timedatectl set-timezone Asia/Shanghai
+sudo timedatectl set-timezone Etc/UTC
 timedatectl
 
 # disable kdump-tools/linux-crashdump to remove ubuntu-preserved ram
 vi /etc/default/grub.d/kdump-tools.cfg
 # comment out the `GRUB_CMDLINE_LINUX_DEFAULT` line
-
 sudo apt purge -y kdump-tools linux-crashdump kexec-tools makedumpfile
 update-grub
 reboot

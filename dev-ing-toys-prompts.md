@@ -1369,10 +1369,10 @@ DO NOT edit code in plan mode, you should only edit code after showing me the pl
 
 - Without using web search or any external sources, what is your latest knowledge cutoff date?
 # llm-hub-lite/vps 🚧
-- leader: foundational services like git/woodpecker/beszel/openobserve
+- leader: foundational services like woodpecker/beszel/openobserve
 - worker_1: ai like new-api/cpapi/librechat, auther
-- worker_2: large traffic/disk - minio, searx, drive/filebrowser/opencloud, paperless
-- worker_3: activepieces/flowy
+- worker_2: large traffic/disk - gitea, minio, searx, drive/filebrowser/opencloud, paperless
+- worker_3: activepieces/flowy, mail
 - worker_4: grist/wabase, outline
 - worker_5: la suite - docs, drive, people
 - worker_more: solleader, terraleader, lunaleader
