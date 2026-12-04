@@ -45,6 +45,10 @@ modified: 2021-01-01T22:26:57.773Z
   - [VPS基本安全措施 - 开发调优 - LINUX DO _202607](https://linux.do/t/topic/267502)
 
 ```sh
+
+# sudo timedatectl set-timezone Etc/UTC
+# set swap to 1gb 
+
 uname -a 
 
 ssh root@ip
@@ -52,9 +56,10 @@ ssh root@ip
 
 # for nat/lxc, update is not required because default image is optimized for ram/disk
 sudo apt update -y
-sudo apt update -y && sudo apt upgrade -y
+# sudo apt update -y && sudo apt upgrade -y
+apt update -y && apt upgrade -y
 apt update && apt upgrade -y && apt dist-upgrade -y && apt full-upgrade -y 
-sudo apt install -y vim git ufw fail2ban telnet btop htop  
+sudo apt install -y curl vim git ufw fail2ban telnet btop htop  
 
 sudo apt autoremove -y
 
@@ -110,7 +115,8 @@ sudo ufw status verbose
 
 # 安装 Fail2ban 防御工具
 sudo cp /etc/fail2ban/jail.conf /etc/fail2ban/jail.local
-sudo vi /etc/fail2ban/jail.local
+sudo 
+# /[sshd
 
 [DEFAULT]
 ignoreip = 127.0.0.1/8  # 白名单IP

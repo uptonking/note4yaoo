@@ -114,10 +114,11 @@ serve -p 9000 --cors
 HOST=0.0.0.0 PORT=8080 react-scripts start
 next dev -H 0.0.0.0 -p 3000
 
-npm i -g npm yarn pnpm corepack serve @dotenvx/dotenvx  @kimuson/claude-code-viewer  @github/copilot
+npm i -g npm yarn pnpm corepack serve @dotenvx/dotenvx 
 @ooxml-dev/cli
+@kimuson/claude-code-viewer  @github/copilot
 @openai/codex @opencode/cli command-code
-npm up -g skills @getpaseo/cli @earendil-works/pi-coding-agent @deepseek-ai/dsh 
+npm up -g cf skills @getpaseo/cli @earendil-works/pi-coding-agent @deepseek-ai/dsh 
 ```
 
 - dev-goals 不能在产品中检验的技术不玩，注意产品化
@@ -356,16 +357,73 @@ npx -y @tencent-weixin/openclaw-weixin-cli install
 我买过来能够永久使用吗？我想买之前微软outlook的GitHub老号。
 GitHub账密会发给我， 那outlook邮箱的账号密码会发给我吗？
 
+## 1204
+
+- 🤔 i transferred 2 usdt from bybit to krak using plasma chain. but plasma chain requires 2.5 usdt at minimum. so my transfer failed. but this failed transaction does not refund my 2 usdt back to bybit.  exaplain to me what happens and how can i get back my 2 usdt.
+  - Your 2 USDT did not bounce back to Bybit because the transfer succeeded on the Plasma blockchain—it only "failed" inside Krak's deposit system, which does not automatically refund or credit deposits below its 2.5 USDT minimum. 
+  - Under Kraken and Krak's policy, crypto deposits below the minimum are generally permanently lost and cannot be recovered.
+  - Kraken's official guidance says deposits below the minimum will fail and will not be credited. Replies from Krak's support team to other users in the same situation say that deposits below the minimum will not be returned or credited, even if more funds are sent. A related Kraken help page goes further and says such deposits are marked "Failed" and the funds will be permanently lost.
+  - Blockchain transfers can't be reversed, and Bybit has no control over an address that belongs to Krak. So nothing is sent back automatically, and Bybit can't pull it back either. The 2 USDT is sitting in a wallet that Kraken/Krak controls.
+
+- 🤔 in kraken/kraken-pro, i have a balance of 21GBP and 3USDT, but in "Trade" feature, why do i not found the option to sell usdt to get GBP? is there a minimum usdt amount limit?
+  - Yes—there is a minimum limit on Kraken Pro
+  - Kraken Pro (Spot Trade): Yes — 5 USDT minimum. Every spot order with USDT as the base currency (including USDT/GBP) requires at least 5 USDT. Because you only have 3 USDT, Kraken Pro will not let you place a sell order for it.
+
+- 🤔 i have a budget vps to act as email server. how to set Reverse DNS or PTR to implement it?  what is Reverse DNS or PTR ?
+  - A normal DNS record maps a name to an IP, like mail.aichorage.dpdns.org → 203.0.113.10. 
+  - A PTR record does the reverse. It tells DNS which domain name goes with an IP, so a lookup of the IP returns your hostname. 
+  - Receiving mail servers use it to check who is connecting to them. The PTR should map the IP back to your mail hostname, and that hostname's A record should point to the same IP. This forward-and-back match is often called forward-confirmed reverse DNS. Without it, many large providers reject or junk your mail.
+  - Because Cloudflare only controls forward DNS for your domain, you configure your domain records in Cloudflare and set Reverse DNS (PTR) separately with your VPS provider.
+
 ## 1203
 
-This repo llm-hub-lite works well with the existing vps cluster.  It supports to automactically deploy various docker services with woodpecker ci/cd when i git push to github. it contains a lot of bash scripts.
-- I want to create a new VPS cluster as separate internal development or testing environment.  This repo might not be used directly and many configurations might be changed. A new repo might be created at `../llm-hub-red` with improved or better solutions for devops/ci/cd. 
-- Not all existing docker services in this repo will be deployed at once, i might just deploy a few services for testing at first, like aichorouter(new-api), cpapi(cliproxyapi), cpamp(CPA-Manager-Plus), aichor(paseo), status(beszel), verge(hysteria2), vless/reality/vision . unmentioned services like observer(openobserve)/opencloud/filer/restic/librechat... might be considered but should not be implemented for now.
-- please design a flexible/extensible solution to make it easy to change domains/vps/services. this repo uses `aichorage.de` as root domain in cloudflare. the new repo will use `aichorage.dpdns.org` as root domain. please make it easy for me to change domain and add/replace vps in the future.
-- Please analyze existing architecture/services/config/code, then make a plan to create a new vps cluster/solution at `../llm-hub-red` as separate dev/testing environment. 
-- Is it a good idea to use ansible or terraform or kubernetes?  I don't have enough understanding for devops tech stack. Please give me some suggestions, then make a comprehensive plan.
+ssh-keygen -t ed25519 -C "yaoodeveloper@outlook.com" -f ~/.ssh/id_ed25519_yaoodev
 
-- sudo timedatectl set-timezone Etc/UTC
+- 📌 llm-hub-red
+
+Git repo `../llm-hub-lite` currently works well with its 6 vps cluster. It supports to automactically deploy various docker services with woodpecker ci/cd when the repo is git pushed to github. it contains a lot of bash scripts.
+- I want to create a new 5 VPS cluster as separate internal development or testing environment. llm-hub-lite repo might not be used directly and many configurations might be changed. project `llm-hub-red` in current folder might be implemented with improved or better solutions for devops/ci/cd. services should still be automactically deployed on git push. 
+- Not all existing docker services from llm-hub-lite will be reimplemented and deployed at once in new cluster, i might just deploy a few services for testing at first, like aichorouter(new-api), cpapi(cliproxyapi), cpamp(CPA-Manager-Plus), aichor(paseo), status(beszel), gtea(gitea), verge(hysteria2), xray/vless/reality/vision, postgres, redis... unmentioned services like observer(openobserve)/opencloud/filer/restic/librechat... might be considered but should not be implemented for now.
+  - one thing for llm-hub-red that is different from llm-hub-lite is that all 5 nodes in llm-hub-red will deoploy both a hysteria2 service named euvergeX and vless/reality/vision service named euvergeX-hy2, so every node in llm-hub-red can be a proxy node, just like worker_2/worker_4 node in llm-hub-lite cluster. if all proxies works, please update /Users/yaoo/.config/clash.meta/verge2609.yaml just like the existing Verge2/Verge2-Hy2/Verge4/Verge4-Hy2. for llm-hub-red, it might be like euverge0(euleader)/euverge0-hy2/euverge1(euworker_1)/euverge1-hy2/euverge2(euworker_2)/euverge-hy2/... you might not use this design if you have better ideas. you might design a good architecutre for a cluster that supports these proxies. 
+- euleader node, 1gb-ram: caddy, euverge0, euverge0-hy2, status(beszel), auther(authelia)
+  - euworker_1 node, 2gb-ram: caddy, euverge1, euverge1-hy2, postgre db
+  - euworker_2 node, 2gb-ram: caddy, euverge2, euverge2-hy2, redis, gtea(gitea)
+  - euworker_3 node, 2gb-ram: caddy, euverge3, euverge3-hy2, aichorouter(new-api, use postgres from euworker_1, redis from euworker_2), cpapi(cliproxyapi), cpamp(CPA-Manager-Plus)
+  - euworker_4 node, 4gb-ram: caddy, euverge4, euverge4-hy2, mail, more services will be deployed later
+- Most services/features in current repo might be implemented in llm-hub-red, but implementation/config/devops might differ. you might design improved or better solutions. Please still try to put as much insensitive code/config/data as possible in git repo. Most services should still use docker. Try your best to make all services restart well for vps restart or crash recovery.  Most services should set a ram cap/ceiling to minimize crash impact. Most services should be flexible and support to toggle enable/disable by config. Most requests should still go to leader node first, then proxying to worker nodes. But orphan services like vless/hysteria2/mail can still exist so that orphan services can be used directly without going to leader. On each vps, caddy might be used as the default entry(prefer caddy to nginx). Healthcheck for most services is a goog practice. backup system might be ignored for now. current single point of failure for leader node is allowed for now.
+- please design a flexible/extensible solution to make it easy to change domains/vps/services. llm-hub-lite repo uses `aichorage.de` as root domain in cloudflare. This new llm-hub-red repo will use `aichorage.dpdns.org` as root domain. please make it configurable/flexible/extensible to change domain and add/replace vps in the future. make your solution modular, extensible, configurable for new vps and new services.
+- Please analyze existing architecture/services/config/code, then make a comprehensive plan to create a new llm-hub-red vps cluster/solution as separate dev/testing/internal environment. 
+
+- you might use ssh to login leader/worker nodes and do whatever you want.
+  - euleader: ssh root@151.242.127.35 , this vps seems need to configure firewalls manually on web app.
+  - euworker_1: ssh root@37.114.48.113
+  - euworker_2: ssh root@185.45.194.24
+  - euworker_3: ssh root@195.170.172.228
+  - euworker_4: ssh root@62.105.222.178
+- you might design a multi-phase implementation to deploy the code if it helps.
+  - some vps has limitations on tcp/udp/firewall/..., you might improve vps config if you want. you might tell me to configure the vps if you want.
+  - you might explain to me how to configure cloudflare first if you want, or you might directly use `cf` cli to configure cloudflare if you want.
+
+- you might improve the devops toolchain if you want. 
+- please try to solve the woodpecker YAMLs pain points from llm-hub-lite.  woodpecker might still be used if you want.
+- Another pain point is the services config/secrets sync and distribution. you might design a good solution for it.
+- please also design good solution for first bootstrap deployment and general code update deployment.
+- I don't have enough understanding for devops tech stack. Is it a good idea to use ansible or tailscale or opentofu or SOPS ? you might refer to the best practice in the industry and design good solutions for llm-hub-red.
+- Please give me some suggestions, then make a comprehensive plan for the new llm-hub-red cluster.
+
+- 🤔 CD Trigger Preference: Between Option 1 (GitHub Actions + Ansible over ephemeral Tailscale — 0 MB RAM and zero public ports on DediRock) and Option 2 (1-file Woodpecker on DediRock Leader only + Ansible over Tailscale — 100% self-hosted deploy keys, zero worker agents), which fits your comfort level better?
+
+- Why Ansible is still worth it
+  - Four VPS from four providers will drift. Different kernels, disk I/O, SSH defaults, and package states. You also said more VPS may be added.
+  - Ansible gives you: One inventory for all four nodes.
+  - Idempotent base setup: users, SSH, UFW, fail2ban, swap, Docker, Tailscale.
+  - One-command rebuild when a budget VPS dies.
+
+- Why Tailscale, and where not to use it
+  - Tailscale solves the worst part of a multi-provider budget cluster: no private network, no stable admin path, and public SSH on every box.
+  - Stable 100.x addresses, ACLs, MagicDNS, optional SSH.
+  - Do not route Hysteria or Reality user traffic through Tailscale. Public users must hit the proxy node directly. Tailscale is for admin, CI, app-to-edge, and monitoring.
+- If a provider gives you LXC/OpenVZ, Docker may fail on overlayfs or iptables. Test early. If overlay2 fails, vfs works but wastes disk and is slow; native binaries (Caddy, Xray, Hysteria are static Go binaries) are a better fallback. Do not build the plan on a container-hostile node.
 
 - introduce naranja vps and its company
   - self-managed KVM VPS brand hosted in the Netherlands and operated by the Spanish IT and hosting company Naranjatec (NextGenWebs, S.L.).
@@ -950,7 +1008,7 @@ reboot -f
 - please design a automation code/scripts solution that can be deployed to any vps. The solution should support to install vless+reality+vision by default, a optional gost proxying/forwarding service, and a optional hysteria2 serice. surge should install hysteria2 by default. i have configured surge.aichorage.de in cloudflare to 154.23.xx.xx. after your implementation and deployment, i want surge work well with clashx meta on my mac, the config file is at `~/.config/clash.meta/verge2609.yaml`.
 - every NAT/LXC vps has very limited ram/disk-space, optimize it for minimal resource usage.
 - make the deploy automation scripts flexible to support both debian/ubuntu and alpine, so that the optimized config can be auto select and used for the corresponding linux os.
-- also design a solution to auto restart all services on vps restart, so that all services are usable for restart.
+- also design a solution to auto restart all services on vps restart, so that all services are usable for restart and Crash Recovery.
 - source code for hysteria2 has been cloned at folder `~/Documents/repos/devops/all-vpn-proxy/hysteria` for reference if you want.
 - source code for Xray has been cloned at folder `../all-vpn-proxy/Xray-core` for reference if you want.
 - source code for REALITY has been cloned at folder `../all-vpn-proxy/REALITY` for reference if you want.

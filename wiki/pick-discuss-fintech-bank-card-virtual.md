@@ -355,6 +355,29 @@ Paysafecard有面值10\25\50\100EUR的代金券, 只需要输入一个16位的PI
 
 ## 
 
+## 
+
+## 
+
+## [不建议再用ifast中转交易所了 _202611](https://www.nodeseek.com/post-1078159-1)
+
+不知道是不是国人开户太多了，现在ifast收交易所会被风控，qr直接不让用，后期说不定连转出都会被风控，推荐用汇丰英国，官方支持出入合规交易所
+
+- qr不让用，那不用就行了，正常的要求，是alipay+那边的要求。
+iFAST'现在还能正常接交易所的，前提是符合要求的交易所。
+交易所转到iFAST，可以直接汇款到港卡等其他地方的，不是非得扫码支付才能出金；也可以转到Wise
+
+- wise可以转ifast
+我用kraken转wise再转ifast
+
+## [krak入金ifast可以，出金不行吗 _202611](https://www.nodeseek.com/post-1071560-1)
+
+几天前看见有个mjj好像是出金账户被suspend了 
+
+- 单向的，ifast不能出金到虚拟币平台
+
+- iFAST的条款写的清清楚楚的，能接受来自英国FCA或同等监管力度的交易所的资金，但是不能给这些转账。总有人挑战这个规则
+
 ## [karken海妖能完成ifast首次入金激活吗 _202605](https://www.nodeseek.com/post-713703-1)
 
 账户已激活的情况下，karken英镑入金ifast应该是没问题的，想知道karken能满足ifast首次入金同名账户的要求吗
@@ -528,6 +551,8 @@ wise可以绑定嘉信、盈透券商，方便入金
 
 ## [国内用户还能申请的 3 个海外金融账户：Wise、iFAST、Neverless 开户与入金实测 _202608](https://www.nodeseek.com/post-855966-1)
 
+- 疑似洗稿 https://x.com/suandao_island/status/2084298752832246019
+
 - 这三个账户不全是传统银行，也不是全部免护照。更准确的说法是，它们是目前中国大陆用户仍有机会在线申请的海外金融账户或金融服务平台。
 - 不少人会选择办理兴业银行“寰宇人生”借记卡，在国内购汇后汇入 iFAST。
 这种方式相对传统，资金来源也更容易解释，但我当时不想为了激活一个账户专门跑银行，所以又研究了 Neverless 和 Kraken。
@@ -694,25 +719,38 @@ wise 是唯一一家合法拥有多国实际银行账户的，美，欧，英，
 - 
 - 
 
-## [大陆0门槛开通海外银行账户 | Wise免费开户 | 跨境资金核心工具 | 超低汇损 | 全球银行账户 | Wise港币账户 | 英国/美国账户 | 无限芝士 - YouTube _202604](https://www.youtube.com/watch?v=329xwQDek9c)
+## [X收益收款第一关：Wise 入金激活保姆级教程，不办卡，不入港，2 天跑通 _202610](https://x.com/leaf_sanren/article/2115065593107800136)
 
 - 
+- 
+- 
+- 
+
+## [大陆0门槛开通海外银行账户 | Wise免费开户 | 跨境资金核心工具 | 超低汇损 | 全球银行账户 | Wise港币账户 | 英国/美国账户 | 无限芝士 - YouTube _202604](https://www.youtube.com/watch?v=329xwQDek9c)
+
+- [Wise 开户教程：如何开通激活Wise钱包帐户汇款人民币 - Wise ](https://wise.com/zh-cn/blog/open-wise-account)
+
 - 
 
 - [2026最新Wise注册｜中国身份开通Wise账户保姆级教程｜Wise注册+激活开户全流程演示｜中国身份证直接注册、无需地址证明、不用花一分钱｜币圈出金必备工具 - YouTube _202511](https://www.youtube.com/watch?v=18GMS610d6g)
 
 - [一张身份证，真能开出美国银行账户？大陆 Wise 开户全实测｜注册｜开户｜入金｜借记卡平替方案 - YouTube _202611](https://www.youtube.com/watch?v=6sn6SJfjVJs)
 
-- [Wise 2026 年开户全流程攻略｜星展银行港币账户怎么拿？｜Wise 卡有什么要求？ - YouTube](https://www.youtube.com/watch?v=SD-Sh4YUoCQ)
+- [Wise 2026 年开户全流程攻略｜星展银行港币账户怎么拿？｜Wise 卡有什么要求？ - YouTube _202611](https://www.youtube.com/watch?v=SD-Sh4YUoCQ)
 
-- [Wise激活入金全攻略！借助iFAST打造完美资金隔离墙，彻底告别冻卡封号 - YouTube _202608](https://www.youtube.com/watch?v=E247_cHOmww)
+- 💡 [Wise激活入金全攻略！借助iFAST打造完美资金隔离墙，彻底告别冻卡封号 - YouTube _202608](https://www.youtube.com/watch?v=E247_cHOmww)
   - 币安/欧易 加密货币链上 --> krak / Neverless 欧洲SEPA欧元 --> iFAST FPS英镑 --> Wise 英镑账户
+  - ifast > wise
+  - wise > ifast
 
-- 
+- [玩转 Kraken 海妖交易所：USDT 安全出金教程｜注册 KYC + 出金到 iFAST、Wise 全流程实操、Kraken 海妖常见玩法 - YouTube _202611](https://www.youtube.com/watch?v=BKrjDBGVy3k)
+
 - 
 - 
 
 # discuss-vendor-krak/海妖
+- tips
+  - 部分转账渠道如plasma的最低金额为 2.5U, 转账少于此金额时krak对标记转账失败, 转账金额永久丢失且无法追回
 
 ## 
 
@@ -935,7 +973,7 @@ wise 是唯一一家合法拥有多国实际银行账户的，美，欧，英，
 
 - wise 牛逼的一点是 它几乎每个币种 都会给你分配一个当地的银行账户，跨国汇款 手续费就非常低 速度非常快。比如你从菲律宾 汇款到美国 手续费就很高 swift 速度还很慢。但是你汇到wise菲律宾，然后转换成USD 再通过wise的 ach 汇到美国其它银行 成本可以忽略不计，速度还非常快
 
-## [【教程】krak英区 U卡 降低加密货币出金损耗的方法 _202610](https://www.nodeseek.com/post-1002270-1)
+## 💡 [【教程】krak英区 U卡 降低加密货币出金损耗的方法 _202610](https://www.nodeseek.com/post-1002270-1)
 
 - 建议： 我推荐没有护照的人开kark英区U卡，相较于其他身份证也可开卡的U卡来说，kark的卡头好一些，损耗也低，没有外币交易手续费（bybit 台湾2%，Bitget1.7%等等）
   - 需要注意，论坛内有Krak 英区账号被封禁的情况，具体原因咱也不知道。建议用多少存多少，不要长期存放大额资金。
@@ -1001,6 +1039,9 @@ wise 是唯一一家合法拥有多国实际银行账户的，美，欧，英，
 
 - 居住地址选英国，证件签发国选中国，支持中国内地身份证 kyc，注册时全程用英国 ip，填写的英国地址最好与地址证明上的地址一致，后面可能会要求提交地址证明，花 2 刀买一个英国的就行。
 
+- [玩转 Kraken 海妖交易所：USDT 安全出金教程｜注册 KYC + 出金到 iFAST、Wise 全流程实操、Kraken 海妖常见玩法 - YouTube _202611](https://www.youtube.com/watch?v=BKrjDBGVy3k)
+
+- 
 - 
 - 
 
@@ -2690,7 +2731,20 @@ infini不是6.9刀开卡吗? 之前infini和社群有活动，存款10u发证明
 
 ## 
 
-## 
+## [plasma里usdt 不管什么链都是free吗 _202607](https://www.nodeseek.com/post-830965-1)
+
+这个free是对啥，
+假如我从币安转到plasma， 都是免费吗？
+免费是plasma这边不收费，但是币安那边要收费。
+
+- Plasma 链本来就主打0转账手续费加极速到账
+
+- 我看币安收费：
+bsc 0.01
+plasma 0.012
+这里plasma 应用里说是免费，是啥意思
+
+- p1提u应该仅支持plasma链
 
 ## [零手续费 欧洲银行账户 中国身份注册 | Neverless入金/出金教程 | Neverless欧洲持牌交易所 | 大陆人可开通的海外银行账户 | Neverless美股购买教程 | 无限芝士 - YouTube _202606](https://www.youtube.com/watch?v=qVN9ZXL4YPQ)
 

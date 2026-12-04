@@ -1369,7 +1369,7 @@ DO NOT edit code in plan mode, you should only edit code after showing me the pl
 
 - Without using web search or any external sources, what is your latest knowledge cutoff date?
 # llm-hub-lite/vps 🚧
-- leader: foundational services like woodpecker/beszel/openobserve
+- leader: foundational services like git/auth/woodpecker/beszel/openobserve
 - worker_1: ai like new-api/cpapi/librechat, auther
 - worker_2: large traffic/disk - gitea, minio, searx, drive/filebrowser/opencloud, paperless
 - worker_3: activepieces/flowy, mail
@@ -1379,12 +1379,12 @@ DO NOT edit code in plan mode, you should only edit code after showing me the pl
   - shop: dujiao-next, 
   - email: server-25, clients/providers-aggregator
   - im/forum: zulip
-  - 图床
+  - 图床/image/media
   - office: onlyoffice, Collabora Online
   - devops: gitea(可放敏感信息)
   - cms: odoo, directus
   - media: immich
-  - db: pg, pgvector, mongo, redis, search
+  - db: pg, pgvector, mongo, redis, search, minio/rustfs
   - ocr, parsing, embedding
 
 - i have deployed this repo to my 6 vps, leader node deploys beszel-controller/beszel-worker/woodpecker-controller/observer, worker_1 node deploys auther/club/librechat/aichorouter/cpapi/cpamp/cursorapi/aichor1/relaichor1/onoffice, worker_2 node deploys filer/openclouds/paperlex/librechat/wapdf/searx/aichor/relaichor/verge2, worker_3 deploys flowy/verge3, worker_4 deploys wabase/outline/verge4, worker_5 deploys ladocs/verge5.
@@ -1801,7 +1801,23 @@ in a multi-nodes high-availability architecture
 ## 🐛 issues
 
 - 配置其他域名如 https://datalking.dpdns.org 重定向到 https://wabase.aichorage.de 时，提示 SSL handshake failed
-# verges/raw-ip-vps
+
+- 
+- 
+- 
+- 
+- 
+
+# llm-hub-red
+- you might design a multi-phase implementation to deploy the code if it helps.
+
+- you might use ssh to login leader/worker nodes and do whatever you want.
+  - euleader: ssh root@151.242.127.35
+  - euworker_1: ssh root@37.114.48.113
+  - euworker_2: ssh root@185.45.194.24
+  - euworker_3: ssh root@195.170.172.228
+  - euworker_4: ssh root@62.105.222.178
+# surge/raw-ip-vps
 - this repo should be a reproducible apps/consumer-services stack using docker. 
 - for daily deployment, after code changes are pushed to github, changes will be git pulled to vps, then user can run restart scripts to restart services.
 

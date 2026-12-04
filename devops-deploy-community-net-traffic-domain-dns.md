@@ -167,6 +167,20 @@ curl -s "https://crt.sh/?q=%.example.com&output=json" | jq .
 
 - ## 
 
+- ## 
+
+- ## [pp.ua的域名可以转移到其他账号吗？ _202412](https://www.nodeseek.com/post-227065-1)
+  - pp.ua的域名可以转移到其他账号吗？
+
+- 可以转移
+
+- [pp.ua域名可以转移吗 _202511](https://www.nodeseek.com/post-513617-1)
+  - 可以，但转移完注册人信息不会变
+
+- ## [EU. ORG 能转让吗？ _202607](https://www.nodeseek.com/post-816949-1)
+- 可以，所以有很多卖的
+- 可以，之前都有盗号的把域名转走
+
 - ## [cloudns最近新出的新域名不能CF了 - LINUX DO _202509](https://linux.do/t/topic/933095)
   - abrdns.com 和 cloud-ip.cc 都不行了，被撸怕了，真是遗憾
 
