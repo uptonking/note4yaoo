@@ -415,7 +415,14 @@ redis-cli shutdown
 
 - ## 
 
-- ## 
+- ## [ios多账号应用更新 - 小红书 _202610](https://www.xiaohongshu.com/explore/6ad0860e00000000130198ad?xsec_token=ABn14fYGkz77MBMC9S1wSiQiBD8zsfFZrQT9QmycQ6SgA=&xsec_source=pc_search&source=web_explore_feed)
+- 再也不用每次更新输密码了
+教程如下:
+1. 打开设置，搜索邮件进去
+2. 点击邮件账户
+3. 点击添加账户
+4. 选择蓝字“从列表中选取”
+5. 选择icloud登录你的外区ID就行
 
 - ## [大佬们在iOS上用的什么第三方Telegram客户端 _202502](https://www.nodeseek.com/post-260709-1)
 - 注重于去广告就 turrir

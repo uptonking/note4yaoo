@@ -357,7 +357,80 @@ npx -y @tencent-weixin/openclaw-weixin-cli install
 我买过来能够永久使用吗？我想买之前微软outlook的GitHub老号。
 GitHub账密会发给我， 那outlook邮箱的账号密码会发给我吗？
 
+## 1205
+
+- I want to create a new 7 VPS llm-hub-bay cluster as separate internal development or testing environment. 
+
+- 🤔 The original developer told me why he used wireguard instead of tailscale: A private mesh (10.77.0.0/24) solves cross-node postgres/redis security and eliminates all workerN-*-origin DNS records. 
+  - However, tailscaled runs in Go userspace using 70–130 MiB RAM per node (costly on 929 MiB euleader), depends on external control planes, and manipulates policy routing/fwmark in ways that can conflict with Hysteria2/Xray. 
+  - Kernel wireguard.ko (present on all 5 VPSes) uses ~1 MiB RAM, zero userspace CPU, routes only 10.77.0.0/24, and comes up at boot via wg-quick@wg0.
+- Where Tailscale Specifically Clashes With This Repo's Design
+  - Deterministic Firewall & Hysteria2 Port Hopping
+  - Woodpecker CI Docker-to-Mesh Routing: On euleader, Woodpecker spawns ephemeral deploy containers on Docker bridge 172.16.0.0/12 that SSH to workers over 10.77.0.1X. Doing the equivalent cleanly across tailscale0 from non-tailnet Docker bridge containers is noticeably messier.
+  - Guaranteed MTU / MSS Clamping
+  - This repo iptables -t nat -I PREROUTING 1 ... REDIRECT --to-ports 443 for Hysteria2 port hopping (L77–80) — inserted at position 1, exactly where Tailscale wants its divert rule
+  - Tailscale allocates 100.64.0.0/10 addresses from the control plane — you don't write them in git. To preserve this architecture you'd pin IPs via the admin API or ACL, or switch to MagicDNS names 
+- Only reconsider replacing wg0 in the future if: you add home-lab/NATed servers without public IPs, expand to a larger team needing per-user OIDC SSH audit logs, and upgrade euleader to >= 2 GiB RAM.
+
+- 🤔 If it grows to many nodes, roaming operators, or per-service authorization → Tailscale/Headscale wins. Tailscale's actual product is identity and NAT traversal for things with unstable addresses. Beyond ~20 nodes, hand-rendered full-mesh peer stanzas and IP-keyed firewall rules stop scaling.
+
+- 🤔 why does current repo use wireguard instead of tailscale as devops toolchain?
+  - WireGuard isn't really part of the "devops toolchain" here. The toolchain is Ansible + uv + SOPS/age + Docker Compose v2 + Woodpecker. WireGuard is the transport underlay — the private network the toolchain and the production services talk over. 
+  - The problem Tailscale solves doesn't exist here. Tailscale's headline value is NAT traversal, endpoint discovery, and key distribution for roaming/heterogeneous clients. Every node in cluster.yml has a static public IP and a fixed UDP/20000 listener
+  - The IPs must be declarative, and they're load-bearing. wg_ip is an input in git that compose files, Caddy upstreams, and UFW rules all consume. Tailscale allocates addresses from 100.64.0.0/10 via its control plane; you don't statically declare them. You'd end up leaning on MagicDNS names or hardcoding an allocation — and then rewriting every firewall rule that currently says -i wg0 / 10.77.0.x.
+- WireGuard here means you own: key rotation, the full-mesh O(N²) peer stanzas, and no identity layer (access control is IP-based, not ACL-based). That's fine at 5 static nodes and gets worse as N grows. Revisit if any of these become true:
+  - Dev laptops or phones need in — that's precisely NAT traversal + auth + per-device ACLs, i.e. Tailscale's job. Headscale would be the self-hosted-control-plane variant, keeping the no-SaaS property.
+  - A node moves behind NAT or loses its static IP.
+  - Node count grows past ~15–20, where hand-rendered full-mesh config and IP-based firewall rules stop scaling and identity-based policy starts paying off.
+
+- 🤔 wireguard vs tailscale
+- What Tailscale adds
+  - A coordination server that distributes keys and peer info, so you log in with SSO and devices just appear. 
+  - control panel
+  - NAT traversal, so devices behind home routers or CGNAT connect directly, with relay servers (DERP) as a fallback.
+  - Access control policies, MagicDNS names, subnet routers, exit nodes, SSH integration, and more.
+  - Roaming works smoothly as devices change networks.
+
+- On Linux, Tailscale uses wireguard-go — packets are copied kernel→userspace→kernel on every hop
+  - So the cost isn't merely tailscaled's RSS; it's two extra copies and a Go GC on the packet path of every inter-node byte — including every Caddy→worker upstream request and every Postgres query from euworker_1.
+  - Tailscale installs its own ip rule entries on fwmark 0x80000 and tables 52/5230/5250, plus ts-input/ts-forward chains and a nat PREROUTING divert rule. 
+
+- [Multiple homes VPN - Tailscale on each machine VS Router level WireGuard server and clients : r/WireGuard _202608](https://www.reddit.com/r/WireGuard/comments/1vow1ad/multiple_homes_vpn_tailscale_on_each_machine_vs/)
+- Site to site tunnels using WireGuard would be easier to maintain than placing VPN on individual devices. I built a WAN using WireGuard tunnels for my family. We all share stuff amongst each other. I built a full mesh using it.
+
+- If ISP CGNAT or lack of static IPs ever becomes an issue at either location, hosting a lightweight WireGuard instance on a cheap VPS acts as a neutral central hub for both routers (and road-warrior devices) to dial into.
+  - Bottom line: If Tailscale already establishes direct P2P connections, you aren't leaving hardware "idle"—you're avoiding routing bottlenecks. Even for non-Tailscale devices (like printers), you can just use a Tailscale Subnet Router instead of replacing hardware.
+  - The real reason to switch to native WireGuard is data control: With Tailscale, a third party operates the control plane and sees your network metadata. Self-hosting native WireGuard (or using Headscale) keeps 100% of your connection data, keys, and routing strictly under your own control.
+  - Btw: Huge WireGuard fan here—I actually built my own management software for it at islandr-gateway.net to solve this exact hub-and-spoke VPS pattern, so I completely get the urge for fully self-hosted WG
+
+- 
+- 
+- 
+- 
+- 
+
+- [eu永久免费域名 _闲鱼 _202612](https://www.goofish.com/item?spm=a21ybx.search.searchFeedList.1.6dd47b0cnYYqIn&id=1054169611196&categoryId=201451910)
+  - 官网nic.eu.org注册账号并登录激活一下，已有账号的请确保能正常登录
+  - 收到域名后请点击域名检查"Contacts"项是否只有你的用户名，如果有其他人的则点击后面的Remove删除即可
+  - 首页顶部"Two-Factor"可开启二次验证，请保护好账号
+
+- [Eu.org免费域名已经通过了,并转到CloudFlare解析前言 前段时间，看到大家都在推免费的域名Eu.org域名， - 掘金 _202303](https://juejin.cn/post/7216644653125435453)
+
+- 🤔 I have multiple domain names that can be managed in Cloudflare. Is it a good idea to put multiple domain names in one cloudflare account? Or is it a better to put one domain in one cloudflare account? What is the best practice to maintain multiple domain names with Cloudflare in the long term?
+  - For one person or a small team managing their own domains, one Cloudflare account is the better default. Split into separate accounts only when there's a real boundary, such as a different owner, billing party, or risk level.
+  - You get one login, one 2FA setup, and one place to look. Cloudflare's permission model lets you grant access to specific domains, and you can group similar domains so one permission set is reusable.
+  - Plans are per domain, so splitting accounts doesn't save money.
+  - A single Cloudflare user profile can be a member of multiple Cloudflare accounts and switch between them from one login, so splitting accounts does not require juggling separate logins.
+  - Cloudflare's Organizations feature, which manages multiple accounts from one place, is only for Enterprise customers and MSSP/distributor partners. Each extra account means another login, another billing page, and another recovery path.
+  - Eliminate circular login dependencies: Never register your Cloudflare account with an email address hosted on one of the domains inside that same account.
+  - Use zone-scoped API tokens instead of the Global API Key: Never reuse the legacy Global API Key across servers or scripts.
+
+- paypal Link a U.S. bank account
+  - This account needs a little help to link it. Contact us and we can help with that, or you can link a different account.
+
 ## 1204
+
+- in llm-hub-lite cluster, when i use some proxies, it sometimes shows ipv6 address,  that is not what i want. for llm-hub-red, please try to use ipv4 as mush as possible and try to avoid ipv6.
 
 - 🤔 i transferred 2 usdt from bybit to krak using plasma chain. but plasma chain requires 2.5 usdt at minimum. so my transfer failed. but this failed transaction does not refund my 2 usdt back to bybit.  exaplain to me what happens and how can i get back my 2 usdt.
   - Your 2 USDT did not bounce back to Bybit because the transfer succeeded on the Plasma blockchain—it only "failed" inside Krak's deposit system, which does not automatically refund or credit deposits below its 2.5 USDT minimum. 
@@ -375,22 +448,26 @@ GitHub账密会发给我， 那outlook邮箱的账号密码会发给我吗？
   - Receiving mail servers use it to check who is connecting to them. The PTR should map the IP back to your mail hostname, and that hostname's A record should point to the same IP. This forward-and-back match is often called forward-confirmed reverse DNS. Without it, many large providers reject or junk your mail.
   - Because Cloudflare only controls forward DNS for your domain, you configure your domain records in Cloudflare and set Reverse DNS (PTR) separately with your VPS provider.
 
-## 1203
+## 1203 🔧
 
+```sh
 ssh-keygen -t ed25519 -C "yaoodeveloper@outlook.com" -f ~/.ssh/id_ed25519_yaoodev
+
+sops inventory/group_vars/all/secrets.sops.yml
+```
 
 - 📌 llm-hub-red
 
 Git repo `../llm-hub-lite` currently works well with its 6 vps cluster. It supports to automactically deploy various docker services with woodpecker ci/cd when the repo is git pushed to github. it contains a lot of bash scripts.
 - I want to create a new 5 VPS cluster as separate internal development or testing environment. llm-hub-lite repo might not be used directly and many configurations might be changed. project `llm-hub-red` in current folder might be implemented with improved or better solutions for devops/ci/cd. services should still be automactically deployed on git push. 
 - Not all existing docker services from llm-hub-lite will be reimplemented and deployed at once in new cluster, i might just deploy a few services for testing at first, like aichorouter(new-api), cpapi(cliproxyapi), cpamp(CPA-Manager-Plus), aichor(paseo), status(beszel), gtea(gitea), verge(hysteria2), xray/vless/reality/vision, postgres, redis... unmentioned services like observer(openobserve)/opencloud/filer/restic/librechat... might be considered but should not be implemented for now.
-  - one thing for llm-hub-red that is different from llm-hub-lite is that all 5 nodes in llm-hub-red will deoploy both a hysteria2 service named euvergeX and vless/reality/vision service named euvergeX-hy2, so every node in llm-hub-red can be a proxy node, just like worker_2/worker_4 node in llm-hub-lite cluster. if all proxies works, please update /Users/yaoo/.config/clash.meta/verge2609.yaml just like the existing Verge2/Verge2-Hy2/Verge4/Verge4-Hy2. for llm-hub-red, it might be like euverge0(euleader)/euverge0-hy2/euverge1(euworker_1)/euverge1-hy2/euverge2(euworker_2)/euverge-hy2/... you might not use this design if you have better ideas. you might design a good architecutre for a cluster that supports these proxies. 
+  - one thing for llm-hub-red that is different from llm-hub-lite is that all 5 nodes in llm-hub-red will deoploy both a hysteria2 service named euvergeX-hy2 and vless/reality/vision service named euvergeX, so every node in llm-hub-red can be a proxy node, just like worker_2/worker_4 node in llm-hub-lite cluster. if all proxies works, please update /Users/yaoo/.config/clash.meta/verge2609.yaml just like the existing Verge2/Verge2-Hy2/Verge4/Verge4-Hy2. for llm-hub-red, it might be like euverge0(euleader)/euverge0-hy2/euverge1(euworker_1)/euverge1-hy2/euverge2(euworker_2)/euverge-hy2/... you might not use this design if you have better ideas. you might design a good architecutre for a cluster that supports these proxies. please try to use ipv4 as mush as possible and try to avoid ipv6.
 - euleader node, 1gb-ram: caddy, euverge0, euverge0-hy2, status(beszel), auther(authelia)
   - euworker_1 node, 2gb-ram: caddy, euverge1, euverge1-hy2, postgre db
   - euworker_2 node, 2gb-ram: caddy, euverge2, euverge2-hy2, redis, gtea(gitea)
   - euworker_3 node, 2gb-ram: caddy, euverge3, euverge3-hy2, aichorouter(new-api, use postgres from euworker_1, redis from euworker_2), cpapi(cliproxyapi), cpamp(CPA-Manager-Plus)
   - euworker_4 node, 4gb-ram: caddy, euverge4, euverge4-hy2, mail, more services will be deployed later
-- Most services/features in current repo might be implemented in llm-hub-red, but implementation/config/devops might differ. you might design improved or better solutions. Please still try to put as much insensitive code/config/data as possible in git repo. Most services should still use docker. Try your best to make all services restart well for vps restart or crash recovery.  Most services should set a ram cap/ceiling to minimize crash impact. Most services should be flexible and support to toggle enable/disable by config. Most requests should still go to leader node first, then proxying to worker nodes. But orphan services like vless/hysteria2/mail can still exist so that orphan services can be used directly without going to leader. On each vps, caddy might be used as the default entry(prefer caddy to nginx). Healthcheck for most services is a goog practice. backup system might be ignored for now. current single point of failure for leader node is allowed for now.
+- Most services/features in current repo might be implemented in llm-hub-red, but implementation/config/devops might differ. you might design improved or better solutions. Please still try to put as much insensitive code/config/data as possible in git repo(real vps ip should not be published to github). Most services should still use docker. Try your best to make all services restart well for vps restart or crash recovery.  Most services should set a ram cap/ceiling to minimize crash impact. Most services should be flexible and support to toggle enable/disable by config. Most requests should still go to leader node first, then proxying to worker nodes. But orphan services like vless/hysteria2/mail can still exist so that orphan services can be used directly without going to leader. On each vps, caddy might be used as the default entry(prefer caddy to nginx). Healthcheck for most services is a goog practice. backup system might be ignored for now. current single point of failure for leader node is allowed for now.
 - please design a flexible/extensible solution to make it easy to change domains/vps/services. llm-hub-lite repo uses `aichorage.de` as root domain in cloudflare. This new llm-hub-red repo will use `aichorage.dpdns.org` as root domain. please make it configurable/flexible/extensible to change domain and add/replace vps in the future. make your solution modular, extensible, configurable for new vps and new services.
 - Please analyze existing architecture/services/config/code, then make a comprehensive plan to create a new llm-hub-red vps cluster/solution as separate dev/testing/internal environment. 
 
@@ -426,7 +503,7 @@ Git repo `../llm-hub-lite` currently works well with its 6 vps cluster. It suppo
 - If a provider gives you LXC/OpenVZ, Docker may fail on overlayfs or iptables. Test early. If overlay2 fails, vfs works but wastes disk and is slow; native binaries (Caddy, Xray, Hysteria are static Go binaries) are a better fallback. Do not build the plan on a container-hostile node.
 
 - introduce naranja vps and its company
-  - self-managed KVM VPS brand hosted in the Netherlands and operated by the Spanish IT and hosting company Naranjatec (NextGenWebs, S.L.).
+  - self-managed KVM VPS brand hosted in the Netherlands and operated by the Spanish IT and hosting company Naranjatec (NextGenWebs, S. L.).
   - Operating Since 2003
   - Network (ASN) AS41608 (RIPE LIR member, registered 2017)
 
@@ -492,8 +569,8 @@ i am looking for more budget vps.
 
 ## 1201
 
-- in safari browser,  the chat is at https://www.nodeseek.com/notification#/message?mode=talk&to=72421, i can see the time is `12/1/2026, 6:34:15 AM`, which is not the time on this mac. how to make safari show the right time?
-  - GeoSpoof v2.0.12 is installed and active as a Safari web extension, It hooks Date.prototype.getTimezoneOffset() and Temporal.Now.timeZoneId(), which is why every native-looking call still lies. 
+- in safari browser, the chat is at https://www.nodeseek.com/notification#/message?mode=talk&to=72421, i can see the time is `12/1/2026, 6:34:15 AM`, which is not the time on this mac. how to make safari show the right time?
+  - GeoSpoof v2.0.12 is installed and active as a Safari web extension, It hooks Date.prototype.getTimezoneOffset() and Temporal. Now.timeZoneId(), which is why every native-looking call still lies. 
   - Chrome only has Location Guard, which spoofs geolocation but not timezone — hence Chrome shows the correct time.
   - NodeSeek formats those chat timestamps client-side from the message epoch (same message renders differently in two browsers, which proves it), so it faithfully prints whatever timezone the browser claims. Nothing is wrong with your account B or the forum.
   - Because region_scopeMode = "all", this affects every website in Safari, not just NodeSeek — any forum, dashboard, or log viewer will be 16 hours off. That's a useful sanity check: if other sites also look wrong in Safari, it confirms GeoSpoof rather than the site.
@@ -583,7 +660,7 @@ TG 打开对话	https://web.telegram.org/k/#7461859953
 - mail.cock.li is a fully client-side webmail client that talks to the IMAP server directly over WebSockets, with no server-side middleman. For safety, it converts HTML emails to plain text only. The whole client is a single 44 KB HTML file.
   - Cock-mail is alpha. Version 0.0.1 launched on 20 January 2026 as a bare-bones release.
   - The project page confirms there is still no SMTP or filter support. That means you can read mail but can't send from it. To send, you still need a desktop or mobile client over IMAP/SMTP. 
-  - In June 2025 the service dropped Roundcube. Shortly after, a hacker offered stolen Roundcube database tables for sale, covering about 1,023,800 users who had used webmail since 2016, plus about 93,000 contact entries. The admins say passwords, email contents and IP addresses weren't in the leak.
+  - In June 2025 the service dropped Roundcube. Shortly after, a hacker offered stolen Roundcube database tables for sale, covering about 1, 023, 800 users who had used webmail since 2016, plus about 93, 000 contact entries. The admins say passwords, email contents and IP addresses weren't in the leak.
 
 ## 1126
 
@@ -749,7 +826,7 @@ mineru is just the first parsing engine for my PDF platform, more engines might 
 
 - ☑️ Remaining: footnote editing (feature), textbox editing (product absence), cross-cell browser painting (presentation-level).
   - Footnote story and text box editing do not exist. Both paint; neither has a caret surface. The gate prints that as a product limitation, and the document API itself says live textbox editing is unavailable. Adding fixtures would not create an editor.
-  - A browser selection crossing table cells paints whole cells. Glyph-exact cross-cell painting is proven at projection level (3,754 crossings); the overlay's presentation draws one box per cell. Copy takes the text range while the highlight covers cells.
+  - A browser selection crossing table cells paints whole cells. Glyph-exact cross-cell painting is proven at projection level (3, 754 crossings); the overlay's presentation draws one box per cell. Copy takes the text range while the highlight covers cells.
 
 - Comment anchors on synthetic note/side-story paths fail closed, because readNodePositionAtPath resolves document paths only.
 
