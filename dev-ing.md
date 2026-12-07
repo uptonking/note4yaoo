@@ -353,14 +353,13 @@ npx -y @tencent-weixin/openclaw-weixin-cli install
   - 1207-1215: estk max+ 
   - 1225: 海创账号解绑tg
 
-你好，你这里的github用户号是什么邮箱啊？ outlook吗？ 
-我买过来能够永久使用吗？我想买之前微软outlook的GitHub老号。
-GitHub账密会发给我， 那outlook邮箱的账号密码会发给我吗？
+- card
+  - azure: outlook client id
 
 ## 1207
 
-- 
-- 
+- 📮 Stalwart
+  - apple mail mac app 添加邮箱时要开全局代理
 
 - i have shared a file, in the share dialog, "copy to clipboard" vs "copy download link to clipboard"
   - Copy to clipboard: Opens the web viewer/share page so visitors can view/preview the file in-browser, download it, or click Share QR Code and Info in the sidebar.

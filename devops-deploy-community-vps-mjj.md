@@ -2300,7 +2300,13 @@ v6论坛搜索一下，手把手下asn v4 ipxo可以租 或者去看有些出租
 
 - ## 
 
-- ## 
+- ## [[NQ]Servitro 德国 1C4G 16U/年 _202611](https://www.nodeseek.com/post-1087607-1)
+  - AMD EPYC 7443 24-Core Processor 
+- 这款控制台标的是7763, 实测是7443，不知道是标错了，还是给错u了
+
+- 我感觉比20刀的性价比还低；1核4g，硬盘也就25，流量1t，这次黑五感觉这家性价比不高了对比那个13.99刀的石头盘似乎能工单换
+
+- 同款 [[NQ] 16刀 LET闪购 Servitro - Frankfurt - AMD EPYC _202611](https://www.nodeseek.com/post-1087946-1)
 
 - ## [不想买dartnode还有什么美国小钢炮推荐一下 _202611](https://www.nodeseek.com/post-1094638-1)
 - readydedis/firevps/Prepaid-Host/ph24/Naranja 都是我这周买的
@@ -4392,7 +4398,22 @@ SG3区-SG7区全部清退
 
 - ## 
 
-- ## 
+- ## 👀 [NameCrane不让用了，感觉对客户真不友好，有啥其他的替代 _202511](https://www.nodeseek.com/post-497091-1)
+  - 昨天心血来潮，看着坛友发的测评想买NameCrane，有个BuyVm账号，默认在NameCrane能登上，然后下了两次说欺诈不让下单，说信息问题，信息都是真的，下单页面有个使用新信息换了个邮箱和使用了当前IP地址的地址（看了攻略，之前用的是信用卡账单地址），然后用了，能下单，结果第二天号被封了 
+  - BuyVM用的挺稳定的想着NameCrane也可以打算长期用了，下单的都是3年付的虚拟主机
+  - 用国内visa卡付的，不是pp
+
+- 有tg群的，有tg客服可以问问
+
+- 用alipay支付就可以跳过欺诈，
+用PayPal支付会审查IP地址和填的信息地址是否一个位置
+
+- 这家要有个经验，用支付宝付款而不是pp, pp支付就是要风控
+- 其实可以挂个梯子，换个地址，换个节点，换个浏览器，换个邮箱重新注册应该就行，付款用支付宝
+
+- 真想作祟的反手指纹浏览器虚拟卡切IP了，耐着性子发半天ticket不容易
+
+- icloud+ 0.99，6个域名，支持catch-all，直接转发到icloud邮箱，自用爽，50G网盘。
 
 - ## [求大佬们推荐个抗投诉的机子 _202609](https://www.nodeseek.com/post-953983-1)
 - 好好奇服务器抗dmca，但是域名注册商不会收到abuse吗

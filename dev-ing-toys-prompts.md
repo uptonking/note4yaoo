@@ -1677,7 +1677,8 @@ in a multi-nodes high-availability architecture
   - you might use the provided docker config or custom docker config with optional CURSOR_API_KEY configured by user manually.
 
 - please design a solution to deploy a outlookEmail service called `pigeon` to any follower node user specified. deploy it to worker_2 node by default, just like aichorouter/cpapi. `pigeon.aichorage.de` has been configured at cloudflare.
-  - source code for pigeon(outlookEmail) has been cloned at folder `~/Documents/repos/ai-ml-llm/all-router-2api/outlookEmail` for reference if you want.  you might use the provided docker config or custom docker config.
+  - pigeon should work well with https://mail.szlottery.eu.org so that it can receive and send emails as mail.szlottery.eu.org. you might use support@szlottery.eu.org for testing, you might also use 837276086@qq.com for testing.
+  - source code for pigeon(outlookEmail) has been cloned at folder `~/Documents/repos/devops/all-saas/outlookEmail` for reference if you want.  you might use the provided docker config or custom docker config.
 
 - observer has been migrated to foundation
   - please design a solution to deploy a openobserve service called `observer` to any follower node user specified.  also deploy it to worker_1 node, just like aichorouter/cpapi. `observer.aichorage.de` has been configured at cloudflare.
