@@ -126,7 +126,31 @@ At a high level, it supports:
   - node 将 ts 转换为 js 的核心模块是 https://github.com/swc-project/swc，为了避免引入 rust，它是被编译为 wasm 嵌入到 node 里的。
 
 - 最新的 Prisma 版本就是这样优化的，从 js + rust 升级成了 ts + wasm
+# discuss-queue-on-db
+- ## 
+
+- ## 
+
+- ## 
+
+- ## 
+
+- ## 
+
+- ## 
+
+- ## 
+
+- ## [pg 做「消息队列」越来越火的情况下，我提醒一件事情：可以将它用作 Workflow 的队列、或是某些不频繁的状态持久化的队列，但是一定不能用来当作广义的消息队列](https://x.com/singee/status/2129530292499321309)
+  - 消息队列的一个很大的作用是「削峰填谷」，而如果一切都打到 db 那就完全失去了这个作用（另外就是 pg 的连接数是很昂贵的，也并不适合高并发的时候使用）
+
 # discuss
+- ## 
+
+- ## 
+
+- ## 
+
 - ## 
 
 - ## 

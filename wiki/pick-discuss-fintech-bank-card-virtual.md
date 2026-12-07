@@ -1138,6 +1138,7 @@ wise 是唯一一家合法拥有多国实际银行账户的，美，欧，英，
   - 币安/欧易 加密货币链上 --> krak / Neverless 欧洲SEPA欧元 --> iFAST FPS英镑 --> Wise 英镑账户
   - ifast > wise
   - wise > ifast
+  - 作者示例用的欧元
 
 - [玩转 Kraken 海妖交易所：USDT 安全出金教程｜注册 KYC + 出金到 iFAST、Wise 全流程实操、Kraken 海妖常见玩法 - YouTube _202611](https://www.youtube.com/watch?v=BKrjDBGVy3k)
 

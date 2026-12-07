@@ -59,9 +59,10 @@ sudo apt update -y
 # sudo apt update -y && sudo apt upgrade -y
 apt update -y && apt upgrade -y
 apt update && apt upgrade -y && apt dist-upgrade -y && apt full-upgrade -y 
-sudo apt install -y curl vim git ufw fail2ban telnet btop htop  
+apt install -y curl vim git ufw fail2ban telnet 
+btop htop  
 
-sudo apt autoremove -y
+apt autoremove -y
 
 # for alpine linux
 apk update
@@ -84,7 +85,7 @@ ssh-keygen -t ed25519 -C "your_email@example.com"
 ssh-copy-id your_username@server_ip
 
 # 先把新增用户设置完，再禁用root登陆
-sudo vi /etc/ssh/sshd_config
+vi /etc/ssh/sshd_config
 PermitRootLogin prohibit-password
 # PermitRootLogin no
 # 直接禁掉 root 登录 PermitRootLogin no 我也不常用，更习惯和其他 sudoer 一样配密钥然后禁止密码登录仅允许密钥登录。我是一般能操做线下集群的机子才会这么配，不然出个故障没 root 用不了了，比如存储满了远程 ssh session 都建立不了。
@@ -92,30 +93,30 @@ PermitRootLogin prohibit-password
 # u 26.04
 # sudo systemctl restart sshd
 # u 24.04, debian
-sudo systemctl restart ssh
+systemctl restart ssh
 
 # UFW (Uncomplicated Firewall) 
 # 设置默认规则: 先禁止所有传入连接，允许所有传出连接。这是一个安全的基准。
-sudo ufw default deny incoming
-sudo ufw default allow outgoing
+ufw default deny incoming
+ufw default allow outgoing
 
 # open 80, 443
-sudo ufw allow http
-sudo ufw allow https
+ufw allow http
+ufw allow https
 
 # 先 allow 22 再 enable ufw，不然启用瞬间 SSH 就断了
-sudo ufw allow ssh
+ufw allow ssh
 # sudo ufw delete allow ssh
 # sudo ufw delete allow 22/tcp
 # 如果你改了 SSH 端口 (例如 2233)
 # sudo ufw allow 2233/tcp
 
-sudo ufw enable
-sudo ufw status verbose
+ufw enable
+ufw status verbose
 
 # 安装 Fail2ban 防御工具
-sudo cp /etc/fail2ban/jail.conf /etc/fail2ban/jail.local
-sudo 
+cp /etc/fail2ban/jail.conf /etc/fail2ban/jail.local
+vi /etc/fail2ban/jail.local
 # /[sshd
 
 [DEFAULT]
@@ -145,16 +146,16 @@ banaction = iptables-multiport
 action = %(action_)s[port="%(port)s", protocol="%(protocol)s", logpath="%(logpath)s", chain="%(chain)s"]
 logpath = /var/log/auth.log # SSH 登陆日志位置
 
-sudo systemctl restart fail2ban
-sudo systemctl enable fail2ban 
+systemctl restart fail2ban
 systemctl status fail2ban 
+systemctl enable fail2ban 
 
-sudo fail2ban-client status
-sudo fail2ban-client status sshd
+fail2ban-client status
+fail2ban-client status sshd
 
 # 设置系统时间
 # sudo timedatectl set-timezone Asia/Shanghai
-sudo timedatectl set-timezone Etc/UTC
+timedatectl set-timezone Etc/UTC
 timedatectl
 
 # disable kdump-tools/linux-crashdump to remove ubuntu-preserved ram
@@ -171,9 +172,9 @@ reboot
 ```sh
 # docker
 curl -fsSL https://get.docker.com -o get-docker.sh
-sudo sh get-docker.sh
-sudo usermod -aG docker $USER
+sh get-docker.sh
 
+usermod -aG docker $USER
 docker --version
 docker compose version
 ```

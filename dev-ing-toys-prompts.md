@@ -1387,6 +1387,21 @@ DO NOT edit code in plan mode, you should only edit code after showing me the pl
   - db: pg, pgvector, mongo, redis, search, minio/rustfs
   - ocr, parsing, embedding
 
+- ram intensive
+  - nodejs, python, java
+  - caching
+  - search
+  - analytics: logging
+- cpu intensive
+  - concurrency: proxies, gateway
+  - db, serch
+  - analytics: logging
+  - parsing, ocr
+  - media transcoding: video, audio, image
+  - auth: hashing
+  - ci/cd, git ops
+  - gaming
+
 - i have deployed this repo to my 6 vps, leader node deploys beszel-controller/beszel-worker/woodpecker-controller/observer, worker_1 node deploys auther/club/librechat/aichorouter/cpapi/cpamp/cursorapi/aichor1/relaichor1/onoffice, worker_2 node deploys filer/openclouds/paperlex/librechat/wapdf/searx/aichor/relaichor/verge2, worker_3 deploys flowy/verge3, worker_4 deploys wabase/outline/verge4, worker_5 deploys ladocs/verge5.
   - Most requests should go to leader node first, then proxying to follower/worker nodes.
   - all services are running well as a cluster.
@@ -1817,6 +1832,18 @@ in a multi-nodes high-availability architecture
   - euworker_2: ssh root@185.45.194.24
   - euworker_3: ssh root@195.170.172.228
   - euworker_4: ssh root@62.105.222.178
+# llm-hub-bay 🚧
+- you might design a multi-phase implementation to deploy the code if it helps.
+
+- you might use ssh to login leader/worker nodes and do whatever you want.
+  - bayleader: ssh root@198.46.182.199
+  - bayworker_1: ssh root@198.46.138.157
+  - bayworker_2: ssh root@185.255.113.38
+  - bayworker_3: ssh root@170.205.52.32
+  - bayworker_4: ssh root@198.13.40.240
+  - bayworker_5: ssh root@192.3.245.90
+  - bayworker_6: ssh root@158.51.124.163
+  - bayworker_7: ssh root@
 # surge/raw-ip-vps
 - this repo should be a reproducible apps/consumer-services stack using docker. 
 - for daily deployment, after code changes are pushed to github, changes will be git pulled to vps, then user can run restart scripts to restart services.
@@ -1854,8 +1881,14 @@ in a multi-nodes high-availability architecture
 - 
 - 
 
-- this repo is still beta software.
-- legacy/unused code might be refactored or removed. compatibility layer is not required. just using the latest code/logic is ok.
+- this repo is still beta software. legacy/unused code might be refactored or removed. compatibility layer is not required. just using the latest code/logic is ok.
+
+- you might use ssh to login vps nodes and do whatever you want.
+  - surge: ssh root@154.23.172.251
+  - surging: ssh root@surging
+  - surging1: ssh root@surging1
+  - stash1: ssh root@stash1
+  - stash2: ssh root@stash2
 
 ## forwarding/chaining
 

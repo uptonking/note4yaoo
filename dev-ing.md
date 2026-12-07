@@ -357,6 +357,35 @@ npx -y @tencent-weixin/openclaw-weixin-cli install
 我买过来能够永久使用吗？我想买之前微软outlook的GitHub老号。
 GitHub账密会发给我， 那outlook邮箱的账号密码会发给我吗？
 
+## 1207
+
+- 
+- 
+
+- i have shared a file, in the share dialog, "copy to clipboard" vs "copy download link to clipboard"
+  - Copy to clipboard: Opens the web viewer/share page so visitors can view/preview the file in-browser, download it, or click Share QR Code and Info in the sidebar.
+  - Copy download link to clipboard: Triggers a direct file download (or archive download for a folder) instead of opening the viewer/QR page; Disabled for upload-only shares.
+
+## 1206
+
+- 🤔 Geographic Route of bayverge4 & Local Clash Rules: bayworker_4 (vpsnerds-jp-1g) routes CN → US → JP → US → CN (~390–440ms physical RTT vs ~165–205ms on LA nodes bayverge0..3,5,6). Also, *.aichorage.dpdns.org lacked a DOMAIN-SUFFIX rule before GEOIP,CN, causing a 5.3s 1.1.1.1/8.8.8.8 UDP DNS timeout when opening cluster web apps on this Mac. since bayverge4/bayverge-hy2 is orphan services that can be used without visiting the US leader node. is there any way to make it faster like CN -> JP -> CN ?
+  - bayverge4 and bayverge4-hy2 already connect directly (Mac <-> bayworker_4) without touching bayleader. The ~390–440 ms RTT comes from Internet BGP detouring between your ISP (China Unicom Guangdong AS4837) and vpsnerds-jp-1g's upstream (Constant/Choopa Tokyo AS20473)
+  - Forward (Mac -> vps-jp): 120.80.205.173 (Unicom GZ) → 219.158.8.2 (45 ms) → 62.115.212.18 / 62.115.114.88 (Arelion AS1299, Europe/US) → Tokyo.
+  - Reverse (vps-jp -> Mac): 209.222.31.65 (AS20473 Tokyo) → 4.68.75.129 / 4.26.1.134 (Lumen AS3356, US West) → 219.158.3.213 (Unicom US-West) → Unicom GZ (378 ms).
+  - Because BGP hop selection is controlled by the upstream carriers (AS4837 and AS20473), no kernel/proxy config on bayworker_4 alone can force direct IPv4 (198.13.40.240) onto a CN -> JP -> CN submarine cable.
+  - Direct CN -> JP -> CN IPv4 requires a Tokyo VPS whose BGP blend includes Unicom AS10099/AS9929, SoftBank (BBIX), IIJ, CMI (AS58453), or CN2 GIA (unlike Vultr/Choopa AS20473).
+  - Option 1: Native IPv6 Direct. your Mac's en0 has IPv4 only (fe80:: link-local IPv6). If you enable native IPv6 (Bridge or DHCPv6-PD) on your Unicom modem/router so your Mac gets a 2408:... global IPv6, we can add an AAAA record (bayverge4-v6) so Clash connects to bayworker_4 over ~60–90 ms IPv6 while bayworker_4 still exits to targets over IPv4.
+  - Option 2: Relay via an Asia / CN-Optimized Node. 
+  - Option 3: Cloudflare CDN Tunnel. bayworker_4 is < 2 ms from Cloudflare's Tokyo (NRT) PoP. 
+  - Option 4: 
+
+- 🤔 for the llm-hub-bay 7 vps cluster, most service seems to bootstrap well. for proxies, bayverge0-bayverge6/bayverge0hy2-bayverge6hy2  seems to work, but latency for some proxies seems bigger then other US proxies. bayverge4-bayverge6(vless/hy2)  are prone to fail and seems much slower when i use clashx meta benchmark testing on this mac. finally update ~/.config/clash.meta/verge2609.yaml by moving bayvergeX ahead of euvergeX to make it easy to switch to them because bayvergeX is mostly faster than euvergeX.
+please do some testing with the services, review the plan and current code implementation, then continue to improve architectre, devops-toolchain and performance.
+llm-hub-bay is still beta software, legacy/unused code might be refactored or removed. compatibility layer is not required. using only the latest code is ok.
+please continue to improve.
+
+- On surging, the LXC kernel has NO_IPTABLES_NAT, so relays must run in userspace (xray dokodemo-door) rather than relying on iptables DNAT—which our native Xray relay engine supports out of the box for both TCP and UDP.
+
 ## 1205
 
 - I want to create a new 7 VPS llm-hub-bay cluster as separate internal development or testing environment. 
