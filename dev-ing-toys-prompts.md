@@ -1200,6 +1200,8 @@ what should be done to macth the upstream? explain to me. if it it complicated, 
 
 - research and make a full plan, then implement ilove-pdf to match major features of ilove-bentopdf, or even better than ilove-bentopdf, without licensing issues.
 # code-review 👀
+- review your implementation, analyze related code/config/deployoments, do some testings to recheck , continue to improve, make it correct, robust
+
 - review git changes, make fixes/improvements where needed, then make it ready to push to github.
 
 for project hardoc, 
@@ -1576,6 +1578,7 @@ in a multi-nodes high-availability architecture
 - please design a solution to deploy a stalwart service called `mailer` to any follower node user specified. deploy it to worker_3 node by default, just like aichorouter/aichor/flowy. in cloudflare, mail related dns records have been configured .
   - use the docker image  
   - source code for mailer(stalwart) has been cloned at folder `~/Documents/repos/devops/msg-forum-email/stalwart` for reference if you want.
+  - source code for stalwart cli has been cloned at folder `~/Documents/repos/devops/msg-forum-email/stalwart-cli` for reference if you want.
   - optimize mailer to take minimal system resources by default for a single node, for example, use RocksDB, disable External Antivirus (ClamAV), Lower Max Concurrent Connections to 300.
 - ipv4 is enough, ipv6 is not required.
 

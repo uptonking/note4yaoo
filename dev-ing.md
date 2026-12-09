@@ -352,14 +352,77 @@ npx -y @tencent-weixin/openclaw-weixin-cli install
   - 1206: boc 2233  
   - 1207-1215: estk max+ 
   - 1225: 海创账号解绑tg
+  - 双向 tg bot
+  - 注册微信号
+  - 
 
 - card
   - azure: outlook client id
+  - [Roogoo虚拟卡：仅需身份证，零开卡费，跨境支付新选择 _202603](https://www.nodeseek.com/post-641888-1)
+    - 首张卡片完全免收开卡费，但需要预存至少10USDT（约10美元）用于激活卡片, 激活后可直接用于消费
+
+## 1208
+
+- 💡 Best Practices for Managing 200 Users in Stalwart
+  - Keep a single source of truth (CSV/JSON + idempotent script): Generate or maintain a local roster (e.g., users.csv with name,domain,password,role,group,quota) outside Git or encrypted with SOPS, and drive both Stalwart and Pigeon from that same roster.
+  - Manage capabilities via Roles, GroupAccounts, and Domains—not per-user edits: Put internal test users on a separate subdomain (e.g., @test.szlottery.eu.org) or assign a custom Role (Testing vs Sales) and StorageQuota (maxDiskQuota, maxEmails) in bulk rather than editing 200 accounts individually later.
+  - Be careful never to delete/recreate Accounts unnecessarily: deleting an Account in Stalwart destroys all stored mail under it. Make scripts query existing accounts first and only create missing ones or update existing ones.
+
+- How to Create 200 Users in Stalwart (Manually vs. Programmatically)
+  - replaced legacy /api/... REST endpoints with JMAP (/jmap/) and stalwart-cli.
+  - SCIM /scim is Enterprise-only
+  - Option A (Recommended): Programmatic batch via JMAP x:Account/set
+  - Option B: stalwart-cli
+
+- How to Add All 200 Users to Pigeon
+  - In Pigeon, accounts are stored in /app/data/outlook_accounts.db (compose.yml.j2) and imported in bulk via add_accounts_bulk, which writes in a single SQLite transaction and skips duplicate emails automatically.
+  - Create separate Pigeon Groups & Tags first (Note: Pigeon Groups are UI folders in SQLite, unrelated to Stalwart GroupAccounts)
+
+- Stalwart - "User account" vs "Group account"
+  - Choose User account for an individual human user, an admin account, or an app/bot that needs its own username + password / app password / API key to connect via IMAP/SMTP/JMAP/Webmail.
+  - Choose Group account for a shared team inbox (like support@szlottery.eu.org if multiple people share it) where team members log in with their own User accounts and access/reply from the shared mailbox without sharing a password.
+- Want multiple team members to share one mailbox + reply as news@ using their own logins (in a client that supports shared IMAP folders or JMAP)?
+  - Use GroupAccount (news@szlottery.eu.org) + UserAccount members (user1@, user2@).
+- Want emails to news@ to land directly in each member's personal Inbox (no shared mailbox)?
+  - Use a Mailing List instead.
+- make user1@szlottery.eu.org a member of news@szlottery.eu.org (memberGroupIds).
+- Can you log in directly as news@szlottery.eu.org?
+  - NO
+- user1@szlottery.eu.org always logs in with user1's own username and password, and Stalwart automatically exposes news@szlottery.eu.org to user1 because of group membership.
+  - Emails sent to news@szlottery.eu.org are delivered into news@szlottery.eu.org's own shared mailbox. they are not copied into user1@szlottery.eu.org's personal Inbox
+  - When user1@szlottery.eu.org logs into `IMAP`, LIST shows news's folders under Shared Folders
+  - Because access_token.is_member(news_id) is true, MailboxRights::Member gives user1 full rights on news's folders (read, mark read/unread, move, delete, create subfolders).
+  - Note on POP3: `POP3` cannot see Group mailboxes.
+  - user1@szlottery.eu.org can send as news@szlottery.eu.org out of the box
+
+- Important Caveats to Check with Your Mail Client (e.g., Pigeon / Thunderbird / Webmail)
+  - Does the client support IMAP Shared Namespaces (Shared Folders/...)? Full desktop/webmail clients (Thunderbird, Roundcube, SnappyMail, Apple Mail, etc.) or JMAP clients automatically show Shared Folders/news@szlottery.eu.org/Inbox.
+
+- 📌 In Stalwart, a Mailing List (MailingList) is a pure recipient-expansion / distribution list—it has no mailbox, no login, and no permissions of its own. When mail arrives for a mailing list, Stalwart replaces the list address with all of its target addresses at the SMTP/queue level.
+  - It has no credentials, roles, permissions, quotas, or storage/mailbox.
+  - Its primary address (name@domain) and aliases are indexed in the same global Property::Email table as accounts, so an address like news@szlottery.eu.org can belong to either a MailingList or an Account (UserAccount / GroupAccount), never both.
+- create a mailing list: Name + Domain (e.g., all-staff@szlottery.eu.org or notify@szlottery.eu.org)
+  - Any sender (internal or external) emails all-staff@szlottery.eu.org. Stalwart expands it and delivers an independent copy to every recipient's own inbox (or queues outbound SMTP for external recipients).
+  - 💡 Mailing List: Email forwarder / distribution list (1-to-many fan-out), no mailbox, Independent per user, supports external emails, Works in any client (including POP3 or basic INBOX-only clients)
+  - Group Account has its own mailbox
+- When an email is addressed to a MailingList (or its enabled aliases / sub-addresses), During SMTP RCPT TO and spooling, Stalwart removes the list address and adds each member address as a recipient (ignoring duplicates across the message).
+  - If a MailingList has no valid recipients (expanded.is_empty()), SMTP rejects it with 550 5.1.1 Mailbox does not exist.
+- Unlike GroupAccount, UserAccount has no link to MailingList
+  - users cannot send emails with From: set to a MailingList address.
+  - note: Stalwart’s MailingList is a distribution/forwarding list, not a discussion-list manager like Mailman (there are no subscriber-only posting rules, moderation queues, or list archives built into MailingList).
+
+- 🤔 outlook: Please contact your Internet service provider since part of their network is on our block list (S3140).
+  - Because budget VPS providers (like ColoCrossing, RackNerd, OVH) frequently recycle IP addresses that may have had poor sending history under previous owners, Microsoft blocks entire /24 subnets by default until the new legitimate owner requests a delisting.
+  - Submit Microsoft's Delisting Request
+  - https://sender.office.com
+  - Enter your email (jinyaoo86@outlook.com) and the sending IP
+  - 似乎outlook要在这个网址提交 https://support.microsoft.com/en-us/getsupport?oaspworkflow=start_1.0.0.0&wfname=capsub&productkey=edfsmsbl3&locale=en-us&ccsid=635900597399910848
+
+- 
+- 
+- 
 
 ## 1207
-
-- 📮 Stalwart
-  - apple mail mac app 添加邮箱时要开全局代理
 
 - i have shared a file, in the share dialog, "copy to clipboard" vs "copy download link to clipboard"
   - Copy to clipboard: Opens the web viewer/share page so visitors can view/preview the file in-browser, download it, or click Share QR Code and Info in the sidebar.

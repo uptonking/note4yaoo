@@ -336,6 +336,23 @@ Google Voice—65
 TG号—45
 
 - https://www.mtcgame.com/zh 分享一个自用的土耳其礼品卡购买网站
+
+- ## [esim号哪家的权重高？ _202606](https://www.nodeseek.com/post-782499-1)
+第一梯队：实体四大/三大运营商（MNO）—— 权重最高
+美国： T-Mobile, AT&T, Verizon。
+英国： EE, Vodafone, O2, Three。
+
+第二梯队：虚拟运营商（MVNO）—— 权重中等
+美国： Mint Mobile, Visible, Ultra Mobile, Ultra Mobile PayGo 等。
+英国： Giffgaff, Lycamobile, Voxi 等。
+
+第三梯队：网络电话/虚拟号（VoIP）—— 权重最低（甚至被拉黑）
+典型代表： Google Voice (GV), TextNow 等。
+
+是否为预付费（Prepaid）还是后付费（Postpaid）
+后付费（合约卡/月租卡）： 绑定了海外用户的真实社会信用、住址、银行卡，权重最高。
+预付费（Paygo/储值卡）： 匿名性强，很多支持 eSIM 的旅游卡、临时卡都属于此类。虽然也是实体号（Non-VoIP），但由于容易“抛弃”，在某些极度严格的金融风控前，权重略逊于后付费卡。
+
 # discuss-sms-usecases
 - ## 
 
@@ -763,9 +780,6 @@ xcrun devicectl device simulate location coordinate \
 打开 Wi-Fi，但不要打开数据流量，等定位稳定后再打开数据流量。
 重复以上步骤多次定位仍无法生效：在某些情况下，受到其他定位来源缓存的影响，地图可能会显示一个大致范围圈，并提示 "无法确定你的位置"。此时请 关闭Wi-Fi、数据流量和定位服务 并 重启设备 ，重启并连接蓝牙设置坐标后再从步骤 2 开始。
 
-- 
-- 
-
 - ## [Pixel 9a有成功开启WiFi Calling的吗？ - 日常 奶昔论坛 _202605](https://forum.naixi.net/thread-11606-1-1.html)
 手机是Google Pixel 9a，sim卡是giffgaff的实体卡，开启WiFi Calling一直失败。
 测试过了使用全局英国代理，然后打开飞行模式或者选择信号差的被禁用的网络，可是WiFi Calling一起没成功。
@@ -792,11 +806,11 @@ xcrun devicectl device simulate location coordinate \
 Pixel 最新系统会检测定位，只要检测定位不到就可以拉起。
 
 步骤：（先开启飞行模式、关定位）
-01.              设置里面找到应用，查看全部应用。
-02.              右上角开启显示系统应用。
-03.              搜索ImsService，点进这个软件。
-04.              清楚ImsService的软件数据
-05.              关闭ImsService的定位权限。
+01.                设置里面找到应用，查看全部应用。
+02.                右上角开启显示系统应用。
+03.                搜索ImsService，点进这个软件。
+04.                清楚ImsService的软件数据
+05.                关闭ImsService的定位权限。
 
 重启系统，Enjoy~
 

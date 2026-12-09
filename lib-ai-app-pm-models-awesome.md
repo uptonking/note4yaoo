@@ -3468,6 +3468,10 @@ modified: 2026-06-20T15:49:57.019Z
   - [使用邮箱管理工具踩过的坑 - LINUX DO _202608](https://linux.do/t/topic/2728175)
     - 最后，我下载了 Outlook 安卓应用，添加微软邮箱，OK；添加谷歌邮箱，OK；QQ 邮箱，LinuxDo 邮箱，都能成功通过，界面看起来也比较清爽。（我尝试的多个平台中，唯一无法添加的只有沃邮箱，应该是不支持 imap 协议）
 
+- 哈哈outlook/hotmail 闲鱼店铺
+  - 兑换地址：https://opcuu.com/redeem
+  - [⁣​⁢兑换教程以及常见问题 - 飞书云文档 ](https://my.feishu.cn/wiki/Uirkw4osOip45TkwDQLcqUdknPW)
+
 - [Outlook 邮箱服务 ](https://outlook.nestlone.com/?section=overview)
   - [3LDC一个outlook邮箱 - LINUX DO _202609](https://linux.do/t/topic/2864861)
   - 都是长效邮箱感觉 3ldc 价格还可以吧，带自动测活和 api 的
@@ -3589,6 +3593,17 @@ modified: 2026-06-20T15:49:57.019Z
 - [Canopy Wave](https://cloud.canopywave.io/)
   - 提供模型API
   - 也提供部署环境
+# payment/card
+- [NikoCard ](https://nikoers.com/)
+  - ¥3--0刀虚拟卡(451311，不包任何业务，请测试后批量购买，开卡有成本，激活后无售后)
+  - 激活地址： https://timoes.me
+
+- [陈平安的小店 - 链动小铺 ](https://wzyp.cn/shop/NFCG5CVM)
+  - 提供QQ群
+  - 专注于虚拟卡和gpt
+
+- [FranklyBuilds的AI小店的小店 - 链动小铺 ](https://wzyp.cn/shop/7LFUCYI0)
+  - 还经营中转站
 # saas
 - [Huggingface和Cloudflare羊毛自建代理的方法 ](https://linux.do/t/topic/1411544)
   - 利用cf大善人的网络代理加速，利用hug大善人的免费域名和证书，达到我们的目的
