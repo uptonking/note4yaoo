@@ -361,6 +361,29 @@ npx -y @tencent-weixin/openclaw-weixin-cli install
   - [Roogoo虚拟卡：仅需身份证，零开卡费，跨境支付新选择 _202603](https://www.nodeseek.com/post-641888-1)
     - 首张卡片完全免收开卡费，但需要预存至少10USDT（约10美元）用于激活卡片, 激活后可直接用于消费
 
+## 1210
+
+- 爱思/i4Tools
+  - 商业闭源软件；集验机、刷机、备份、文件管理、IPA 签名于一体的 PC/Mac 工具
+  - 主要依赖 Windows / macOS 电脑（配手机端辅助）
+  - 全版本通吃（包括最新的 iOS 18 / 26 / 27）
+  - 走苹果官方签名机制（免费 Apple ID 自签 / 导入付费 P12 证书）
+  - 免费 Apple ID 自签仅 7 天有效，到期闪退需重签；且最多同时激活 3 个应用
+  - 普通沙盒权限（只能装常规应用或已注入插件的 IPA，无法提权）
+- 巨魔/TrollStore
+  - GitHub 开源项目（opa334/TrollStore）；专注于 iOS 端的永久 IPA 安装器
+  - 纯手机端独立运行，安装完成后彻底脱离电脑
+  - 仅支持 iOS 14.0 beta 2 ~ 16.6.1（含 15.8.x）、16.7 RC 及 17.0；17.0.1 及以上全线不支持
+  - 利用系统底层 CoreTrust 签名校验漏洞，绕过苹果签名验证
+  - 永久有效、永不掉签、无安装数量上限
+  - 支持任意系统权限（提权/局部 Root）：可装 Filza、Apps Manager、系统级录屏/录音、后台保活、修改系统参数等准越狱工具
+  - 巨魔不会修改系统根分区，也没有完整的越狱环境（不能直接装传统越狱插件修饰系统全局 UI）。正因如此，它的稳定性极高（重启不失效），而且极难被银行、支付、游戏等 App 检测到越狱环境。
+
+## 1209
+
+- [日常4-mac商店账户退出和qq多账户登录 - 小红书 _202604](https://www.xiaohongshu.com/explore/69dc55f3000000001d01bc8a?xsec_token=ABJD_HqmkPI3yn-sx2QIQ1DEfBClw1Rpp6OzXTaYmRBpU=&xsec_source=pc_search&source=web_explore_feed)
+  - cmd + N , qq mac版支持登录多个qq账号
+
 ## 1208
 
 - 💡 Best Practices for Managing 200 Users in Stalwart

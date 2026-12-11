@@ -3594,16 +3594,29 @@ modified: 2026-06-20T15:49:57.019Z
   - 提供模型API
   - 也提供部署环境
 # payment/card
-- [NikoCard ](https://nikoers.com/)
-  - ¥3--0刀虚拟卡(451311，不包任何业务，请测试后批量购买，开卡有成本，激活后无售后)
-  - 激活地址： https://timoes.me
+- [NikoAI小店的小店 - 链动小铺 ](https://wzyp.cn/shop/NikoAI)
+  - [NikoCard ](https://nikoers.com/)
+  - 4513 11: ¥3--0刀虚拟卡(不包任何业务，请测试后批量购买，开卡有成本，激活后无售后)
+  - 5317 09: 激活后1h有效
+  - 先到激活网站看库存状态再拍
+  - 激活地址：https://actcard.xyz
+- [Timoes AI ](https://timoes.com/) 
+  - 似乎已跑路
+  - 卡片激活地址：https://card.timoes.me
 
 - [陈平安的小店 - 链动小铺 ](https://wzyp.cn/shop/NFCG5CVM)
   - 提供QQ群
   - 专注于虚拟卡和gpt
+  - 485954
 
 - [FranklyBuilds的AI小店的小店 - 链动小铺 ](https://wzyp.cn/shop/7LFUCYI0)
   - 还经营中转站
+  - 485954
+  - 谷歌用4513 5317
+
+- [AI小家的小店 - 链动小铺  ](https://wzyp.cn/shop/5KF19IU0)
+  - [AI小家 - 16688 ](https://www.16688.com.cn/shop/AIXIAOJIA) , 无虚拟卡
+  - visa 4859: 谷歌 KIRO G奥特曼 muse PAYPAL iphone ）用不了
 # saas
 - [Huggingface和Cloudflare羊毛自建代理的方法 ](https://linux.do/t/topic/1411544)
   - 利用cf大善人的网络代理加速，利用hug大善人的免费域名和证书，达到我们的目的
@@ -3619,6 +3632,8 @@ modified: 2026-06-20T15:49:57.019Z
   - [公益免费单机游戏站 ](https://linux.do/t/topic/1561998)
   - 免登录享受 4000 款单机游戏
   - 支持国内全主流网盘：百度，夸克，迅雷，123，天翼。天翼盘是可以做到免费不限速，真正不花一分钱。
+# sim/esim
+- [Allen购物中心 - 海外手机SIM卡与eSIM自助商城 | 0月租保号卡·ChatGPT/Claude/Gemini接码·港美银行PayPal验证·TikTok原生IP卡 ](https://shop.allencj.com/)
 # used
 
 ## apple

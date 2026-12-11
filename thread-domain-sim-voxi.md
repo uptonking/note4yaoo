@@ -111,7 +111,7 @@ WiFi Calling 拉不起来是很多人卡住的地方。我的实测：iOS 26 把
 
 - 已经有 英国手机号 直接注册英区paypal 绑定一个空卡即可
 
-- ## [VOXI eSIM UK 英国相关教程汇总｜注册、开通、携号转网、无信号、充值、WiFi Calling、接码、保号等  _202609](https://www.nodeseek.com/post-934890-1)
+- ## kevinlaw: [VOXI eSIM UK 英国相关教程汇总｜注册、开通、携号转网、无信号、充值、WiFi Calling、接码、保号等  _202609](https://www.nodeseek.com/post-934890-1)
 - [Giffgaff封号急救！无损携号转网VOXI保姆级教程  - YouTube _202608](https://www.youtube.com/watch?v=V9fD-CzXNsU)
 - [一个自己测试通过能拉起android 手机wificalling的方法 _202608](https://blog.ydmd.de/post/wificalling)
 
@@ -126,7 +126,14 @@ WiFi Calling 拉不起来是很多人卡住的地方。我的实测：iOS 26 把
 
 - ## 
 
-- ## 
+- ## [盘点一下voxi可注册的应用，欢迎补充。 _202603](https://www.nodeseek.com/post-632182-1)
+whatsapp
+TG
+Tiktok
+感觉都能注册
+
+- tiktok显示发送了验证码，但是收不到
+  - 可以收到的。无论E或4G都可以收到。可以再试几次。
 # discuss-payment-voxi
 - ## 
 
@@ -240,7 +247,7 @@ https://vestapay.vodafone.co.uk/VodafoneUKMobileWebUI/UI?ACTION=AT
 
 - 大家千万不要直接在vodafone使用paypal给号码直接充值，遇到页面报错，paypal扣款了，但是没有充值成功。现在还卡着，paypal等vodafone返回充值结果。
 
-- ## [VOXI UK咋充值，必须得绑卡？ _202609](https://www.nodeseek.com/post-920105-1)
+- ## 🤔 [VOXI UK咋充值，必须得绑卡？ _202609](https://www.nodeseek.com/post-920105-1)
   - 我绑了Paypal，但点击Add credit，又弹出来绑卡，没法用Paypal。
   - 问题是，绑上去的Paypal以及之前卖家绑的Mastercard卡都没删除按钮，不敢绑自己在用的卡上去
   - 感谢大家，已经删掉Paypal支付方式了
@@ -372,7 +379,10 @@ voxi@complete-order.com
   - [hentai的用户空间 ](https://www.nodeseek.com/space/4634#/discussions)
   - https://t.me/nshentai_pmbot
 
-- ## 🛒 ccy136 [VOXI 英国 eSIM 代订阅服务（明盘 / 现场一手注册） _202612](https://www.nodeseek.com/post-1097456-1)
+- ## [出一个voxi uk eSIM成品号，可用于接码chatgpt(codex)等主流海外订阅服务 - LINUX DO _202610](https://linux.do/t/topic/3037312)
+  - https://wzyp.cn/shop/faka
+
+- ## 🛒📌 ccy136 [VOXI 英国 eSIM 代订阅服务（明盘 / 现场一手注册） _202612](https://www.nodeseek.com/post-1097456-1)
   - 交付标准：你的邮箱收到 VOXI 官方发送的含 eSIM 邮件，即视为注册成功
   - https://t.me/c9999_bot
 - 到手后建议操作顺序
@@ -433,9 +443,9 @@ APN：payg.talkmobile.co.uk
 请确保手机无运营商网络锁，并确认自身具备原生 eSIM 或实体写卡（小白卡/读卡器）条件。
 
 - ## 🛒 传家宝机主 [长期出voxi eSIM UK 优惠码、成品号（含已拉好Wificalling），内附voxi 全系列教程 _202611](https://www.nodeseek.com/post-1071798-1)
+  - [VOXI eSIM UK 英国相关教程汇总｜注册、开通、携号转网、无信号、充值、WiFi Calling、接码、保号等（附上voxi优惠码和成品号购买入口） _202611](https://www.nodeseek.com/post-1041920-1)
 
-- ## 🛒 leida [✨ VOXI 英国 eSIM｜首月 0 元｜国内漫游免费收短信｜已激活成品号 / 代下单 / 6RMB优惠码 _202611](https://www.nodeseek.com/post-1080638-1)
-- 
+- ## 🛒 leida  [✨ VOXI 英国 eSIM｜首月 0 元｜国内漫游免费收短信｜已激活成品号 / 代下单 / 6RMB VOXI优惠码 _202612](https://www.nodeseek.com/post-1098208-1)
 
 - [VOXI 英国 eSIM｜首月 0 元｜国内漫游免费收短信｜已激活成品号 / 代下单 / 6RMB优惠码 _202611](https://www.nodeseek.com/post-1053717-1)
 
@@ -476,7 +486,16 @@ APN：payg.talkmobile.co.uk
 
 - ## 
 
-- ## 
+- ## [问下VOXI保号问题 _202611](https://www.nodeseek.com/post-1094580-1)
+- VOXI的规则是必须在英国境内激活，连激活都没激活更别说发短信了
+
+- 你们都是绑的啥卡我2233一直绑不上 晕了
+
+- 论坛里买的，全套资料也交付了。没钱的了，但还有个paypal的支付资料在，就想停掉，还有就想了解下套餐是怎么转换的。自己的支付充完钱也可以关掉吗？我主要用来接码的。
+  - Youtube有教程的，好像解绑是要联系客服，取消套餐好像也是联系客服，具体我忘记了
+
+- 取消套餐可以在网页上完成 https://www.voxi.co.uk/account/settings -> Pause plan or leave VOXI 选Pause plan就行了，千万别选Leave不然就白买了。
+另外如果支付方式想删除的话只能找客服，不过既然是买的那就不用怕了，卖家还怕你刷他的钱呢
 
 - ## ⚠️ [voxi使用条款 _202607](https://www.nodeseek.com/post-847319-1)
   - 让GPT查了一下，也有说长期漫游注销啊。
@@ -732,7 +751,16 @@ VOXI 测试的
 定位关掉 最好
 应该直接拉起来了
 
-- ## 💡 [VOXI UK eSIM 保姆级教程+拉Wi-Fi Calling方法 - LINUX DO _202612](https://linux.do/t/topic/3324890)
+- ## [【实测成功】VOXI eSIM 美版 iPhone 激活 WiFi Calling 教程及踩坑记录 _202612](https://www.nodeseek.com/post-1117452-1)
+  - 美版 iPhone 13 mini + 已开通的 VOXI eSIM
+  - 一台带蓝牙的 Windows 电脑
+  - 英国节点（我用的英国家宽）
+  - iAP2 虚拟定位工具
+
+- ## [5英镑开卡！英国 VOXI eSIM 大陆激活、Wi-Ficall拉起，短信收发及低成本保号全攻略" _202612](https://x.com/REraserTech/status/2128456834709381631)
+- [【保号神卡】国内零门槛、免KYC申请英国VOXI eSIM保姆级教程：5英镑保号30年（附APN与Wi-Fi Calling实操） _202612](https://blog.imxiaohe.com/2026/12/esim.html)
+
+- ## 💡📌 [VOXI UK eSIM 保姆级教程+拉Wi-Fi Calling方法 - LINUX DO _202612](https://linux.do/t/topic/3324890)
   - 建议使用 Gmail 或 Outlook，避免使用国内邮箱导致收不到 eSIM 邮件。
   - 通过 Google Maps 在英国查找一处真实住宅街道地址与邮编， 建议与自己代理 IP 定位一致 。
   - 支持外币结算的 Visa 或 Mastercard（实体卡或虚拟卡均可），用于下单验卡及后续充值。
@@ -745,6 +773,7 @@ VOXI 测试的
 
 - iOS 27.0 到 iOS 27.2.1 拉 Wi-Fi Calling
   - 电脑安装 iap2loc 这个项目
+- 这个 ios27.3 以上拉不起来的，iOS27.3 之前倒是可以用这个方法，我一会加上
 
 - VOXI 充值一共有下面这几个渠道：
 管理后台直接充值：bug 多，经常充不了，不稳定
@@ -756,14 +785,40 @@ https://assistance.vodafone.co.uk/my-vodafone-account/pay-as-you-go-top-up
 首次充值金额 £5 即可，不要多充。金额≥£10 可能会自动购买套餐，不能保号。
 当前套餐周期结束后，账号余额低于 10 磅，套餐将自动切换为 Pay As You Go：号码继续有效，接收短信免费，余额保留，这就是我们要的：” 保号 “
 
+其实你的余额只要不超过 10 磅（不够付一个月的套餐费）+ 没有在 voxi 后台绑卡充值余额，第二个月不够扣会自动转成 paygo 的。如果不放心也可以取消
+
 - LDstore 里有卖优惠码的，积分买就行
+  - 用 ldc 买，现在要 600，前段时间就 300. 最近太多人注册了，涨价了。
 
 - 拉起 wificalling 才算是完整激活，不然是无法发送短信的
+- 完全激活成功是需要拉起一次 Wifi-Calling 的，拉起来之后才能发送信息 / 打电话，要不然只可以收件，并且算作未完全激活，一个月后没有办法转成 paygo 保号的
 
 - Vodafone 系列的貌似都要拉起 wificalling 才能算完整激活，之前的 lebra 也是
 
 - 注册的话那个邮编不用管那么仔细，随便填都行。注册信息只要保证能解锁 esim 和登录 voxi 官网就够了，其他的随便填。
 - 地址邮编那个环节其实可以直接在网上找个地址生成器就行了，有生成真正地址邮编的
+
+- voxi 有中国漫游流量吗？
+  - 无，亚洲这边需要买额外漫游计划。
+
+- 怎么整虚拟卡，可以方便充值的那种
+  - 办个国内 VISA / 万事达卡就好，稳定方便，我用招商万事达比较多。或者可以搞个 U 卡，虚拟货币进出，需要折腾
+- U 卡方便给 AI 充值使用，就是进出有风险
+
+- 佬一般拉起一次 Wifi Calling 就可以了，拉起就视为激活，可以真长收发短信，只要开了漫游模式就能发。
+ps：VOXI 的号码在 Wifi-calling 的情况下发短信价格是比漫游状态下高的。
+
+- 收费可以看我帖子最后的那个参考资费（因为中国是不在套餐包含地区之内的，不能有套餐里的流量
+
+- 佬 你用的是 uk 节点吗 要不要看纯度
+  - 不用，万人蹬机场也可以的，如果节点很慢的话可以配置一个链式代理
+
+- 搞定了，感谢佬，用 reloc 也成功拉起 wifi calling，步骤：
+定位关网络与无线 -> 飞行 -> 开 WIFI->reloc 定位 -> 关开 Wi-Fi 通话开关 -> 等 1 分钟不到就拉起来了
+给 + 86 发消息成功
+
+- 有个疑问，注册的时候绑信用卡的话，然后暂停套餐就不会扣费了吗？ 时间到了，就自动会进入 pay 套餐吗？还是说一定要找客服解绑？
+  - 注册的时候不关联卡的，如果不放心可以去后台看眼运行
 # discuss
 - ## 
 
@@ -779,9 +834,26 @@ https://assistance.vodafone.co.uk/my-vodafone-account/pay-as-you-go-top-up
 
 - ## 
 
-- ## 
+- ## [VOXI 注册成功后未收到esim邮件 - LINUX DO _202611](https://linux.do/t/topic/3254442)
+  - 注册 voxi 时点击 “place your order” 页面出现报错，只收到订单的邮件，没有 esim 的邮件各位佬有遇到过吗？如何解决的
 
-- ## 
+- 你得等一会儿才会收到，别这么心急
+我是间隔大概 5 分钟
+
+- l 站里有优惠码的，不要用 10 英镑，不然过不了亏炸了，我最后一步也出错过，原因是我按了浏览器翻译
+
+- 我一个小时了还没有收到，因为最后一步报错了，没遇到这种情况所以开贴问一下
+  - 重来一遍 不要关掉页面 不然优惠码没用了
+- 可是邮件提示银行卡已经绑定成功了，重新注册使用相同的银行卡会有影响吗
+
+- 我买 VOXI 遇到过更离谱的，我买完也是没有发 pdf，然后我都不确定是不是我买成实体卡了，于是我去找客服说我可能买成实体卡了要取消订单并退款，客服说取消后会一周内退款，然后我一直没收到退款又去问客服，客服说我的账户被标记为诈骗然后移交到反诈团队去了。说反诈团队会 48 小时联系我，但是也没后续了。我当时还是直接没用优惠充了 10 英镑的版本。血亏了我 10 英镑，比 gg 还惨
+
+- ## [✨ VOXI 英国 eSIM｜首月 0 元｜国内漫游免费收短信｜已激活成品号 / 代下单 / 6RMB VOXI优惠码 _202612](https://www.nodeseek.com/post-1098208-1)
+  - 我今天用 voxi 的手机号注册的 google 账号封控了，需要发送一条短信，于是怒冲了 5 欧元发了一条短信，很快速的就解决了封控。由于时 WifiCalling 状态下发送的短信，好奇一条短信的价格是多少，所以去问了客服，结果得到的回答是： voxi 的号码给英国手机发信息 / 接收信息 / 拨打电话 / 接听电话均是免费！ 也算是一个小小的意外之喜 
+
+- 客服回答的是 英国之间的，好像不止局限于 voxi, 是不是 + 44 都免费？我给 google 的封控号码发短信也没扣费。
+
+- 实测和 + 44 发短信是免费的，测试了 5 个不同的，都没扣钱
 
 - ## [Voxi esim优惠码好容易失效 _202608](https://www.nodeseek.com/post-888344-1)
   - 考虑到很多网站的挽留策略，选择套餐后输入邮箱，但没有下单果然第二天就发来首月免费的优惠码。美滋滋准备白嫖的时候，第一趟卡选错了，于是重新回去买，结果就提示优惠码已被使用。非常容易失效的优惠码，大家支付的时候一定小心。
@@ -811,7 +883,7 @@ https://assistance.vodafone.co.uk/my-vodafone-account/pay-as-you-go-top-up
 
 - 通过 VOXI 的用户挽留机制（Retention Offer）获取优惠或优惠码，最核心的操作是“通过申请转网代码（PAC/STAC Code）触发系统的自动挽留机制”。
 具体的操作步骤如下：
-01.  触发自动挽留的步骤
+01.        触发自动挽留的步骤
 
 VOXI 作为一个无合同、随用随停的数字品牌，其挽留主要依赖系统自动触发，而非人工客服电话谈判。
 01. 登录账户： 登录你的 VOXI My Account 官网账户。
