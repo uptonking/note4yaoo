@@ -361,6 +361,21 @@ npx -y @tencent-weixin/openclaw-weixin-cli install
   - [Roogoo虚拟卡：仅需身份证，零开卡费，跨境支付新选择 _202603](https://www.nodeseek.com/post-641888-1)
     - 首张卡片完全免收开卡费，但需要预存至少10USDT（约10美元）用于激活卡片, 激活后可直接用于消费
 
+## 1212
+
+788xx7653
+barbchapman@szlottery.eu.org
+
+779xx4990
+nathanroberts@szlottery.eu.org
+
+ ~~emmamontgomery@szlottery.eu.org~~ 
+
+## 1211
+
+- i just registered and got 2 voxi number with 2 ordering emails, then i exported the qrcode in mails to local images , then i scan the qrcode to get phone numbers,  but i cannot tell which phone number   belong to which qrcode and email.
+  - The most reliable way to match numbers to emails is the VOXI account. Sign in to My VOXI (app or website) with each order email. The number shown there belongs to that order.
+
 ## 1210
 
 - 爱思/i4Tools
