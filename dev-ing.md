@@ -361,8 +361,71 @@ npx -y @tencent-weixin/openclaw-weixin-cli install
   - [Roogoo虚拟卡：仅需身份证，零开卡费，跨境支付新选择 _202603](https://www.nodeseek.com/post-641888-1)
     - 首张卡片完全免收开卡费，但需要预存至少10USDT（约10美元）用于激活卡片, 激活后可直接用于消费
 
+## 1213
+
+- TrollStore-MuffinStore
+  - gmail: 6.0.24xxxx, 实测下载要用 6.0.24.68
+  - google: 340
+  - youtube: 20.21.6
+  - outlook: 4.2320.0, or any 4.2330.0–4.2335.0
+
+- outlook please check your network settings and try again 2603
+  - 开关飞行模式，就可以正常注册了
+
+- introduce iphone model: MKQM2ZP/A
+  - MKQM2ZP/A is the Hong Kong and Macau version of the Apple iPhone 6s. It's a factory-unlocked 16GB model in Rose Gold, built on the A1688 hardware.
+  - 机型：iPhone 6s，2015 年 9 月发布，是苹果首款加入 3D Touch 和玫瑰金配色的机型。
+  - 型号编码：开头 M 表示零售版，结尾 ZP/A 表示中国香港和澳门地区销售的版本。
+
+7464528071
+jefferybaker@szlottery.eu.org
+
+7391338236
+邮箱： aajs96933@gmail.com
+名 (First Name)： Jiade
+姓 (Last Name)： Yang
+生日 (DD/MM/YYYY)：25/07/2005（2005 年 7 月 25 日）
+官网临时密码：Hello1532598158.
+临时 4 位安全 PIN：3770
+密保答案（按官网实际下拉项选其一即可）：
+出生城市： Bristol
+第一只宠物： Milo
+母亲姓氏： Clark
+英国地址：Flat 4, 18 Oxford Road, Manchester, M1 5QA
+
+7346220872
+cecilcooper@szlottery.eu.org
+
+7770757209
+seanrichardson@szlottery.eu.org
+
+7346883241
+travisbaker@szlottery.eu.org
+
+7918554342
+lechen88588@gmail.com
+重新发号
+
 ## 1212
 
+7350754073
+定制ldo01 hermess113
+lechen88588@gmail.com
+le chen 
+
+782xx1826
+定制ldo02 hollisk
+ya.dongxu13@gmail.com
+名 (First Name)： Liam
+姓 (Last Name)： Turner
+用户名 (Username)：hollisky
+
+779xx1486
+定制tg_th991 VOXI
+l182291864@gmail.com
+MAX LACK
+
+- 12日下午买bybit
 788xx7653
 barbchapman@szlottery.eu.org
 
