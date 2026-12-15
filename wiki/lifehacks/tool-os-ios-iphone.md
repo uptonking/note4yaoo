@@ -16,8 +16,17 @@ modified: 2026-12-13T21:07:19.738Z
   - 旧机型无法下载部分最新的ios的apps
 # usage
 
-# discuss-apple-accounts
+# ios-compatibility
 
+## ios15
+
+- TrollStore-MuffinStore
+  - gmail: 6.0.24xxxx, 实测下载 6.0.240729 可以, 240829不行
+  - google: 340-345可以, 346不行
+  - youtube: 20.21.6, Final iOS 15 build (May 2025). Anything older than 20.21 is blocked by YouTube's servers.
+  - outlook: 4.2331.0, or any 4.2330.0–4.2335.0
+    - 低版本的outlook注册账号时很难过人机验证, 就算过了后面添加辅助邮箱也发不了验证码, 就算发了验证码也是显示something wrong异常界面, 所以进不去主邮箱界面
+# discuss-apple-accounts
 - cheaper
   - 土耳其, 尼日利亚, 埃及, 巴基斯坦
   - 菲律宾, 印度
@@ -265,6 +274,10 @@ when i enter the verification code, it tell me that your account cannot be creat
 4. 激活媒体订阅和 iTunes，在设置里，账户那里，媒体与订阅，登录刚刚注册好的账号
 5. 打开 APP Store 之前，先使用手机浏览器打开 https://apps.apple.com/tr/iphone ，xx 替换为国家代码，切换商店到对应区域，下载 App
 管理支付方式，网页改不了就试试 iTunes 客户端
+
+或者用这个切换
+
+itms-apps://itunes.apple.com/WebObjects/MZStore.woa/wa/resetAndRedirect?dsf=143480&cc=tr
 
 注意，设备不是黑设备且没有提示注册上限
 

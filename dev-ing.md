@@ -361,13 +361,22 @@ npx -y @tencent-weixin/openclaw-weixin-cli install
   - [Roogoo虚拟卡：仅需身份证，零开卡费，跨境支付新选择 _202603](https://www.nodeseek.com/post-641888-1)
     - 首张卡片完全免收开卡费，但需要预存至少10USDT（约10美元）用于激活卡片, 激活后可直接用于消费
 
+## 1214
+
+7392626457
+morrismcdonalid@szlottery.eu.org
+
 ## 1213
 
-- TrollStore-MuffinStore
-  - gmail: 6.0.24xxxx, 实测下载要用 6.0.24.68
-  - google: 340
-  - youtube: 20.21.6
-  - outlook: 4.2320.0, or any 4.2330.0–4.2335.0
+- 📌 TrollStore-MuffinStore
+  - gmail: 6.0.24xxxx, 实测下载 6.0.240729 可以, 240829不行
+  - google: 340-345可以, 346不行
+  - youtube: 20.21.6, Final iOS 15 build (May 2025). Anything older than 20.21 is blocked by YouTube's servers.
+  - outlook: 4.2331.0, or any 4.2330.0–4.2335.0
+
+- Download and Install MuffinStore in TrollStore
+  - Open Safari on your iPhone 6s and go to the official mineek/MuffinStore Releases page on GitHub, then download the latest .tipa file (such as MuffinStore_v1.3.tipa). 
+  - Open the Files app, tap the downloaded .tipa file, tap the Share button, and select TrollStore to install it.
 
 - outlook please check your network settings and try again 2603
   - 开关飞行模式，就可以正常注册了
