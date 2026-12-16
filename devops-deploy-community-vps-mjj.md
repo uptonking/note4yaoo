@@ -6842,6 +6842,39 @@ ubuntu附加的屎太多
 debian用的libc太大
 alpine刚刚好
 
+# discuss-vps-check/quality
+- ## 
+
+- ## 
+
+- ## 
+
+- ## 
+
+- ## 
+
+- ## 📌 [常见VPS测试方法 _202605](https://www.nodeseek.com/post-726469-1)
+- 融合脚本
+这种脚本是MJJ最常用的脚本，一次运行可以同时测试多个项目，并且往往会给一个结果链接，也利于分享，这些测试往往可以看作是广泛性的标准测试，可以直接对比多个机器的结果来大致衡量机器情况。
+
+NodeQuality
+bash <(curl -sL https://run.NodeQuality.com)
+
+GB5(Geekbench 5)是一个综合的CPU测试，它把很多真实软件里可能出现的任务抽象出来然后做成类似标准题目的子项目，然后根据多个子项目的表现得出综合分数，也就是Single-Core Score 单核分和Multi-Core Score 多核分。理论上说，双倍分数表示双倍性能(实际上会有偏差，但不会太大)
+
+- NextTrace
+curl -sL nxtrace.org/nt |bash
+
+就可以很直观的看见自己的机器到目的IP的网络路由，并且如果出现精品线路还会特地用不同的颜色标注，此处例子就是广州联通到IT7的网络路由结果，路由是[[9929]]。
+
+- Yabs
+curl -sL https://yabs.sh | bash
+
+基础信息测试脚本，不过被融合怪的功能覆盖了，所以一般也用不上，但是有些人喜欢这个，所以也放上这个脚本
+
+- 
+- 
+
 # discuss-vps-devops
 - ## 
 
@@ -6936,7 +6969,7 @@ MJJ群体 > 企业
 - 没有分对国内对国外，只有分标准和Lowend
 - lowend就是低价低端客户吗？
   - 是的没错，不过一般lowend指的是低端产品，面向初学者或者预算更低的人，不是在说客户是低端人群
-# discuss-lowendtak
+# discuss-lowendtalk
 - ## 
 
 - ## 

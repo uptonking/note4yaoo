@@ -350,16 +350,29 @@ npx -y @tencent-weixin/openclaw-weixin-cli install
 
 - recheck
   - 1206: boc 2233  
-  - 1207-1215: estk max+ 
   - 1225: 海创账号解绑tg
-  - 双向 tg bot
   - 注册微信号
-  - 
 
 - card
+  - gopay: 90+$5
   - azure: outlook client id
+  - gate需要10u
   - [Roogoo虚拟卡：仅需身份证，零开卡费，跨境支付新选择 _202603](https://www.nodeseek.com/post-641888-1)
     - 首张卡片完全免收开卡费，但需要预存至少10USDT（约10美元）用于激活卡片, 激活后可直接用于消费
+  - savo: 新加坡卡bin--注意费率坑点
+
+## 1216
+
+kateburke@szlottery.eu.org
+7766464142
+
+allielopez@szlottery.eu.org
+7585354924
+
+## 1215
+
+- [五大常任理事国里，为啥只有中国没有海外飞地？ - 知乎 _202612](https://zhuanlan.zhihu.com/p/2030055695643566646)
+  - 除了本土50个州，美国还拥有波多黎各、关岛、美属维尔京群岛、美属萨摩亚等有人居住的海外领地，以及贝克岛、豪兰岛、威克岛等大量太平洋无人岛礁。
 
 ## 1214
 

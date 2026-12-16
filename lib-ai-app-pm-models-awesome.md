@@ -3594,6 +3594,10 @@ modified: 2026-06-20T15:49:57.019Z
   - 提供模型API
   - 也提供部署环境
 # payment/card
+- tips
+  - 闲鱼能提供较准确的市场定价参考, wise成品号268
+  - 可以在 google 搜索 成品卡 site: 论坛 来寻找个人卖家
+
 - [NikoAI小店的小店 - 链动小铺 ](https://wzyp.cn/shop/NikoAI)
   - [NikoCard ](https://nikoers.com/)
   - 4513 11: ¥3--0刀虚拟卡(不包任何业务，请测试后批量购买，开卡有成本，激活后无售后)
@@ -3617,6 +3621,28 @@ modified: 2026-06-20T15:49:57.019Z
 - [AI小家的小店 - 链动小铺  ](https://wzyp.cn/shop/5KF19IU0)
   - [AI小家 - 16688 ](https://www.16688.com.cn/shop/AIXIAOJIA) , 无虚拟卡
   - visa 4859: 谷歌 KIRO G奥特曼 muse PAYPAL iphone ）用不了
+
+- [处女座K老大 _闲鱼](https://www.goofish.com/personal?userId=213248162)
+  - 美卡 成品号
+  - [天赋异禀的K选手 _闲鱼 ](https://www.goofish.com/personal?userId=2222808899449)
+
+- [番茄柿子饼小铺 ](https://shop.tomatocake.org/)
+  - [[出] Bybit/Krak/Roogoo 成品号 | 90天包赔 | 15U起 | 支持口令/U _202603](https://www.nodeseek.com/post-637111-1)
+  - 欧盟 (EU) - ~25U
+  - 亚太 (APAC) - ~15U
+  - krak 欧盟区 - 40U
+  - Roogoo 账户 - 20U
+  - 90天包赔： 90天内被找回，直接赔新号。 只赔号，号内资金自负，建议用多少充多少。
+  - 号源安全： 全程黑盒KYC，做号全程仅我一人经手，无中间商，找回概率极低。目前为止出的号0事故。
+  - 现搓无库存： 下单后现做，急单勿扰。
+  - 关于“未拆封”： 账号已下卡，但卡片信息隐藏。需买家上号绑定手机后才可见，最大限度确保安全。
+  - 邮箱： 默认为自建邮箱，拿到号后请务必第一时间换绑！
+
+- [出kraken krak英区欧区成品可接受定制预定 _202611](https://www.nodeseek.com/post-1085780-1)
+  - https://t.me/ucardbuy
+
+- [螺丝刀玩卡 ](https://shoplsd.org/shop/)
+  - 美元计价， 非常贵
 # saas
 - [Huggingface和Cloudflare羊毛自建代理的方法 ](https://linux.do/t/topic/1411544)
   - 利用cf大善人的网络代理加速，利用hug大善人的免费域名和证书，达到我们的目的

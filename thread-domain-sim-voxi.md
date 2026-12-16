@@ -135,7 +135,11 @@ Tiktok
 - tiktok显示发送了验证码，但是收不到
   - 可以收到的。无论E或4G都可以收到。可以再试几次。
 # discuss-payment-voxi
-- ## 
+- 充话费
+  - https://www.voxi.co.uk/account/payment
+  - https://vestapay.vodafone.co.uk/VodafoneUKMobileWebUI/UI?ACTION=AT
+  - https://vestapay.vodafone.co.uk/VodafoneUKMobileWebUI/UI?ACTION=PP
+    - paypal是不是只能用英区paypal?
 
 - ## 
 
@@ -152,6 +156,16 @@ Tiktok
 - ## 
 
 - ## 
+
+- ## [VOXI 有虚拟卡限制吗 用中国银行的卡或者bygit的卡会拒付吗 - LINUX DO _202612](https://linux.do/t/topic/3300392)
+  - 想批量注册一批, VOXI 会不会付多了被拒付呢
+- 一个卡最多 5 个号。 我之前用的招商万事达，实测可以通过
+
+- 2233 拒付，试了四次都没用全部最后一步拒付
+
+- gate 虚拟卡可以，我 2233 也付不了
+
+- 实测工行的 visa（星座卡）可以直接付款和充值
 
 - ## [voxi在注册的时候用什么卡能付 _202612](https://www.nodeseek.com/post-1111555-1)
   - 我用2233卡和paypal一直提示错误，我现在就卡在这了，优惠码已经填了也不能退不然优惠码就没了
@@ -244,7 +258,7 @@ https://vestapay.vodafone.co.uk/VodafoneUKMobileWebUI/UI?ACTION=AT
   - 刚开始我不想直接使用信用卡支付，就选了Google pay，试了两次都是购买失败，Google pay绑定的信用卡有扣款通知，过一会信用卡的微信上又提示交易失败。
   - 后面就使用一张 Master 信用卡直接一次就支付成功并且下了充值卡号。12位的。
 - 第二步 在英国 vodafone 官方网的充值页面充值
-
+  - 输入手机号是需要输入前面的 0数字的，即 07xxxxx
 - 大家千万不要直接在vodafone使用paypal给号码直接充值，遇到页面报错，paypal扣款了，但是没有充值成功。现在还卡着，paypal等vodafone返回充值结果。
 
 - ## 🤔 [VOXI UK咋充值，必须得绑卡？ _202609](https://www.nodeseek.com/post-920105-1)
@@ -482,9 +496,37 @@ APN：payg.talkmobile.co.uk
 
 - ## 
 
-- ## 
+- ## [VOXI 保号短信费用对比（实测） _202612](https://www.nodeseek.com/post-1131030-1)
+充 £5，每 180 天发一条保号：
+Wi-Fi Calling 发 +852：£0.24/条，能发 20 条，约 10 年
+漫游直发 +86：£0.08/条，能发 62 条，约 31 年
+费用都是固定的，就是收不到保号的短信 
+漫游便宜 2/3，多用约 21 年，还不用拉 Wi-Fi Calling。关 Wi-Fi 通话、挂上国内信号、数据漫游保持关，直接发就行。
 
-- ## 
+- 开 Wi-Fi Calling（按英国本地资费）：发 +44 短信 £0.14 / 条；如果发给 +86 等国际号码则是 £0.24 / 条。
+
+- Wi-Fi calling打+1号码，才0.01磅 
+
+- 改政策比这个影响更大啊
+- 规则随时能改研究没用
+
+- ## [(WiFi-Calling下)Voxi 不要通过给 英国手机号 发信息来保号，会扣2磅 - LINUX DO _202612](https://linux.do/t/topic/3346592)
+佬们注意了，在你取消当月套餐后，就会自动转为 Pay as you go 的付费模式，我们要保号的话 是需要在 180 天内有 消费记录；
+
+而 收短信是免费的，发短信和打电话是收费的， 也就是说 我们要保号 需要 180 天内 有发短信或者打电话的行为 。
+
+这里面有个坑就是 Voxi 官方说 如果 你是 Pay as you go 的模式 并且拉起了 WiFi-Calling，系统会判定你在英国本地，当你用 Voxi 号码 和英国本地手机号发短信或者打电话的时候，会自动扣你余额 2 磅，来帮你购入 英国当天无限量套餐， 所以 保号在拉起 WiFi-Calling 的情况下 千万不能 和英国本地手机号 发消息，可以和自己的 + 86 发短信，这样走的是 国际短信扣费，一条 0.24 磅左右，不会自动购买 2 磅套餐。
+
+但是这还不是最便宜的保号，因为如果你关闭了 WiFi-Calling，用国内基站漫游发短信 保号，无论是和 +86 还是和 + 44，都是 0.08 磅一条，这个是比较划算的。
+
+省流：保号 要关闭 WiFi-Calling 通过 国内基站发短信 ，这样 既可以和 英国手机号以及 + 86 发短信，价格又很低，一条只需 0.08 磅。
+
+- 这个老早就有人说了，保号情况下拉 WiFicalling 会给你订套餐
+
+- 这是沃达丰系的通病吧，沃达丰 UK 他本家的 PAYG 现在全是 Pay As You Go One，在当天如果发生任何英国境内的付费行为，就会自动帮你订阅一个无限量通话、无限量短信和 50 MB 流量的套餐，价格为两磅
+VOXI 应该也只是继承了沃达丰的按量付费模式
+
+- 真要保号的话 切到漫游 发一条漫游短信就好了
 
 - ## [问下VOXI保号问题 _202611](https://www.nodeseek.com/post-1094580-1)
 - VOXI的规则是必须在英国境内激活，连激活都没激活更别说发短信了

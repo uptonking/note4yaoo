@@ -707,6 +707,19 @@ The PSU Farmers Market takes place every Saturday morning near Portland State Un
 
 - ## 
 
+- ## 
+
+- ## 
+
+- ## [想用苹果手机养谷歌号买什么最便宜呢 - LINUX DO _202612](https://linux.do/t/topic/3349758)
+  - ip6 6s 这种怎么样 还是说 4 4s 都可以注册后养呢
+
+- 至少 se2 吧 然后顺带提醒一句 AppStore 现在的 google 全系列基本最低安装要求都是 ios 18 + 了
+- 你说的这几个怕不是都没办法下载新 app 了，怎么养
+
+- 我 6sp, 7 , xsm, 12 13 都还在收 gmail 邮件，你想想现在能买到的，还有啥机不能养号？可能维一要注意的就是：
+17 以下的系统，不要插国内手机卡，如果你用 tiktok 的话。
+
 - ## 💡📌 [被封了8个谷歌账号，终于弄明白了谷歌的保号焚决！！！ - LINUX DO _202612](https://linux.do/t/topic/3335779)
 前端时间咕咕嘎嘎的羊毛比较短，断断续续注册了几个谷歌账号，但是断断续续都被封了。目前谷歌似乎放松了账号封禁。这几天又注册了新号。
 
