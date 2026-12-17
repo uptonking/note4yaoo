@@ -37,6 +37,8 @@ modified: 2026-06-17T05:51:04.215Z
   - IPSuper有两种运行模式，简易模式和专业模式
   - 如果你是高级用户，有更专业全面的检测需求，可以考虑通过安装浏览器扩展启用更多的功能，比如流媒体解锁测试等
   - 开发这个网站前，是IPQuality脚本、IPPure、IPLark的忠实用户，认真研究并参考了几位前辈的优秀作品，如有雷同，责任在我。
+- ipfinal [IP Purity Check · IP Lookup · Split Routing & Browser Environment ](https://ipfinal.com/en)
+  - BGP Topology
 
 - [ifconfig.me ](https://ifconfig.me/)
   - 表格信息

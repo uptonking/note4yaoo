@@ -3356,6 +3356,34 @@ modified: 2026-06-20T15:49:57.019Z
 
 ## esim
 
+- [SIM World ](https://www.simworld.net/tc/index.html)
+  - 貌似官方渠道最贵
+  - 3HK: $65: 香港輕量年費卡, 24GB 香港數據, 2, 000分鐘 香港通話
+    - $198: 內地及港澳台漫遊卡, 20GB 內地及港澳台數據, 2, 000分鐘 香港通話
+
+- [CBON - eSIM 專區](https://cbon.top/esim-shop.html)
+  - 3HK: $39:  24GB 香港數據
+    - 香港電話必須實名: 用加eSIM 的手機掃描提供的二維碼👉等候約 2 分鐘👉你會收到一條短訊進行實名登記👉 實名認證通過後即可使用香港數據。
+    - 開卡起計有效使用期365天 可增值使用，本店另有售賣增值券，增值後可以優惠價循環申請相同或其他計劃 eSIM  
+    - 二維碼只可掃描一次。  一卡兩號暫時不接受申請
+  - 3HK: $125: 20GB 內地及港澳台數據, 4G/5G
+    - 这张卡似乎不用实名
+
+- [MYPACEMARKET SIM CARD ](https://www.mypacemarket.com/)
+  - 3HK: $55, $130
+  - 如需在香港及台灣使用或獲取香港電話號碼，必須完成實名登記
+  - 中國內地使用不需翻牆已可使用各網站及APP
+  - 開啟後即送額外「HK$20」儲值額，可用於漫遊通話分鐘
+  - 可增值後及購買數據計劃後循環使用
+  - 本店另有售賣增值券
+
+- [chillyik - 超譯電話卡 專營本地及多國數據卡 零售及批發  ](https://chillyik.com/)
+  - 3HK: $55: 24GB 2000分鐘 365日 4G 本地數據年卡 
+    - 必須實名登記方可使用服務
+
+- [HKESIM - 香港電話卡及 eSIM｜香港號碼年卡  ](https://hkesim.com.hk/)
+  - 3HK: $60, $180
+
 - [Jetpac App – Your All-in-One eSIM for Global Travel ](https://www.jetpacglobal.com/eterna)
   - [分享一个全球终身免费旅行eSIM _202610](https://www.nodeseek.com/post-968222-1)
   - 这个平台宣传的是全球首款终身免费旅行eSIM
@@ -3370,7 +3398,12 @@ modified: 2026-06-20T15:49:57.019Z
   - [继续摆摊 esim.gg 3.5U（23.42CNY） _202610](https://www.nodeseek.com/post-991965-1)
     - 🐢哥开放的 api 以及py 到可能目前唯一一个可预存 0.5 欧元的渠道（ 流程，购买卡密➡️官网选号或者或者页面选号➡️转移到自己的 esimgg 账户 不过只支持 u付款
 
-- 
+- [eSIMuse - 海外手机卡与网络资源整合平台 ](https://esimuse.cn/products)
+  - https://x.com/esimuse
+
+- https://t.me/+sVoyfsDmwyQxZGU1
+  - [OscarJ的用户空间 ](https://www.nodeseek.com/space/63713#/general)
+
 - 
 - 
 - 

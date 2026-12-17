@@ -20,6 +20,7 @@ modified: 2022-11-24T11:37:08.907Z
   - chartography
 
 - ai
+  - aigent
   - pdfeditor
   - ailovedoc
   - imageditor
