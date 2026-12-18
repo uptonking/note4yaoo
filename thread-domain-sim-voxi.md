@@ -124,8 +124,6 @@ WiFi Calling 拉不起来是很多人卡住的地方。我的实测：iOS 26 把
 
 - ## 
 
-- ## 
-
 - ## [盘点一下voxi可注册的应用，欢迎补充。 _202603](https://www.nodeseek.com/post-632182-1)
 whatsapp
 TG
@@ -296,6 +294,14 @@ https://vestapay.vodafone.co.uk/VodafoneUKMobileWebUI/UI?ACTION=AT
 - ## 
 
 - ## 
+
+- ## [下单了 voxi 卡，没有收到带有二维码的邮件。是要等几天吗 _202611](https://www.nodeseek.com/post-1071762-1)
+- esim 5分钟左右下卡 没收到可能是邮箱填错或者选成sim了
+
+- 选错了，你截图显示，你选成了实体sim卡了
+
+- 怎么解决的？能改或者解绑支付方式吗？我也选错了
+  - 不能，重新买
 # discuss-coupons/infra
 - ## 
 
@@ -510,7 +516,7 @@ Wi-Fi Calling 发 +852：£0.24/条，能发 20 条，约 10 年
 - 改政策比这个影响更大啊
 - 规则随时能改研究没用
 
-- ## [(WiFi-Calling下)Voxi 不要通过给 英国手机号 发信息来保号，会扣2磅 - LINUX DO _202612](https://linux.do/t/topic/3346592)
+- ## 💡 [(WiFi-Calling下)Voxi 不要通过给 英国手机号 发信息来保号，会扣2磅 - LINUX DO _202612](https://linux.do/t/topic/3346592)
 佬们注意了，在你取消当月套餐后，就会自动转为 Pay as you go 的付费模式，我们要保号的话 是需要在 180 天内有 消费记录；
 
 而 收短信是免费的，发短信和打电话是收费的， 也就是说 我们要保号 需要 180 天内 有发短信或者打电话的行为 。

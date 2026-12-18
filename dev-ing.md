@@ -361,6 +361,39 @@ npx -y @tencent-weixin/openclaw-weixin-cli install
     - 首张卡片完全免收开卡费，但需要预存至少10USDT（约10美元）用于激活卡片, 激活后可直接用于消费
   - savo: 新加坡卡bin--注意费率坑点
 
+## 1218
+
+- voxi开卖前先确认官网不是维护状态
+
+## 1217
+
+7387511128
+emilybennett@szlottery.eu.org
+
+7884490037
+kellylawson@szlottery.eu.org
+
+7393730285
+sergiogeorge@szlottery.eu.org
+
+joelfoster@szlottery.eu.org
+下错单， 下成实体卡了
+
+- I just bought a voxi esim about 40-55 minutes ago. But I does not recevice the esim setup email with qrcode.
+  - my email is joelfoster@szlottery.eu.org .
+  - my name is Joel Foster .
+  - please recheck and send the esim setup email to me.
+- Joel, I see that you've ordered a physical SIM not eSIM
+  - After SIM delivery you can change to eSIM via Voxi online account
+
+- Thank you for your order. This payment was successfully taken via MasterCard. 
+The top up balance on 07770757209 will increase by £5.00
+The top up balance on 07346883241 will increase by £5.00
+
+Please note: your balance may take up to 15 minutes to update in the app.
+
+- 🐛voxi: jefferybaker@szlottery.eu.org: My eSIM installation failed due to a network error. The original QR code is now invalid. Could you please issue a new eSIM QR code?
+
 ## 1216
 
 - today(2026-12-16), i registered nic.ua . Then I just registered 3 domains. but now at https://nic.ua/en/my/domains, none is shown , it shows that "You don’t have any domains yet. Order domain". So weird.

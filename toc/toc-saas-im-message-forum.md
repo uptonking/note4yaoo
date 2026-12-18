@@ -88,6 +88,7 @@ modified: 2021-05-14T15:04:15.333Z
   - [Elasticsearch is a good candidate for the underlying database? _202210](https://github.com/apache/answer/issues/29)
     - In Answer project, we use XORM to be the abstraction layer of database, so all data operations are designed for relational database. 
     - If you want to use ElasticSearch, you need to write your own data access layer. 
+
 - https://github.com/Southclaws/storyden /MPL/202610/go/ts
   - https://www.storyden.org/
   - https://makeroom.club   /demo
@@ -99,6 +100,24 @@ modified: 2021-05-14T15:04:15.333Z
   - OAuth2 server + OIDC provider
   - Real threads, pinnable, post → nested replies, categories, tags, reacts
   - No points, balance, only reacts (emoji), no scoring
+
+- https://github.com/nodeseekcc/nodeseek /MIT/202612/go/ts
+  - https://nodeseek.cc   /不是nodeseek.com论坛
+  - NodeSeek 风格的论坛，使用 Go、PostgreSQL 和 Redis 编写。
+  - 页面由服务端渲染（html/template），前端是少量按页面加载的 TypeScript 模块，用 Vite 构建，不依赖前端框架。
+  - 想保持原站界面，可以使用 classic 分支：它自带原站的前端打包文件（不在 MIT 许可范围内），接口和数据库与本分支一致，两个分支可以共用同一个数据库，也可以同时部署、让用户自己选择界面（
+  - 社区：版块、主题与楼层、点赞与点踩、收藏、关注、屏蔽、私信、回复和 @ 提醒、投票、抽奖楼层、签到、等级、鸡腿与星辰经济体系、邀请码。
+  - 页面：服务端直接输出完整 HTML，未登录用户和搜索引擎不需要执行 JavaScript 就能看到内容。每个页面带标题、描述、canonical、分页链接、Open Graph 和 JSON-LD 结构化数据，并提供 sitemap.xml 和 RSS。
+  - Markdown：纯 Go 实现（goldmark + chroma），支持表情贴纸、@ 提及、站内链接改写
+  - 全文搜索：基于 PostgreSQL 全文检索，不依赖扩展。服务端自行分词（中日韩文字按单字和双字切分），支持
+  - 管理控制台（/control）：概览、审核队列、帖子和评论管理、用户管理、版块、友链、商家、广告、操作日志。版主在帖子内另有「管理」菜单，所有操作都写入公开的处理记录（/ruling）。
+  - 风控：敏感词（拦截、送审、替换）、链接数量限制、重复内容、发帖间隔、新账户限制、注册频率、邮箱域名黑白名单、登录失败限制、IP 和 CIDR 封禁。
+  - AI（可选）：支持 Anthropic Claude 和 OpenAI 兼容接口，用于内容审核、举报初审和主题摘要，并记录每次调用。
+  - 迁移：cmd/import-discourse 从 Discourse 导入用户、主题、回复和附件。用户保留原密码，旧链接自动跳转。
+  - 前端源码在 web/frontend（TypeScript + Vite），构建结果输出到 web/public/static/next。Docker 镜像构建时会自动完成这一步
+  - [关于本站(nodeseek.cc)和NodeSeek(nodeseek.com)的关系说明 - NodeSeek _202612](https://nodeseek.cc/post-1327-1)
+    - 我们是备份站。 如果哪天大家发现nodeseek.com关站了，记得来 nodeseek.cc。 我们没被墙哦
+
 - https://github.com/rocboss/paopao-ce /4.5kStar/MIT/202604/go/vue
   - https://paopao-demo.vercel.app/
   - scalable social community platform powered by Gin backend and modern TypeScript/Vue frontend
