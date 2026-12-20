@@ -361,6 +361,30 @@ npx -y @tencent-weixin/openclaw-weixin-cli install
     - 首张卡片完全免收开卡费，但需要预存至少10USDT（约10美元）用于激活卡片, 激活后可直接用于消费
   - savo: 新加坡卡bin--注意费率坑点
 
+## 1220
+
+- 
+
++44 7407426880 , 74x74x688x, 顺口, 顶级
++44 7387458729 , 73x74x
+
+## 1219
+
+7351828133
+
+My voxi eSIM installation failed due to a network error. The original QR code is now invalid. Could you please send me a new eSIM QR code?
+My Email: sherylhale@szlottery.eu.org
+My Name: Sheryl Hale
+
+售后3
++44  7770442614 sherylhale
+
+售后2
++44  7584563853 michaelowens
+
+售后1
++44  7884470268  kaylaberry
+
 ## 1218
 
 - voxi开卖前先确认官网不是维护状态
@@ -392,7 +416,7 @@ The top up balance on 07346883241 will increase by £5.00
 
 Please note: your balance may take up to 15 minutes to update in the app.
 
-- 🐛voxi: jefferybaker@szlottery.eu.org: My eSIM installation failed due to a network error. The original QR code is now invalid. Could you please issue a new eSIM QR code?
+- 🐛voxi: jefferybaker@szlottery.eu.org: My eSIM installation failed due to a network error. The original QR code is now invalid. Could you please send me a new eSIM QR code?
 
 ## 1216
 

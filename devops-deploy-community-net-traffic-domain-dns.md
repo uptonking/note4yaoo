@@ -27,6 +27,10 @@ modified: 2026-06-17T07:27:04.608Z
 # tools
 - https://crt.name/v1/search?apex=clacky.ai
   - 把网站子域名全查出来
+
+- [一个专门查域名底细的工具站 - 推广 奶昔论坛 _202612](https://forum.naixi.net/thread-17049-1-1.html)
+  - https://www.jucha.com/?t=seo_jc 
+  - WHOIS、建站历史、收录权重、拦截检测全都有，最牛的是支持10万条离线批量查，排雷和算资产价值特别快。数据全、操作省事，做域名交易或者SEO决策时备一个准没错。
 # discuss-stars
 - ## 
 
