@@ -363,7 +363,16 @@ npx -y @tencent-weixin/openclaw-weixin-cli install
 
 ## 1220
 
-- 
+- 🤔 what are the popular words/expressions that are used in games to express effect/opinions, like good/legendary?
+  - Timing / Accuracy Scale: Miss / Boo → Bad / Poor → Good / OK → Great → Excellent / Amazing → Perfect / Marvelous / Flawless / Pure
+  - Top Tier / High Praise: GOAT / Goated, OP (Overpowered), Broken / Busted, Meta, S-Tier, Cracked (insanely skilled), Clutch (winning under pressure), Peak, Clean
+  - Middle Ground: Solid, Viable, Balanced, Situational, Niche, Mid (mediocre/overrated)
+  - Low Tier / Negative: Trash / Garbage, F-Tier, Underpowered (UP), Dead / Gutted (ruined by updates), Gimmicky, Clunky, Throw / Troll (actively hurting the team)
+
++44 7554242829
++44 7350537127
+
++44 7407664510 , personal
 
 +44 7407426880 , 74x74x688x, 顺口, 顶级
 +44 7387458729 , 73x74x
