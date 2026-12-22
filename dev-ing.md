@@ -361,6 +361,17 @@ npx -y @tencent-weixin/openclaw-weixin-cli install
     - 首张卡片完全免收开卡费，但需要预存至少10USDT（约10美元）用于激活卡片, 激活后可直接用于消费
   - savo: 新加坡卡bin--注意费率坑点
 
+## 1221
+
+My voxi eSIM installation failed when i tred to install, i tried several times. The original QR code is now invalid. Could you please send me a new eSIM QR code?
+My Email: lolamorgan@szlottery.eu.org
+My Name: Lola Morgan
+
+My home-use iPhone is not at my hand now. Could you please send the VOXI QR code to my email so that I can set it up later?
+
+My Email: lolamorgan@szlottery.eu.org
+My Name: Lola Morgan
+
 ## 1220
 
 - 🤔 what are the popular words/expressions that are used in games to express effect/opinions, like good/legendary?
