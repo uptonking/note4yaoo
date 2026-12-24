@@ -3404,6 +3404,10 @@ modified: 2026-06-20T15:49:57.019Z
 - https://t.me/+sVoyfsDmwyQxZGU1
   - [OscarJ的用户空间 ](https://www.nodeseek.com/space/63713#/general)
 
+- [蚊子玩卡的小店 ](https://shop.wenziwanka.com/)
+
+- [NLPA Pro - Advanced eSIM Management ](https://n.lpa.ee/zh/products)
+
 - 
 - 
 - 

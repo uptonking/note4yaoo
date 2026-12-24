@@ -155,6 +155,34 @@ Tiktok
 
 - ## 
 
+- ## 
+
+- ## 
+
+- ## 
+
+- ## 
+
+- ## 
+
+- ## [voxi能写入小白卡吗？ - LINUX DO _202607](https://linux.do/t/topic/2668910)
+- 可以写，小白卡挺好用的，我沃达丰 lyca 都是小白卡
+
+- 能写入，我刚写入成功，VOXI 得设置 APN。
+
+- 如果需要拉起 wifi calling 的话，就 ios 拉，好拉，安卓死难拉。。写卡的话推荐安卓，直接下载 EasyEUICC 官方网站 ，然后扫码写入就行
+
+- ## [小白卡写入不了voxi - LINUX DO _202612](https://linux.do/t/topic/3413305)
+分享一下我的翻车经历：之前薅过 Vodafone UK 的 £0 eSIM，写进了 pdd 买的小白卡。最近开 VOXI，扫码下载直接报错 8.8.2 / 3.8 Security configuration - Refused，认证阶段就被拒，profile 根本没开始下载。删掉旧 Vodafone profile 没用，找 VOXI 客服重发了新二维码，还是同一个错误。
+
+查下来应该 EID 被 Vodafone 系拉黑了。我的小白卡是东信和平的，EID 前缀 89086030。薅过 £0 的 EID 会被记小本本，VOXI 是 Vodafone 子品牌，风控互通，所以写不进去。giffgaff 等其他运营商的 profile 不受影响。
+
+解决办法只有换卡换 EID，新卡避开东信和平段，认准 89034011（Valid）、89033023/24（Thales/IDEMIA）这类。提醒一句：打算长期用 VOXI/Vodafone 的，别拿主力卡的 EID 去薅 £0，封了救不回来。
+
+- 换个卡，我之前才写入的可以正常使用
+
+- 会不会是写入软件的问题？我用的 easyeuicc 是能正常写入 voxi 的
+
 - ## [各位用voxi的大佬都是用的什么的esim实体卡 _202609](https://www.nodeseek.com/post-928234-1)
 PDD买的小白卡，添加esim提示esim芯片错误，也是心累了，root了也没效果。
 所以想问问各位大佬都用的是啥
@@ -171,11 +199,19 @@ PDD买的小白卡，添加esim提示esim芯片错误，也是心累了，root�
 
 - esim.gg，19.8r/张的卡，容量430kb
 - 就是这个esim.gg， 既可以用它家的号（我看它好像是个运营商），也可以把别家的号往它家的卡里写吗？
-  - 可以啊，它是esim实体卡，可以写其他我esim的， 我写giffgafd、voxi、ctexcel、cmlink、lebara都没问题
+  - 可以啊，它是esim实体卡，可以写其他我esim的， 我写giffgaff、voxi、ctexcel、cmlink、lebara都没问题
 
 - 这个卡便宜的让人难以置信，跟那些20+美元的卡比起来，除了容量小，还有哪些缺陷？别的卡是U盘，它是光盘？
   - 芯片是国产的，东信和平，有些特殊的运营商不支持，但是大部分都没问题
 - 我的失败就是因为国产芯片，换成日本的好像就OK了。也不报错了
+
+- ## [eSIM小白卡+VOXI，一次满足你对外区eSIM的使用需求 _202506](https://www.nodeseek.com/post-375125-1)
+小白卡售价：￥35💵，包邮🚚，卡有问题支持7天售后🔧。
+VOXI成品：￥50💳，收取的是提供的EDU和信用卡验证💳+人工注册的费用，直接扫码食用📲。
+小白卡可以在安卓手机📱通过EasyEUICC APK写卡和切卡🔄。iOS暂不支持切卡，但可以写卡后正常使用
+
+下周应该会有支持stk的卡到了，到时苹果可以切卡，但价格会稍贵一点。需要的也可以等等。
+
 # discuss-payment-voxi
 - 充话费
   - https://www.voxi.co.uk/account/payment
@@ -318,7 +354,7 @@ https://vestapay.vodafone.co.uk/VodafoneUKMobileWebUI/UI?ACTION=AT
 - ## [Voxi可使用招行visa支付 - LINUX DO _202610](https://linux.do/t/topic/3029322)
   - 今天在社区没搜到关于是否 Voxi 电话卡能用招行 visa 支付的准确答案，楼主自己成功后做记录顺便给大家验证确实可行
 
-# discuss-selling/customer
+# discuss-selling/customer-support
 - ## 
 
 - ## 
@@ -335,9 +371,54 @@ https://vestapay.vodafone.co.uk/VodafoneUKMobileWebUI/UI?ACTION=AT
 
 - ## 
 
-- ## 
+- ## [VOXI 新号 WhatsApp 接不了码，找客服换号，记录一下折腾过程 - LINUX DO _202612](https://linux.do/t/topic/3417437)
+前几天开的 VOXI eSIM，装在美版 SE3 上，漫游中国移动，Wi-Fi Calling 也拉起来了，显示 Vodafone UK Wi-Fi。
 
-- ## 
+奇怪的是 Telegram 注册秒收码，WhatsApp 就是收不到。第一天没收到，第二天再试直接提示等几小时。我就忍了一天没碰，Wi-Fi Calling 也开着，结果第三天打开还是提示 “最近尝试过连接，22 小时后再试”。这下感觉不是我操作的问题了，应该是这个号被前任主人用过，被 WhatsApp 标记了。
+
+搜了下论坛，看到有佬也是 GPT 和 WhatsApp 都接不了码，找客服换号后秒接，就决定趁现在只绑了 Telegram、还没绑重要账号，赶紧换。
+
+过程大概是这样：
+
+客服页一开始是机器人，要发几次 agent 才转人工，转过去还会让你点一下确认自己是真人。人工上来问注册姓名，又问了 PIN 的第 2 位和第 4 位，核身完就开始办了。
+
+我提前确认了三件事：免费、余额套餐和暂停状态不变、还是同一张 eSIM 不用重新扫码。客服都确认了，还说其他都不变只更新号码。
+
+比较意外的是客服给了两个可用号码让我选，我选了数字比较随机的那个。确认旧号永久删除找不回来之后就提交了，中间信号从 Wi-Fi Calling 跳到无服务，过一会变成中国联通漫游。
+
+现在的情况是：客服说新号已经在账户生效，但系统更新最多要 24 小时，服务才完全正常。手机设置里还是显示旧号码，客服说不会自动更新，要自己手动改；拨 *#100# 也显示不出新号码，不知道为什么。VOXI 发的短信我收到了，但我给自己新号发短信、另一台手机给新号发，都没成功，客服让我开关飞行模式试了。
+
+另外客服说一年可以免费换三次，还给了聊天参考号，明天不行可以报新号码或者参考号再联系。
+
+我打算等满 24 小时，明晚再试一次 WhatsApp，不敢连点怕又进冷却。
+
+想问问有经验的佬：
+
+换号后真的要等 24 小时才能正常接码吗，还是现在就能试？
+设置里显示旧号、*#100# 查不到新号，正常吗？
+Telegram 还绑在旧号上，迁号有什么要注意的？
+Wi-Fi Calling 换号后需要重新拉吗？
+
+- 我记得我的好像半小时左右就生效了。可以去 voxi 官网登录，上面的号码变成新号码就是更换成功了，这时候就可以正常接码了
+
+- 不能接码更可能是 ip 时区语言这些被 app 风控了
+  - 我也碰到了一样的问题。更换号码之前和更换号码之后是相同环境，但是换完号码就可以接了。
+有些号码确实是有问题，可能是以前有人用过的
+
+- 我刚激活也是遇到这个问题，whatsapp 接收短信提示 22 小时后再试
+
+- ## [VOXI 选了 eSIM 却变成实体卡，找客服补发 eSIM 成功记录 - LINUX DO _202612](https://linux.do/t/topic/3408130)
+昨晚用首月免费码下了 VOXI £10 套餐，实付 £0。我印象中结账选的是 eSIM，完成页也提示查邮箱激活 eSIM，但等了十几个小时，只有订单、注册、协议和 Plan Summary 四封邮件，没有 eSIM 二维码邮件；合同里还写着 VOXI Triple SIM 和次日配送。登录又要往 VOXI 号码发 OTP，卡没到手根本收不到，死循环。
+
+今天下午等英国客服上班后找在线客服。机器人先问姓名、电话、邮箱，还问是否需要聊天记录、是否有特殊需求、是不是真人、是不是现有客户。我不知道分配的 VOXI 号码，就说明没收到 eSIM、请按订单号查；特殊需求选 No，真人选 I am a person，现有客户选 Yes，之后转到真人客服。
+
+真人接入后，我一次性说明：订单号、昨天下单、£10 套餐首月免费实付 £0、选了 eSIM 但十几小时没收到二维码、合同却写实体 Triple SIM、OTP 收不到，请确认订单类型并重发二维码，不要取消订单。客服核身时问了注册姓名、安全 PIN 的部分数字和注册邮箱，核对通过后查出：这单在系统里确实是实体 SIM。
+
+我回复说自己选的是 eSIM、收不到也用不了实体卡、没 OTP 也登录不了自己转换，请在同一账号上转 eSIM 并把二维码发到邮箱，保留号码、套餐和首月免费，不要取消订单。客服先推了一句 “订单是你那边下的”，但紧接着说 Let me get you the eSIM for this order now，让我等 3-4 分钟。
+
+几分钟后客服说已提交 eSIM 订单（I have raised the order），二维码邮件 15 分钟到 24 小时内到，装好后拨 *#100# 看号码；还确认没付款的话首月免费。实际上对话结束没几分钟，Here’s how to set up your eSIM 邮件就到了。
+
+经验：VOXI 完成页写 eSIM 不代表系统里一定是 eSIM，合同写 Triple SIM 就要警惕；超过十几小时没二维码邮件别干等，也别取消重下（免费码可能作废），直接找客服要求同账号补 eSIM，并明确说不要取消订单。
 
 - ## [下单了 voxi 卡，没有收到带有二维码的邮件。是要等几天吗 _202611](https://www.nodeseek.com/post-1071762-1)
 - esim 5分钟左右下卡 没收到可能是邮箱填错或者选成sim了
@@ -428,7 +509,7 @@ voxi@complete-order.com
 - ## 
 
 - ## [[出] 英国 VOXI eSIM 免费开卡优惠码｜坛友可特价购买 6R 一个 - V2EX _202609](https://v2ex.com/t/1244751)
-  - [GG小铺 ](https://shop.ggtop.top/)
+  - [GG小铺 ](https://shop.ggtop.top/)  , 不活跃, 已售完
   - https://t.me/tgdaikai_bot
   - 下单时请点击 「发送到邮箱」，随后提交订单，不要选择「直接下载」。
   - 通过邮箱打开 eSIM PDF 文件时，需要输入出生日期作为密码，格式为 DDMMYYYY （日月年）。例如：2026 年 1 月 1 日，密码为 01012026。
@@ -443,8 +524,12 @@ voxi@complete-order.com
   - [hentai的用户空间 ](https://www.nodeseek.com/space/4634#/discussions)
   - https://t.me/nshentai_pmbot
 
-- ## [出一个voxi uk eSIM成品号，可用于接码chatgpt(codex)等主流海外订阅服务 - LINUX DO _202610](https://linux.do/t/topic/3037312)
-  - https://wzyp.cn/shop/faka
+- ## 🛒 [24.5持续出VOXI成品未拉wificall 自动交付 也可以私信或tg私信 _202612](https://www.nodeseek.com/post-1152546-1)
+  - https://shop.lolicom.cv/
+  - http://t.me/maokade_bot
+
+- ## 🛒 清秋 [voxi成品号 _202608](https://www.nodeseek.com/post-882923-1)
+  - 发货格式：邮箱----密码----客户端ID----刷新令牌----生日DDMMYYYY----voxi密码----生日----PIN----密保问题----密保答案----LPA
 
 - ## 🛒📌 ccy136 [VOXI 英国 eSIM 代订阅服务（明盘 / 现场一手注册） _202612](https://www.nodeseek.com/post-1097456-1)
   - 交付标准：你的邮箱收到 VOXI 官方发送的含 eSIM 邮件，即视为注册成功
@@ -506,12 +591,9 @@ APN：payg.talkmobile.co.uk
 - 购买前请确认设备条件
 请确保手机无运营商网络锁，并确认自身具备原生 eSIM 或实体写卡（小白卡/读卡器）条件。
 
-- ## 🛒 传家宝机主 [长期出voxi eSIM UK 优惠码、成品号（含已拉好Wificalling），内附voxi 全系列教程 _202611](https://www.nodeseek.com/post-1071798-1)
-  - [VOXI eSIM UK 英国相关教程汇总｜注册、开通、携号转网、无信号、充值、WiFi Calling、接码、保号等（附上voxi优惠码和成品号购买入口） _202611](https://www.nodeseek.com/post-1041920-1)
-
 - ## 🛒 leida  [✨ VOXI 英国 eSIM｜首月 0 元｜国内漫游免费收短信｜已激活成品号 / 代下单 / 6RMB VOXI优惠码 _202612](https://www.nodeseek.com/post-1098208-1)
-
-- [VOXI 英国 eSIM｜首月 0 元｜国内漫游免费收短信｜已激活成品号 / 代下单 / 6RMB优惠码 _202611](https://www.nodeseek.com/post-1053717-1)
+  - 需要 tg 联系购买
+  - https://t.me/leida05_bot
 
 🎟️ 首月 0 镑优惠码	7 元(ns用户6元)	仅提供优惠码，需自行选择10镑套餐完成下单
 📱 带 4 成品号	25 元	电话号码中含数字 4，通过 NodeSeek 官方邮箱转移
@@ -521,10 +603,18 @@ APN：payg.talkmobile.co.uk
 - 
 - 
 
+- ## 🛒 传家宝机主 [长期出voxi eSIM UK 优惠码、成品号（含已拉好Wificalling），内附voxi 全系列教程 _202611](https://www.nodeseek.com/post-1071798-1)
+  - [VOXI eSIM UK 英国相关教程汇总｜注册、开通、携号转网、无信号、充值、WiFi Calling、接码、保号等（附上voxi优惠码和成品号购买入口） _202611](https://www.nodeseek.com/post-1041920-1)
+  - [AI事多的小店 - 链动小铺  ](https://wzyp.cn/shop/faka)
+
 - ## 🛒 kevinlaw [长期出：15块/个voxi优惠码、35块/个voxi成品号，目前GG（giffgaff）被封后 ESIM的不二之选！可用于chatgpt(codex)等主流服务接码！附注册、扫码、Wifi Calling、转移详细开通教程 _202607](https://www.nodeseek.com/post-847659-1)
   - [AI事多的小店 - 链动小铺 ](https://wzyp.cn/shop/faka)
 
+- [出一个voxi uk eSIM成品号，可用于接码chatgpt(codex)等主流海外订阅服务 - LINUX DO _202610](https://linux.do/t/topic/3037312)
+  - https://wzyp.cn/shop/faka
+
 - ## 🛒 doplus [【长期】🇬🇧 VOXI英国eSIM｜首月免单｜成品号/代下单｜现货秒发｜保号收验证码 _202610](https://www.nodeseek.com/post-980739-1)
+  - [云上商店的小店 - 链动小铺 ](https://wzyp.cn/shop/doplus)
   - 学生优惠码+详细教程 ¥7（NS）/ ¥8：适合动手能力强、有外币支付渠道
   - 学生免单优惠码24小时自动发货 点击进入（自动店 ¥10，半夜下单不用等我）
   - 代下单eSIM成品 ¥25：你提供信息，我下单，你扫码激活；适合无外币支付渠道
@@ -698,7 +788,36 @@ Vodafone PAYG： 标准预付费卡。然后PAYG还分 Simply（即用即付，�
 
 - ## 
 
-- ## 
+- ## 无信号的解决方案 [[已出] 45出一个带5镑余额VOXI成品号(eSIM) 改邮出 _202607](https://www.nodeseek.com/post-802588-1)
+配置接入点（APN）
+为了确保能正常收发短信，你需要配置 APN。
+iPhone 用户：
+进入 设置 → 蜂窝网络 → 选择 VOXI 这张卡
+点击 蜂窝数据网络
+然后按照下面的内容填写：
+详细配置内容：
+名称： Talkmobile PAYG
+APN: payg.talkmobile.co.uk
+用户名： wap
+密码： wap
+MMSC: http://mms.talkmobile.co.uk/servlets/mms
+彩信代理/MMS Proxy: 212.183.137.12
+彩信端口/MMS Port: 8799
+APN 类型：default, supl, mms
+
+安卓用户：
+1、进入 设置 → 网络和互联网 → SIM 卡 → 接入点名称（APN）
+2、新建 APN，填写以下信息：
+详细配置内容：
+名称： Talkmobile PAYG
+APN: payg.talkmobile.co.uk
+用户名： wap
+密码： wap
+MMSC: http://mms.talkmobile.co.uk/servlets/mms
+彩信代理/MMS Proxy: 212.183.137.12
+彩信端口/MMS Port: 8799
+APN 类型：default, supl, mms
+3、保存并选择这个 APN
 
 - ## [有偿求拼一个长期能wifi calling的长期UK车，esim是Three UK和VOXI UK - eSIM 奶昔论坛 _202608](https://forum.naixi.net/thread-15040-1-1.html)
   - 求拼一个长期能wifi calling的长期UK车，esim是Three UK和VOXI UK，这个wifi calling太他妈难了
