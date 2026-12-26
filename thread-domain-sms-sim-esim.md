@@ -707,7 +707,15 @@ iPhone 14（美版）及之后机型
 
 - ## 
 
-- ## 
+- ## 💡 原来 iPhone 的 Wi-Fi Calling，根本不需要连 Wi-Fi 也能用！
+- https://x.com/JBCCKDE/status/2136369461980725320
+苹果双卡手机竟然还藏着一个很多人不知道的功能。
+哪怕你的美国卡一格信号都没有，也可以借用国内手机卡的 4G、5G 流量，实现 Wi-Fi Calling。
+相当于国内卡负责提供网络，美国卡负责接打电话。
+
+- 这招叫 Wi-Fi Calling over Cellular，出门在外收美国银行验证码和接电话真好用，不过国内实操有两个前提很多人容易卡住
+
+一个是得选支持 Wi-Fi Calling 的真实运营商号段比如 Ultra 紫卡或者 Tello，普通 VoIP 号段不支持而且绑美国银行容易被拒，另一个是首次开启前记得先去运营商后台把 E911 紧急地址填好，碰到国内网络连不上境外认证网关时可能还得配合干净网络环境才能点亮
 
 - ## 💡🤔 [【实测】绕过新西兰本土基站首登限制：读卡器 + NekokoLPA 2 软件 Wi-Fi Calling 成功激活 2degrees eSIM - LINUX DO _202612](https://linux.do/t/topic/3371417)
 - 新西兰 2degrees Prepay eSIM（首月 NZD 8 套餐，线上免护照可下单）写进手机后，虽然在国内不挑定位就能亮起原生 2degrees WiFi Calling，但账号后台会死锁在 Pre-Use / SIM pending activation 状态

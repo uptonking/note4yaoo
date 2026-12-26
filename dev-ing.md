@@ -354,15 +354,55 @@ npx -y @tencent-weixin/openclaw-weixin-cli install
   - 注册微信号
   - 办护照: ¥120
   - 小白卡备货: ¥120
+  - estk plus的EID更像苹果 ~ 116
   - 支付卡备用: bybit, krak
+  - voxi话费代充储备金
 
 - card
+  - 准备 iphone se2, 用于减少 voxi 激活或客服要求提供时的风控
+  - 准备更多 bybit
   - azure: outlook client id
   - gate需要10u
   - [Roogoo虚拟卡：仅需身份证，零开卡费，跨境支付新选择 _202603](https://www.nodeseek.com/post-641888-1)
     - 首张卡片完全免收开卡费，但需要预存至少10USDT（约10美元）用于激活卡片, 激活后可直接用于消费
   - savo: 新加坡卡bin--注意费率坑点
   - gopay: 90+$5, 似乎拉闸了?
+
+## 1226
+
+terryhowell@aichorage.dpdns.org ---- 下错单， 下成实体卡了
+
+## 1225
+
++44 7423369572 , 7x2 336 xxx2
++44 7423479778 , 74 234 79778 , 234/789相邻数字多, 顶级
+
++44 7423365514 , 7xx 33x 55xx , 2个对子, 人上人
++44 7774061753 , 777
++44 7423343858 , 742 33x 38x8, 2个8, 很多3, 人上人 
+
+juliepeters@aichorage.dpdns.org
+sophiamedina@aichorage.dpdns.org
+dwightgeorge@aichorage.dpdns.org
+
+amberspencer@szlottery.eu.org
+amandajacobs@szlottery.eu.org
+jennyalexander@szlottery.eu.org
+
+佬, 今天是周末和圣诞活动, 很多号可以选, 看上了哪个你可以先选, 我睡醒了起来就处理, 佬先选然后晚上我才会发帖让坛友们选 🌹
+
+voxisurf261225
+https://cdn.nodeimage.com/i/Ll7kSfnMqLUnOgGu92FwDXZKjs7tc8Wo.webp
+
++44 7867795397 , 786 779 xx97 , 无4, 很多7/9, 人上人
++44 7350562275 , 735 x56 22x5 , 无4, 很多5, 顶级
++44 7350793339 , 735 xx9 3339 , 无4, 顺口, 夯
++44 7350572483 , 735 x57 
++44 7770925731 , 777 xxx x7x1 , 无4, 人上人
+
+My voxi eSIM installation failed when i tried to install, i tried several times. The original QR code is now invalid. Could you please send me a new eSIM QR code?
+My Email: georgebishop@szlottery.eu.org
+My Name: George Bishop
 
 ## 1223
 
