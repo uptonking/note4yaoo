@@ -349,13 +349,13 @@ npx -y @tencent-weixin/openclaw-weixin-cli install
   - ?
 
 - recheck
+  - 支付卡备用: bybit, krak
   - 1206: boc 2233  
   - 1225: 海创账号解绑tg
   - 注册微信号
   - 办护照: ¥120
   - 小白卡备货: ¥120
   - estk plus的EID更像苹果 ~ 116
-  - 支付卡备用: bybit, krak
   - voxi话费代充储备金
 
 - card
@@ -368,11 +368,86 @@ npx -y @tencent-weixin/openclaw-weixin-cli install
   - savo: 新加坡卡bin--注意费率坑点
   - gopay: 90+$5, 似乎拉闸了?
 
+Order number: VOX-0001000060992694
+terryhowell@aichorage.dpdns.org
+Your temporary VOXI mobile number is: 447799809872  
+
+## 1227
+
++44 7464577056 , 74645 77x56
++44 7407665716 , 7xx 766 x7x6 , 押韵的6, 人上人
++44 7407249973 , 7xx 7xx 997x
++44 7423529432 , 7x2 xx2 xxx2, 押韵的2, 顶级
+
++44 7348228358
+
+douglasmoreno@aichorage.dpdns.org
+elizacarroll@aichorage.dpdns.org
+marthalawson@aichorage.dpdns.org
+rebeccasutton@aichorage.dpdns.org
+
+- voxi_pro_ldo_chenke
+邮箱(Email)：  chenkezzzzz@protonmail.com
+名(First Name)： Kris
+姓(Last Name)： Chen
+生日(YYYY-MM-DD)： 2005-07-25 (年-月-日)
+官网临时密码： 11233211tT..
+临时 4 位安全 PIN：1479
+密保答案（选其一即可）：
+第一只宠物： Bobby
+
 ## 1226
 
-terryhowell@aichorage.dpdns.org ---- 下错单， 下成实体卡了
++44 7464570688 , 74645x, 688, 人上人
++44 7464577908 , 74645 779x8
++44 7423440163 , 74 2344 
+
+jennifersullivan@aichorage.dpdns.org
+josebailey@aichorage.dpdns.org
+lonnieandrews@aichorage.dpdns.org
+
+- terryhowell@aichorage.dpdns.org ---- 下错单， 下成实体卡了
+447799809872
+
+I bought a voxi esim at official website on Dec 25. 
+Order number: VOX-0001000060992694
+But I did not get the email for voxi esim QR Code. It seems that my order was a physical sim.
+But I want a esim. And i cannot receive the delivery at the address.
+Could you please keep this voxi order, convert it to esim, and send the esim QR code to my email?
+
+My Email: terryhowell@aichorage.dpdns.org
+My Name: Terry Howell
+
+- joelfoster@szlottery.eu.org ---- 下错单， 下成实体卡了
+447350555794
+I ordered a voxi esim on Dec 17 or 18. 
+Order number: VOX-0001000060795292
+But I did not get the email for voxi esim QR Code. It seems that my order was a physical sim.
+But I want a esim. And i cannot receive the delivery at the address.
+Could you please keep this voxi order, convert it to esim, and send the esim QR code to my email?
+
+My info:
+joelfoster@szlottery.eu.org
+Joel Foster
+
+------
+
+与客服对线后， 客服先是给我开了vodafone的同款套餐， 询问后发现大陆无法激活， 后面就取消套餐， 给我 voxi esim 了
+
+Unfortunately you can not receive any esim with the same number until you have your physical sim card with you as part of security reasons as to issue you a new esim we have to send code first to the physical sim card and then we can issue the new esim
+
+5:27 PM
+Business said
+Unless we can not.
+
+5:27 PM
+Business said
+We are offering you a new esim with the same benefits and 1 month Free plan immedately.
 
 ## 1225
+
++44 7425229896 , 742 x22 9x9x , 很多2, 隔位9
++44 7350555794 , 735 055 5xxx, 555很多5, 人上人
 
 +44 7423369572 , 7x2 336 xxx2
 +44 7423479778 , 74 234 79778 , 234/789相邻数字多, 顶级
