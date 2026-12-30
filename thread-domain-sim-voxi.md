@@ -524,9 +524,9 @@ voxi@complete-order.com
   - [hentai的用户空间 ](https://www.nodeseek.com/space/4634#/discussions)
   - https://t.me/nshentai_pmbot
 
-- ## 🛒 [24.5持续出VOXI成品未拉wificall 自动交付 也可以私信或tg私信 _202612](https://www.nodeseek.com/post-1152546-1)
-  - https://shop.lolicom.cv/
+- ## 🛒 [Moca猫卡 · 英国 VOXI eSIM 成品号 / 英国电话卡 自动发货 ](https://shop.lolicom.cv/)
   - http://t.me/maokade_bot
+  - https://x.com/Mufumoca/status/2137205818932228367
 
 - ## 🛒 清秋 [voxi成品号 _202608](https://www.nodeseek.com/post-882923-1)
   - 发货格式：邮箱----密码----客户端ID----刷新令牌----生日DDMMYYYY----voxi密码----生日----PIN----密保问题----密保答案----LPA
@@ -615,6 +615,8 @@ APN：payg.talkmobile.co.uk
 
 - ## 🛒 doplus [【长期】🇬🇧 VOXI英国eSIM｜首月免单｜成品号/代下单｜现货秒发｜保号收验证码 _202610](https://www.nodeseek.com/post-980739-1)
   - [云上商店的小店 - 链动小铺 ](https://wzyp.cn/shop/doplus)
+  - https://x.com/hbsion
+  - https://t.me/voxicn
   - 学生优惠码+详细教程 ¥7（NS）/ ¥8：适合动手能力强、有外币支付渠道
   - 学生免单优惠码24小时自动发货 点击进入（自动店 ¥10，半夜下单不用等我）
   - 代下单eSIM成品 ¥25：你提供信息，我下单，你扫码激活；适合无外币支付渠道

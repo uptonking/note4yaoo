@@ -372,6 +372,56 @@ Order number: VOX-0001000060992694
 terryhowell@aichorage.dpdns.org
 Your temporary VOXI mobile number is: 447799809872  
 
+## 1230
+
++44 7387493875 , 73874 9 3875 , 多个387
++44 7464581834 , 74645  8x834 , 2个8
++44 7423363549 , 7xx 33x 3xxx , 多段3开头
+
+armandopowell@aichorage.dpdns.org
+callummiller@aichorage.dpdns.org
+landonmartin@aichorage.dpdns.org
+
+## 1229
+
++44 7799809872 , 7799 809 872 , 无4, 对7, 对9, 多段8开头, 夯
+
++44 7884067026 , 788 xx6 7xx6 , 788开头, 押韵的6
++44 7423345597 , 7xx 334 55xx , 2个对子, 顺子345
++44 7407018286 , 7xx 7xx 8x86 , 很顺口, 2个7, 很多8/6
++44 7423441379 , 74 2344 13xx , 顺子234
+
+- voxi-bybit 🐛
+
+To help prevent fraud, you’ve reached the maximum number of orders allowed. Please see our Terms and Conditions for more information.
+
+## 1228
+
+- pro_voxi_ldo_wohoo
+7337131056
+
+邮箱 (Email)： icefox21@gmail.com
+名 (First Name)：hoo
+姓 (Last Name)： Wo
+生日 (YYYY-MM-DD)： 1983-02-14 (年 - 月 - 日)
+官网临时密码： 11233211tT..
+英国地址： Flat 4, 18 Oxford Road, Manchester, M1 5QA
+密保答案（选其一即可）：
+出生城市： Heaven
+第一只宠物： lucky
+母亲姓氏： Swift
+
+- pro_voxi_tg_liangxl
+7464578739
+
+邮箱(Email)：xl7330751@gmail.com
+名(First Name)：Xiaolong
+姓(Last Name)：Liang
+生日：2002/9/1
+官网临时密码：你帮我随便设个临时的，我拿到卡自己改
+英国地址：你帮我随便填一个英国真实地址
+密保答案：第一张宠物:黑豆，英文名（heidou）
+
 ## 1227
 
 +44 7464577056 , 74645 77x56
@@ -392,7 +442,6 @@ rebeccasutton@aichorage.dpdns.org
 姓(Last Name)： Chen
 生日(YYYY-MM-DD)： 2005-07-25 (年-月-日)
 官网临时密码： 11233211tT..
-临时 4 位安全 PIN：1479
 密保答案（选其一即可）：
 第一只宠物： Bobby
 
@@ -413,10 +462,14 @@ I bought a voxi esim at official website on Dec 25.
 Order number: VOX-0001000060992694
 But I did not get the email for voxi esim QR Code. It seems that my order was a physical sim.
 But I want a esim. And i cannot receive the delivery at the address.
+I asked voxi support on Dec 25. You told me to contact you to convert my physical sim to esim after 2 days. 
+So today could you please send the voxi esim QR code for 447799809872 to my email?
+
 Could you please keep this voxi order, convert it to esim, and send the esim QR code to my email?
 
-My Email: terryhowell@aichorage.dpdns.org
-My Name: Terry Howell
+My info: 
+terryhowell@aichorage.dpdns.org
+Terry Howell
 
 - joelfoster@szlottery.eu.org ---- 下错单， 下成实体卡了
 447350555794
@@ -637,7 +690,6 @@ jefferybaker@szlottery.eu.org
 姓 (Last Name)： Yang
 生日 (DD/MM/YYYY)：25/07/2005（2005 年 7 月 25 日）
 官网临时密码：Hello1532598158.
-临时 4 位安全 PIN：3770
 密保答案（按官网实际下拉项选其一即可）：
 出生城市： Bristol
 第一只宠物： Milo
