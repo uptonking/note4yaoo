@@ -350,17 +350,13 @@ npx -y @tencent-weixin/openclaw-weixin-cli install
 
 - recheck
   - 支付卡备用: bybit, krak
-  - 1206: boc 2233  
-  - 1225: 海创账号解绑tg
   - 注册微信号
-  - 办护照: ¥120
-  - 小白卡备货: ¥120
   - estk plus的EID更像苹果 ~ 116
   - voxi话费代充储备金
+  - 100左右iphone用于支付
 
 - card
   - 准备 iphone se2, 用于减少 voxi 激活或客服要求提供时的风控
-  - 准备更多 bybit
   - azure: outlook client id
   - gate需要10u
   - [Roogoo虚拟卡：仅需身份证，零开卡费，跨境支付新选择 _202603](https://www.nodeseek.com/post-641888-1)
@@ -368,28 +364,12 @@ npx -y @tencent-weixin/openclaw-weixin-cli install
   - savo: 新加坡卡bin--注意费率坑点
   - gopay: 90+$5, 似乎拉闸了?
 
-Order number: VOX-0001000060992694
-terryhowell@aichorage.dpdns.org
-Your temporary VOXI mobile number is: 447799809872  
-
 ## 1230
 
-+44 7387493875 , 73874 9 3875 , 多个387
-+44 7464581834 , 74645  8x834 , 2个8
-+44 7423363549 , 7xx 33x 3xxx , 多段3开头
-
-armandopowell@aichorage.dpdns.org
-callummiller@aichorage.dpdns.org
-landonmartin@aichorage.dpdns.org
+voxisurf261231
+https://cdn.nodeimage.com/i/cHFYmnrmfLrfNI7lPT7huhOV6U5BjQCB.webp
 
 ## 1229
-
-+44 7799809872 , 7799 809 872 , 无4, 对7, 对9, 多段8开头, 夯
-
-+44 7884067026 , 788 xx6 7xx6 , 788开头, 押韵的6
-+44 7423345597 , 7xx 334 55xx , 2个对子, 顺子345
-+44 7407018286 , 7xx 7xx 8x86 , 很顺口, 2个7, 很多8/6
-+44 7423441379 , 74 2344 13xx , 顺子234
 
 - voxi-bybit 🐛
 
@@ -398,65 +378,19 @@ To help prevent fraud, you’ve reached the maximum number of orders allowed. Pl
 ## 1228
 
 - pro_voxi_ldo_wohoo
-7337131056
-
-邮箱 (Email)： icefox21@gmail.com
-名 (First Name)：hoo
-姓 (Last Name)： Wo
-生日 (YYYY-MM-DD)： 1983-02-14 (年 - 月 - 日)
-官网临时密码： 11233211tT..
-英国地址： Flat 4, 18 Oxford Road, Manchester, M1 5QA
-密保答案（选其一即可）：
-出生城市： Heaven
-第一只宠物： lucky
-母亲姓氏： Swift
+733713 
 
 - pro_voxi_tg_liangxl
-7464578739
-
-邮箱(Email)：xl7330751@gmail.com
-名(First Name)：Xiaolong
-姓(Last Name)：Liang
-生日：2002/9/1
-官网临时密码：你帮我随便设个临时的，我拿到卡自己改
-英国地址：你帮我随便填一个英国真实地址
-密保答案：第一张宠物:黑豆，英文名（heidou）
+746457 
 
 ## 1227
 
-+44 7464577056 , 74645 77x56
-+44 7407665716 , 7xx 766 x7x6 , 押韵的6, 人上人
-+44 7407249973 , 7xx 7xx 997x
-+44 7423529432 , 7x2 xx2 xxx2, 押韵的2, 顶级
-
-+44 7348228358
-
-douglasmoreno@aichorage.dpdns.org
-elizacarroll@aichorage.dpdns.org
-marthalawson@aichorage.dpdns.org
-rebeccasutton@aichorage.dpdns.org
-
 - voxi_pro_ldo_chenke
-邮箱(Email)：  chenkezzzzz@protonmail.com
-名(First Name)： Kris
-姓(Last Name)： Chen
-生日(YYYY-MM-DD)： 2005-07-25 (年-月-日)
-官网临时密码： 11233211tT..
-密保答案（选其一即可）：
-第一只宠物： Bobby
 
 ## 1226
 
-+44 7464570688 , 74645x, 688, 人上人
-+44 7464577908 , 74645 779x8
-+44 7423440163 , 74 2344 
-
-jennifersullivan@aichorage.dpdns.org
-josebailey@aichorage.dpdns.org
-lonnieandrews@aichorage.dpdns.org
-
 - terryhowell@aichorage.dpdns.org ---- 下错单， 下成实体卡了
-447799809872
+4477998 
 
 I bought a voxi esim at official website on Dec 25. 
 Order number: VOX-0001000060992694
@@ -472,7 +406,7 @@ terryhowell@aichorage.dpdns.org
 Terry Howell
 
 - joelfoster@szlottery.eu.org ---- 下错单， 下成实体卡了
-447350555794
+44735055
 I ordered a voxi esim on Dec 17 or 18. 
 Order number: VOX-0001000060795292
 But I did not get the email for voxi esim QR Code. It seems that my order was a physical sim.
@@ -499,62 +433,14 @@ We are offering you a new esim with the same benefits and 1 month Free plan imme
 
 ## 1225
 
-+44 7425229896 , 742 x22 9x9x , 很多2, 隔位9
-+44 7350555794 , 735 055 5xxx, 555很多5, 人上人
-
-+44 7423369572 , 7x2 336 xxx2
-+44 7423479778 , 74 234 79778 , 234/789相邻数字多, 顶级
-
-+44 7423365514 , 7xx 33x 55xx , 2个对子, 人上人
-+44 7774061753 , 777
-+44 7423343858 , 742 33x 38x8, 2个8, 很多3, 人上人 
-
-juliepeters@aichorage.dpdns.org
-sophiamedina@aichorage.dpdns.org
-dwightgeorge@aichorage.dpdns.org
-
-amberspencer@szlottery.eu.org
-amandajacobs@szlottery.eu.org
-jennyalexander@szlottery.eu.org
-
 佬, 今天是周末和圣诞活动, 很多号可以选, 看上了哪个你可以先选, 我睡醒了起来就处理, 佬先选然后晚上我才会发帖让坛友们选 🌹
 
 voxisurf261225
 https://cdn.nodeimage.com/i/Ll7kSfnMqLUnOgGu92FwDXZKjs7tc8Wo.webp
 
-+44 7867795397 , 786 779 xx97 , 无4, 很多7/9, 人上人
-+44 7350562275 , 735 x56 22x5 , 无4, 很多5, 顶级
-+44 7350793339 , 735 xx9 3339 , 无4, 顺口, 夯
-+44 7350572483 , 735 x57 
-+44 7770925731 , 777 xxx x7x1 , 无4, 人上人
-
 My voxi eSIM installation failed when i tried to install, i tried several times. The original QR code is now invalid. Could you please send me a new eSIM QR code?
 My Email: georgebishop@szlottery.eu.org
 My Name: George Bishop
-
-## 1223
-
-+44 7423329854, 7xx 33x
-+44 7423341676, 7xx 33x x6x6
-+44 7407773290, 7xx 777 
-
-+44 7407883644, 7xx 788 xx44
-+44 7351984787, 7xx xx8 x7x7
-
-+44 7407479820, 7xx 7x7 
-
-+44 7407666378, 7xx 766 6xx8, 人上人
-+44 7407883834, 7xx 788 3x3x, 人上人
-
-## 1222
-
-+44 7407014317
-
-+44 7407489965
-leonardscott@szlottery.eu.org
-
-+44 7407523639
-pro_mancc
 
 ## 1221
 
@@ -575,45 +461,28 @@ My Name: Lola Morgan
   - Middle Ground: Solid, Viable, Balanced, Situational, Niche, Mid (mediocre/overrated)
   - Low Tier / Negative: Trash / Garbage, F-Tier, Underpowered (UP), Dead / Gutted (ruined by updates), Gimmicky, Clunky, Throw / Troll (actively hurting the team)
 
-+44 7554242829
-+44 7350537127
-
-+44 7407664510 , personal
-
-+44 7407426880 , 74x74x688x, 顺口, 顶级
-+44 7387458729 , 73x74x
-
 ## 1219
 
-7351828133
+735182 
 
 My voxi eSIM installation failed due to a network error. The original QR code is now invalid. Could you please send me a new eSIM QR code?
 My Email: sherylhale@szlottery.eu.org
 My Name: Sheryl Hale
 
 售后3
-+44  7770442614 sherylhale
++44  777044  sherylhale
 
 售后2
-+44  7584563853 michaelowens
++44  758456 michaelowens
 
 售后1
-+44  7884470268  kaylaberry
++44  78844   kaylaberry
 
 ## 1218
 
 - voxi开卖前先确认官网不是维护状态
 
 ## 1217
-
-7387511128
-emilybennett@szlottery.eu.org
-
-7884490037
-kellylawson@szlottery.eu.org
-
-7393730285
-sergiogeorge@szlottery.eu.org
 
 joelfoster@szlottery.eu.org
 下错单， 下成实体卡了
@@ -645,21 +514,10 @@ Please  recheck and show my 3 free .pp.ua domains and my added info.
   - 命运会站在你这边
   - 人的情绪是可以工业化生产的
 
-kateburke@szlottery.eu.org
-7766464142
-
-allielopez@szlottery.eu.org
-7585354924
-
 ## 1215
 
 - [五大常任理事国里，为啥只有中国没有海外飞地？ - 知乎 _202612](https://zhuanlan.zhihu.com/p/2030055695643566646)
   - 除了本土50个州，美国还拥有波多黎各、关岛、美属维尔京群岛、美属萨摩亚等有人居住的海外领地，以及贝克岛、豪兰岛、威克岛等大量太平洋无人岛礁。
-
-## 1214
-
-7392626457
-morrismcdonalid@szlottery.eu.org
 
 ## 1213
 
@@ -681,10 +539,7 @@ morrismcdonalid@szlottery.eu.org
   - 机型：iPhone 6s，2015 年 9 月发布，是苹果首款加入 3D Touch 和玫瑰金配色的机型。
   - 型号编码：开头 M 表示零售版，结尾 ZP/A 表示中国香港和澳门地区销售的版本。
 
-7464528071
-jefferybaker@szlottery.eu.org
-
-7391338236
+73913 
 邮箱： aajs96933@gmail.com
 名 (First Name)： Jiade
 姓 (Last Name)： Yang
@@ -695,47 +550,6 @@ jefferybaker@szlottery.eu.org
 第一只宠物： Milo
 母亲姓氏： Clark
 英国地址：Flat 4, 18 Oxford Road, Manchester, M1 5QA
-
-7346220872
-cecilcooper@szlottery.eu.org
-
-7770757209
-seanrichardson@szlottery.eu.org
-
-7346883241
-travisbaker@szlottery.eu.org
-
-7918554342
-lechen88588@gmail.com
-重新发号
-
-## 1212
-
-7350754073
-定制ldo01 hermess113
-lechen88588@gmail.com
-le chen 
-
-782xx1826
-定制ldo02 hollisk
-ya.dongxu13@gmail.com
-名 (First Name)： Liam
-姓 (Last Name)： Turner
-用户名 (Username)：hollisky
-
-779xx1486
-定制tg_th991 VOXI
-l182291864@gmail.com
-MAX LACK
-
-- 12日下午买bybit
-788xx7653
-barbchapman@szlottery.eu.org
-
-779xx4990
-nathanroberts@szlottery.eu.org
-
- ~~emmamontgomery@szlottery.eu.org~~ 
 
 ## 1211
 

@@ -2662,6 +2662,74 @@ Neverless 出来的是欧元，到港币有两种走法：欧元从 iFAST 原样
 
 ## 
 
+## 
+
+## 
+
+## 
+
+## 
+
+## [（提问） bybit怎么更换卡号 _202606](https://www.nodeseek.com/post-797817-1)
+
+- 正常情况下，挂失就能帮你换。我有个号一开始不懂，删卡就不给重开了
+
+- 我暂停了 然后直接验我地址 
+
+- 澳, 用得jp得ip
+
+## [兄弟们，bybit 换卡号需要挂失吗？ _202607](https://www.nodeseek.com/post-807966-1)
+
+- 是的 挂失直接换，但是相当于重新申请新卡，按照开卡的流程来风控，有概率让交地址证明
+
+- 我是bybit eu有这个提示 按着交了第一个，倒是没看到要交第二个
+这要求真的恶心人，风控也事多，地址证明交不上的话要是有别的卡，放生了算了；真没有就p一下或者找代付
+
+## [bybit删卡换卡经历 _202511](https://www.nodeseek.com/post-503707-1)
+
+官网上的规则说是虚拟卡每天可以换3次，每月可以换16次，但是实际上可能会触发风控。
+
+我之前的德区号隔的时间久一点换一次卡没啥事，都是秒换，累计换了10多次，之后连着几天换卡就风控了，联系客服才恢复正常。风控就要你提交kyc1的信息，提交了也不通过，还把实体卡冻结了，联系客服发工单就直接恢复了，也没额外提交信息。
+
+我另外的澳洲号不是显示实体卡关门了么，不知道虚拟卡是不是也关了一直不敢换卡，最近被盗刷了，一堆付款失败，我就直接去换卡了。当时直接显示卡申请被拒绝了，旧卡失效，新卡拒绝，我就去发工单了。发完没多久，我上去发现新的虚拟卡已经下来了，卡bin还是539900，然后看工单还是显示处理中也没有回复，可能是因为风控等级不高吧，系统自己解除了。
+
+- 绑微信了 都不敢随便换卡
+
+## [小红卡、bybit等虚拟卡的有效期都只有3年，到期了会怎么处理？ _202410](https://www.nodeseek.com/post-171901-1)
+
+- 相信我 3年以后 你不会用它 
+- 现在的u卡也有很多了，3年后不一定用红卡
+
+## [bybit快到期了怎么续卡 _202610](https://www.nodeseek.com/post-1005773-1)
+
+- 一般是自动续的。不过具体看交易所会不会给自动续 可以问下客服
+
+## [【请教】bybit快到期了如何续卡呢 _202511](https://www.nodeseek.com/post-492460-2)
+
+- 挂失换卡号，有效期自动刷新
+
+## 🤔 can i use bybit australia card and app for payment without adding google authenticator ? is google authenticator required for payment? i have added email, no phone number.
+
+- Short answer: You do not enter a Google Authenticator code for every individual card payment, but you cannot avoid adding 2FA altogether—Bybit requires Google 2FA to apply for, activate, and manage the Bybit Card, as well as to unlock key app payment/withdrawal functions.
+- Sending USDT to another Bybit user by UID requires Google Authenticator (2FA)—an email address alone is not enough.
+  - Internal Transfer (Crypto Withdrawal → Internal Transfer): When sending USDT to an unverified recipient UID, Bybit requires both an email verification code and a 6-digit Google Authenticator 2FA code to submit the transfer.
+  - The Only Way to Skip Entering 2FA Codes Repeatedly: Add the recipient's UID to your Withdrawal Address Book and verify it under Withdrawal Address Whitelist
+  - Bybit counts an internal transfer as a withdrawal, and its guide asks for both an email code and a Google Authenticator code
+  - Whitelisting: Withdrawals to whitelisted addresses skip Google 2FA and email checks. You may still need Authenticator to set this up.
+  - Bybit Pay: You can also send USDT by UID under Finance → Bybit Pay → Send.
+
+- Applying, Activating & Managing the Card (Google 2FA Required)
+  - Card Application: During the application process, Bybit explicitly prompts you to set up Google 2FA
+  - Card Activation & Security Actions: Activating a card and completing card security checks require both Email Verification and Google 2FA. Enabling card toggles (such as Non-3DS Online Transactions or ATM Withdrawals) also requires 2FA verification.
+  - If you already have the card and disable Google 2FA later: Disabling Google Authenticator automatically restricts withdrawals and P2P transactions for 24 hours, and you will be blocked from sensitive card management actions that require 2FA.
+
+- 
+- 
+- 
+- 
+- 
+- 
+
 ## [BYBIT收U是不是这样 ？ _202611](https://www.nodeseek.com/post-570931-1)
 
 进入APP，点资产
