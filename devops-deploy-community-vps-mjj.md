@@ -7028,6 +7028,9 @@ Legend 账户	djdmrkk ss（邀请进空号，无服务）
 - 可以发一下tgid，不然改个名字就继续骗了
   - 转发聊天记录给 nmbot 然后/id ，要么就只有第三方tg了
 # discuss-nodeseek
+- sites
+  - [年度报告 · NodeSeek 观测站（非官方） ](https://nodeseek.201861.xyz/#/annual)
+
 - ## 
 
 - ## 

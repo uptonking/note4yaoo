@@ -560,6 +560,25 @@ You can use our free dns service with your own domain name.
   - 碰到了google的常规风控
 
 - 这个 workspace 的谷歌号是可以去用反重力 free，创 aistudio 的 key，但是千万不要点 https://console.cloud.google.com 然后同意条款 ，不然就变成付费账户，创的 key 也不是免费层级了
+
+### [Google Workspace 注册后的域名管理、邮件接收及转移 - LINUX DO _202609](https://linux.do/t/topic/2868158)
+
+分享下注册完 workspace 域名，如何尽可能减小对 Google 账户的依赖
+
+注册完域名你会有个自行设置的 google workspace 的管理员账户：name@yourdomain.com
+
+一般默认域名服务商登录时是绑定这个 google 账户的，但是我们可以更改为用这个域名主邮箱进行密码登录
+如果你未取消 workspace14 天试用，域名主邮箱可以正常的在 gmail 上接受邮件的情况下, 输入你绑定的域名主邮箱接收邮件重置密码
+
+通过 Squarespace 续订过期的域名，就可以终止和 google workspace 的绑定了
+
+如果谷歌账户被封了，域名也可以通过 Squarespace 进行续费
+
+续费按照域名在网站上的常规价格（非促销价格）续费
+
+看了下.com 域名续费是 20 刀 / 年
+
+- 取消 workspace 只是你新注册的域名邮箱的 gmail 不可用，原本的谷歌账户邮箱不影响
 # discuss-cn-traffic/dns
 - ## 
 

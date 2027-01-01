@@ -62,7 +62,20 @@ modified: 2026-12-07T14:52:14.301Z
 
 - ## 
 
-- ## 
+- ## [netcup买的de域名适合自建邮局吗？ _202511](https://www.nodeseek.com/post-520038-1)
+  - de国家级域名，是不是不容易进垃圾箱？
+
+- 邮局看的是ip；不是品相
+- 和IP有关，域名无所谓
+
+- 自建邮局最好还是 .com, qq邮箱Gmail如果把DMARC/SPF/DKIM对齐就差不多, 但是outlook容易进垃圾桶
+
+- dmarc, spf和dkim相关DNS记录搞好就没那么容易进垃圾箱
+。DE也可以
+
+- 用起来吖
+微软自己发自己的都进垃圾桶
+咱们怕啥
 
 - ## [准备搞个邮局玩玩，用哪个域名好些？ _202508](https://www.nodeseek.com/post-419294-1)
 - 越短越好

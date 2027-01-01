@@ -85,42 +85,6 @@ https://meeting.tencent.com/p/9606972663
 - play-examples
   - https://playground.powerbi.com/en-us/
 # dev-review
-
-```shell
-# delete all node_modules folders recursively
-find . -name 'node_modules' -type d -prune -exec rm -rf '{}' + && find . -name 'dist' -type d -prune -exec rm -rf '{}' + && find . -name '.vite' -type d -prune -exec rm -rf '{}' + && find . -name '.next' -type d -prune -exec rm -rf '{}' +
-# maybe prefix sudo
-find . -name 'node_modules' -type d -prune -exec rm -rf '{}' + 
-rm package-lock.json node_modules/.package-lock.json
-
-# 格式化当前包，注意在子文件夹执行命令也会从package.json目录开始格式化整个包
-prettier --write ' **/* .{js,jsx,ts,tsx,json}' --ignore-unknown
-eslint --ext .js,.ts,.tsx --quiet --fix . 
-# 👀 npm i 有时很慢，原因可能是代理客户端的dns/缓存异常， 优先重启clash
-  DEBUG=* npm i --no-audit --loglevel silly
-DEBUG=* npm i --legacy-peer-deps --no-audit --loglevel=silly
-DEBUG=* npm i --legacy-peer-deps --no-audit --loglevel=silly --registry=https://registry.npmmirror.com
-npm --registry=https://registry.npmmirror.com install   axios
-yarn add axios --registry=https://registry.npmjs.org/  
-pnpm install --loglevel=debug --registry=https://registry.npmmirror.com  
-export https_proxy=http://127.0.0.1:7890;export http_proxy=http://127.0.0.1:7890;export all_proxy=socks5://127.0.0.1:7890
-$$('[contenteditable]')
-# 先打开一次discord确保下载了更新
-flatpak run com.discordapp.Discord --proxy-server="socks5://127.0.0.1:7897"
-betterdiscordctl -i flatpak install
-npx create-strapi@latest --ts --use-npm --git-init  --example --skip-cloud --skip-db    --quickstart ./emptyFolder
-vite --host 0.0.0.0 --port 8080
-serve -p 9000 --cors
-HOST=0.0.0.0 PORT=8080 react-scripts start
-next dev -H 0.0.0.0 -p 3000
-
-npm i -g npm yarn pnpm corepack serve @dotenvx/dotenvx 
-@ooxml-dev/cli
-@kimuson/claude-code-viewer  @github/copilot
-@openai/codex @opencode/cli command-code
-npm up -g cf skills @getpaseo/cli @earendil-works/pi-coding-agent @deepseek-ai/dsh 
-```
-
 - dev-goals 不能在产品中检验的技术不玩，注意产品化
   - rich-editor: text/block, vanillajs
   - pivot-table: editable
@@ -219,7 +183,7 @@ npm up -g cf skills @getpaseo/cli @earendil-works/pi-coding-agent @deepseek-ai/d
   - pouchdb + kappa-crdt + eav => pouchdb-crdt-eav
   - 做完tailwind-table就面试
 - dev-to 提炼核心`需求+产出`工作流，不能在产品中检验的技术不玩
-# dev-05
+# dev-tips
 
 ```log //dev-xp
 console.log('; ; task ', taskState, runningTaskAction, task?.task_steps)
@@ -367,6 +331,8 @@ npx -y @tencent-weixin/openclaw-weixin-cli install
   - sim delivery
 - dev-log
   - ?
+
+# dev-12
 
 ## 1231
 
@@ -967,6 +933,8 @@ TG 打开对话	https://web.telegram.org/k/#7461859953
 
 参考资料:
 [挂个骗子 被骗450买个记性 ](https://www.nodeseek.com/post-901689-1)
+
+# dev-11
 
 ## 1130
 
