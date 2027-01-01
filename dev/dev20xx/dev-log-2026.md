@@ -1,11 +1,11 @@
 ---
-title: dev-ing
+title: dev-log-2026
 tags: [dev, dev-log, dev-xp]
 created: 2022-05-24T17:52:58.048Z
-modified: 2022-05-24T17:53:08.400Z
+modified: 2027-01-01T13:44:18.334Z
 ---
 
-# dev-ing
+# dev-log-2026
 
 # guide
 - 分析核心需求和问题，拆分需求，梳理任务、子任务，排期开发
@@ -343,17 +343,13 @@ npx -y @tencent-weixin/openclaw-weixin-cli install
   - translation: 一键翻译 pdf/ppt
   - reuse bg/graphics/fonts
 
-- dev-to
-  - ?
-- dev-log
-  - ?
-
 - recheck
-  - 支付卡备用: bybit, krak
   - 注册微信号
+  - 支付卡备用: bybit, krak
   - estk plus的EID更像苹果 ~ 116
   - voxi话费代充储备金
   - 100左右iphone用于支付
+  - google .com域名
 
 - card
   - 准备 iphone se2, 用于减少 voxi 激活或客服要求提供时的风控
@@ -361,12 +357,35 @@ npx -y @tencent-weixin/openclaw-weixin-cli install
   - gate需要10u
   - [Roogoo虚拟卡：仅需身份证，零开卡费，跨境支付新选择 _202603](https://www.nodeseek.com/post-641888-1)
     - 首张卡片完全免收开卡费，但需要预存至少10USDT（约10美元）用于激活卡片, 激活后可直接用于消费
+    - 删卡需要先充值
   - savo: 新加坡卡bin--注意费率坑点
   - gopay: 90+$5, 似乎拉闸了?
+  - 打印机: 快递面单、商品面单
+
+- dev-to
+  - voxi stock
+  - sim delivery
+- dev-log
+  - ?
+
+## 1231
+
+5个voxi+专业卡:  80 + 18x4 = 152
+10个voxi+专业卡: 80 + 18x9 = 242
+
+voxisurf261231
+https://cdn.nodeimage.com/i/Z3FbXLrVMMTJDD7DvQmMZPmVe0FR6j7X.webp
+
+- [Payssion支付和WorldPay、Stripe有什么区别？ - 知乎 ](https://www.zhihu.com/question/345536181)
+  - Payssion支付是国内的第三方支付聚合平台，从2013年开始，一直专注于本地支付。本地支付不像信用卡，一般不会有拒付。而且由于Payssion有国内客服团队，比较下面的两家外国公司：Worldpay和Stripe，与国内卖家沟通起来也很方便。
+  - Worldpay支持多币种，支持多种信用卡，例如：Mastercard, Visa, Visa Purchasing, Visa Delta, Visa Electron, Maestro，在英国worldpay也是一种常用的在线支付方式。
+  - 
 
 ## 1230
 
-voxisurf261231
+这是我准备元旦做活动的号， 有喜欢的可以让佬先选 🌹
+
+voxisurf261231am
 https://cdn.nodeimage.com/i/cHFYmnrmfLrfNI7lPT7huhOV6U5BjQCB.webp
 
 ## 1229

@@ -38,3 +38,12 @@ modified: 2022-11-24T11:37:08.907Z
   - power-plant 发电厂
   - surfai
   - surfinai
+
+- email
+  - gmaii
+  - autlook
+  - ilovemail
+  - mailover
+  - mailoving
+  - mailovit
+  - mailovingit
